@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#171717" name="theme-color"/>
+<meta content="Revisão interativa de Física do 1º ano do Ensino Médio — Curso Preparatório Professora Samanta." name="description"/>
+<title>Revisão de Física | Curso Preparatório Professora Samanta</title>
+<style>
+:root{--ink:#171717;--ink2:#303030;--orange:#f47721;--orange2:#ff9b4a;--paper:#fff;--soft:#f7f7f5;--cream:#fff7ef;--line:#e8e5e1;--muted:#696969;--green:#28734d;--red:#b53b31;--blue:#286b91;--shadow:0 10px 28px rgba(20,20,20,.07);--radius:18px;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:#f4f3f1;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.58}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}.wrap{width:min(var(--max),calc(100% - 32px));margin-inline:auto}.site-header{position:sticky;top:0;z-index:20;background:rgba(23,23,23,.97);color:#fff;box-shadow:0 3px 18px rgba(0,0,0,.14);backdrop-filter:blur(12px)}.head-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;min-width:220px}.brand-mark{width:7px;height:43px;background:var(--orange);border-radius:5px;flex:none}.brand small{display:block;color:#d0d0d0;font-size:.68rem;letter-spacing:.17em;font-weight:750;text-transform:uppercase;line-height:1.2}.brand strong{display:block;font-size:1rem;letter-spacing:.035em;line-height:1.3}.nav{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:thin;max-width:72%;padding:8px 0}.nav a{text-decoration:none;color:#e6e6e6;white-space:nowrap;padding:9px 12px;border-radius:999px;font-size:.82rem;font-weight:650}.nav a:hover,.nav a:focus-visible{background:#333;color:#fff;outline:none}.hero{background:var(--ink);color:#fff;padding:62px 0 55px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:70px solid rgba(244,119,33,.16);border-radius:50%;right:-170px;top:-190px;pointer-events:none}.hero:before{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:95px;bottom:-170px}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:36px;align-items:center;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.75rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#ffb477}.eyebrow:before{content:"";width:26px;height:3px;background:var(--orange);border-radius:2px}.hero h1{font-size:clamp(2.2rem,5.5vw,4.5rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0 15px;max-width:760px}.hero h1 span{color:var(--orange2)}.hero p{color:#dedede;max-width:710px;margin:0;font-size:1.03rem}.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.pill{border:1px solid rgba(255,255,255,.2);padding:8px 12px;border-radius:999px;font-size:.78rem;color:#f2f2f2}.hero-card{background:#242424;border:1px solid rgba(255,255,255,.12);padding:24px;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.2)}.hero-card .big{font-size:3rem;font-weight:850;letter-spacing:-.06em;color:var(--orange2);line-height:1}.hero-card p{font-size:.9rem;margin:9px 0 0}.hero-card .mini-line{height:7px;border-radius:99px;background:#424242;margin:18px 0 8px;overflow:hidden}.hero-card .mini-line span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--orange),#ffb36c)}
+main{padding:30px 0 80px}.section{margin:0 auto 28px;scroll-margin-top:104px}.section-shell{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(19px,3.3vw,34px);box-shadow:var(--shadow)}.section-kicker{font-size:.72rem;font-weight:850;letter-spacing:.16em;color:var(--orange);text-transform:uppercase}.section h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.12;letter-spacing:-.035em;margin:8px 0 12px}.section-intro{margin:0 0 22px;color:#5e5e5e;max-width:840px}.note{background:var(--cream);border:1px solid #f3d4bd;border-left:5px solid var(--orange);border-radius:14px;padding:15px 17px;color:#573a28;font-size:.92rem}.note strong{color:#301b0f}.note.dark{background:#f2f2f2;border-color:#dedede;border-left-color:#333;color:#444}.roadmap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;list-style:none;padding:0;margin:24px 0 0;counter-reset:step}.roadmap li{counter-increment:step;min-height:112px;border:1px solid var(--line);border-radius:15px;padding:14px;background:linear-gradient(145deg,#fff,#faf9f7);position:relative}.roadmap li:before{content:counter(step,decimal-leading-zero);display:block;font-weight:900;color:var(--orange);font-size:.72rem;letter-spacing:.08em;margin-bottom:9px}.roadmap b{display:block;font-size:.9rem;line-height:1.2}.roadmap span{display:block;font-size:.74rem;color:var(--muted);margin-top:5px}.coverage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.coverage{border:1px solid var(--line);border-radius:15px;padding:15px}.coverage b{display:block;margin-bottom:5px}.coverage p{margin:0;font-size:.84rem;color:#5f5f5f}.tag{display:inline-block;border-radius:99px;padding:4px 8px;font-size:.68rem;font-weight:800;letter-spacing:.04em;background:#f1f1f1;color:#555;margin-bottom:8px}.tag.direct{background:#eaf4ee;color:#226443}.tag.partial{background:#fff2e6;color:#99501b}.tag.extra{background:#f0eff7;color:#5b5484}
+.topic-list{display:grid;gap:18px}.topic{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;scroll-margin-top:110px}.topic-head{display:flex;align-items:flex-start;gap:12px;padding:20px 22px;background:linear-gradient(100deg,#1b1b1b,#303030);color:#fff}.chapter{background:var(--orange);color:#20150e;border-radius:8px;padding:5px 8px;font-size:.72rem;font-weight:900;white-space:nowrap}.topic-head h3{font-size:1.23rem;line-height:1.18;margin:1px 0 4px}.topic-head small{display:block;color:#d8d8d8;font-size:.78rem}.source-chip{margin-left:auto;border:1px solid rgba(255,255,255,.24);padding:5px 9px;border-radius:99px;font-size:.66rem;color:#f4f4f4;white-space:nowrap}.topic-body{padding:22px;display:grid;gap:17px}.topic-body p{margin:0;color:#444}.subhead{font-weight:850;font-size:1rem;margin-bottom:8px;color:#242424}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.info-card{border:1px solid var(--line);border-radius:15px;padding:15px;background:#fcfcfb}.info-card h4{margin:0 0 7px;font-size:.94rem}.info-card p,.info-card li{font-size:.88rem;color:#555}.info-card ul{padding-left:18px;margin:7px 0 0}.formula{display:block;background:#171717;color:#fff;border-radius:12px;padding:13px 16px;font-size:clamp(.95rem,2.3vw,1.12rem);font-weight:750;letter-spacing:.01em;margin:8px 0;text-align:center}.formula em{font-style:normal;color:#ffb477}.formula-note{font-size:.78rem;color:#666}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px}table{border-collapse:collapse;width:100%;min-width:520px;font-size:.86rem}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f4f3f1;font-weight:850;color:#333}tr:last-child td{border-bottom:0}td small{display:block;color:#666;margin-top:3px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.76rem;color:#666;margin-top:8px}.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--orange);margin-right:6px}.legend .lg-dark:before{background:#333}.legend .lg-blue:before{background:#4283a5}.visual{border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,#fcfcfc,#f5f5f3);padding:16px;min-width:0}.visual-title{font-weight:850;font-size:.87rem;margin-bottom:10px}.caption{font-size:.75rem;color:#686868;margin-top:8px}.vertical-visual{display:grid;grid-template-columns:1fr 62px 1fr;align-items:center;gap:12px;min-height:170px}.vertical-visual .phase{height:142px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;color:#5e5e5e;font-size:.78rem;text-align:center}.ball{width:19px;height:19px;border-radius:50%;background:var(--orange);box-shadow:0 2px 7px #c1b8b0;display:block}.up-arrow,.down-arrow{height:35px;width:2px;background:#333;position:relative;margin:4px auto}.up-arrow:before{content:"";position:absolute;top:-1px;left:-5px;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:8px solid #333}.down-arrow:after{content:"";position:absolute;bottom:-1px;left:-5px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid #333}.gravity-axis{height:128px;border-left:2px dashed #aaa;position:relative;margin:auto}.gravity-axis:before{content:"";position:absolute;bottom:-1px;left:-6px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:9px solid var(--orange)}.gravity-axis:after{content:"g";position:absolute;left:8px;bottom:0;color:var(--orange);font-weight:900}.trajectory-box{position:relative;height:150px;border-bottom:2px solid #333;border-left:2px solid #333;margin:8px 12px 0 20px;overflow:hidden;background:repeating-linear-gradient(to top,transparent 0 36px,#e8e8e8 37px 38px)}.trajectory-curve{position:absolute;left:5%;right:5%;bottom:0;height:90%;border:3px solid var(--orange);border-bottom:0;border-left:0;border-radius:0 100% 0 0;transform:skewX(-26deg);opacity:.85}.start-ball{position:absolute;left:5%;bottom:2px;width:12px;height:12px;border-radius:50%;background:#333}.end-ball{position:absolute;right:5%;bottom:2px;width:12px;height:12px;border-radius:50%;background:var(--orange)}.force-diagram{height:164px;display:grid;place-items:center;position:relative}.force-box{width:74px;height:58px;background:#eee;border:2px solid #333;border-radius:10px;display:grid;place-items:center;font-weight:900;z-index:2}.force-line{position:absolute;height:3px;background:#333;transform-origin:left center}.force-line.right{width:110px;left:calc(50% + 38px);top:50%}.force-line.left{width:70px;right:calc(50% + 36px);top:50%;transform:rotate(180deg)}.force-line.up{width:64px;left:calc(50% - 1px);top:calc(50% - 1px);transform:rotate(-90deg)}.force-line.down{width:64px;left:calc(50% - 1px);top:calc(50% - 1px);transform:rotate(90deg)}.force-line:after{content:"";position:absolute;right:-1px;top:-5px;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid var(--orange)}.force-label{position:absolute;font-size:.72rem;font-weight:800;color:#555}.force-label.r{right:8%;top:35%}.force-label.l{left:8%;top:35%}.force-label.u{left:54%;top:3%}.force-label.d{left:54%;bottom:0}.work-visual{display:flex;align-items:center;justify-content:center;gap:18px;min-height:110px;flex-wrap:wrap}.work-block{width:58px;height:50px;border:2px solid #333;border-radius:8px;background:#eee;display:grid;place-items:center;font-weight:800}.work-arrow{width:120px;height:3px;background:var(--orange);position:relative}.work-arrow:after{content:"";position:absolute;right:-1px;top:-6px;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:12px solid var(--orange)}.work-axis-label{font-size:.8rem;font-weight:750;color:#444}.collision{display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;gap:6px;text-align:center}.cart{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 6px}.cart b{display:block;font-size:.84rem}.cart small{font-size:.74rem;color:#666}.cart-arrow{color:var(--orange);font-size:1.5rem;font-weight:900}.lever{height:150px;position:relative;display:flex;align-items:end;justify-content:center}.lever-board{position:absolute;bottom:49px;width:76%;height:12px;border-radius:4px;background:#c9c9c9;transform:rotate(-3deg);border:1px solid #999}.pivot{position:absolute;bottom:16px;width:0;height:0;border-left:24px solid transparent;border-right:24px solid transparent;border-bottom:33px solid var(--orange)}.lever-weight{position:absolute;bottom:61px;width:25px;height:30px;background:#333;border-radius:5px 5px 2px 2px}.lever-weight.left{left:18%}.lever-weight.right{right:18%}.lever-force{position:absolute;bottom:91px;color:var(--orange);font-size:.72rem;font-weight:900}.heat-flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px}.heat-block{min-width:85px;padding:12px 10px;border-radius:12px;color:#fff;text-align:center;font-weight:850}.heat-block.hot{background:#c95b30}.heat-block.cold{background:#367b9f}.heat-arrow{font-weight:900;color:var(--orange);font-size:1.5rem}.mode-card{border:1px solid var(--line);border-radius:13px;padding:13px;background:#fff}.mode-card b{display:block;margin:6px 0 4px}.mode-card p{font-size:.8rem;color:#666}.mode-icon{height:62px;border-radius:10px;background:#f6f2ed;display:grid;place-items:center;color:#333;font-size:1.6rem;font-weight:900}.expansion-visual{display:grid;gap:14px;padding:8px}.bar-row{display:grid;grid-template-columns:82px 1fr;gap:10px;align-items:center;font-size:.78rem;color:#555}.bar{height:21px;border-radius:5px;background:#d9d9d9;position:relative;overflow:hidden}.bar.before:after{content:"";position:absolute;left:0;top:0;bottom:0;width:75%;background:#777;border-radius:5px}.bar.after:after{content:"";position:absolute;left:0;top:0;bottom:0;width:84%;background:var(--orange);border-radius:5px}.calorimeter{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;text-align:center}.cal-water,.cal-metal{border-radius:12px;padding:13px 8px;background:#e8f2f7;border:1px solid #c7dfe9}.cal-metal{background:#fff0e5;border-color:#f2d2ba}.cal-water b,.cal-metal b{display:block;font-size:.9rem}.cal-water small,.cal-metal small{font-size:.75rem;color:#555}.calorimeter .equal{font-size:1.2rem;font-weight:900;color:var(--orange)}.energy-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:8px;text-align:center}.energy-node{border-radius:12px;padding:12px 7px;background:#f2f2f2;border:1px solid var(--line);font-size:.78rem;font-weight:800}.energy-node.hot{background:#fff0e5;border-color:#f2d2ba}.energy-node.work{background:#e9f2ee;border-color:#d0e4d8}.energy-arrow{font-size:1.25rem;color:var(--orange);font-weight:900}
+.sim-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.sim-card{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff}.sim-card h3{margin:0 0 6px;font-size:1.05rem}.sim-card>p{margin:0 0 15px;color:#666;font-size:.86rem}.controls{display:grid;gap:13px}.control-row{display:grid;grid-template-columns:120px 1fr 52px;align-items:center;gap:10px;font-size:.84rem}.control-row label{font-weight:750}.control-row input[type=range]{width:100%;accent-color:var(--orange)}.value{font-variant-numeric:tabular-nums;text-align:right;font-weight:850}.control-row select{grid-column:2/4;width:100%;padding:9px;border:1px solid var(--line);border-radius:9px;background:#fff}.sim-output{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:15px}.metric{background:#f6f5f3;border-radius:11px;padding:10px}.metric small{display:block;color:#666;font-size:.7rem}.metric strong{display:block;font-size:1.03rem;margin-top:2px}.sim-canvas-wrap{margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}.sim-canvas-wrap canvas{width:100%;height:250px;display:block}.sim-small{font-size:.75rem;color:#666;margin-top:8px}.heat-sim-meter{height:15px;background:#e5e5e5;border-radius:99px;overflow:hidden;margin:12px 0}.heat-sim-meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#f3b14c,#d94d32);border-radius:99px;transition:width .2s}.torque-line{height:70px;display:flex;align-items:center;justify-content:space-around;position:relative;margin:8px 0}.torque-line:before{content:"";position:absolute;left:8%;right:8%;height:8px;background:#bdbdbd;border-radius:6px}.torque-pivot{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:0;height:0;border-left:15px solid transparent;border-right:15px solid transparent;border-bottom:22px solid var(--orange)}.torque-load{z-index:1;background:#333;color:#fff;padding:4px 8px;border-radius:7px;font-size:.73rem}.quiz-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.quiz-status{font-weight:850;font-size:.87rem}.progress{height:10px;background:#ecebea;border-radius:99px;overflow:hidden;margin:10px 0 18px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--orange),#ffb16d);transition:width .2s}.question-nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:0 0 17px}.qjump{border:1px solid var(--line);background:#fff;border-radius:9px;min-height:34px;font-size:.77rem;font-weight:800;color:#555}.qjump.done{background:#fff0e5;border-color:#f4bf97;color:#8b4515}.qjump.active{background:#1b1b1b;color:#fff;border-color:#1b1b1b}.qjump:focus-visible,.option:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(244,119,33,.35);outline-offset:2px}.question-card{border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,25px);background:#fff}.question-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.question-meta span{font-size:.7rem;font-weight:850;letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:99px;background:#f2f2f2;color:#555}.question-card h3{font-size:clamp(1.03rem,2.5vw,1.25rem);line-height:1.42;margin:0 0 18px}.options{display:grid;gap:9px}.option{width:100%;display:flex;align-items:flex-start;gap:11px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:13px;padding:13px 14px;color:#333;line-height:1.4;transition:.15s}.option:hover{border-color:#e6a270;background:#fffaf6}.option.selected{border:2px solid var(--orange);background:#fff5ec;padding:12px 13px}.option .letter{width:27px;height:27px;flex:none;border-radius:8px;background:#f0efed;display:grid;place-items:center;font-weight:900;font-size:.8rem}.option.selected .letter{background:var(--orange);color:#21160f}.quiz-controls{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:11px;padding:12px 17px;font-weight:850;font-size:.87rem;background:#1d1d1d;color:#fff}.btn:hover{background:#383838}.btn.orange{background:var(--orange);color:#21150c}.btn.orange:hover{background:#e96b17}.btn.ghost{border:1px solid var(--line);background:#fff;color:#333}.btn.ghost:hover{background:#f4f4f4}.btn:disabled{opacity:.4;cursor:not-allowed}.result-grid{display:grid;grid-template-columns:250px 1fr;gap:20px;align-items:center}.pie-wrap{display:flex;flex-direction:column;align-items:center;gap:12px}.pie{width:190px;height:190px;border-radius:50%;background:conic-gradient(#28734d 0 0%,#c64b42 0 0%,#a9a9a9 0 100%);position:relative}.pie:after{content:"";position:absolute;inset:28%;background:#fff;border-radius:50%}.pie-legend{display:grid;gap:6px;width:100%;font-size:.8rem}.pie-legend span{display:flex;align-items:center;gap:8px}.swatch{width:11px;height:11px;border-radius:3px;background:#28734d}.swatch.wrong{background:#c64b42}.swatch.blank{background:#a9a9a9}.result-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.result-box{background:#f6f5f3;border:1px solid var(--line);border-radius:13px;padding:13px}.result-box small{display:block;color:#666;font-size:.72rem}.result-box strong{display:block;font-size:1.55rem;line-height:1.2;margin-top:4px}.result-box.primary{background:#1c1c1c;color:#fff}.result-box.primary small{color:#d6d6d6}.topic-result-list{display:grid;gap:10px;margin-top:18px}.topic-result{display:grid;grid-template-columns:minmax(145px,220px) 1fr 66px;gap:12px;align-items:center}.topic-result strong{font-size:.83rem}.bar-track{height:12px;background:#ecebea;border-radius:99px;overflow:hidden}.bar-track span{display:block;height:100%;border-radius:99px;background:var(--orange)}.topic-result em{font-style:normal;font-size:.8rem;text-align:right;font-weight:850}.status{display:inline-block;margin-left:6px;font-size:.66rem;font-weight:850;padding:3px 6px;border-radius:99px}.status.good{background:#e8f3ec;color:#266746}.status.mid{background:#fff1e2;color:#89501c}.status.low{background:#fae9e8;color:#9b342d}.recommendations{display:grid;gap:11px;margin-top:16px}.recommendation{border:1px solid var(--line);border-radius:14px;padding:15px;background:#fff}.recommendation h4{margin:0 0 6px;font-size:.96rem}.recommendation p{font-size:.84rem;color:#555;margin:5px 0}.recommendation .goal{color:#333;font-weight:750}.answer-key{display:grid;gap:11px}.answer-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.answer-item summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:850}.answer-item summary::-webkit-details-marker{display:none}.answer-item summary:after{content:"+";font-size:1.2rem;color:var(--orange)}.answer-item[open] summary:after{content:"−"}.answer-item .answer-body{padding:0 16px 16px;color:#555;font-size:.88rem}.answer-body p{margin:8px 0}.correct-answer{display:inline-block;background:#eaf4ee;color:#245f40;padding:5px 9px;border-radius:8px;font-weight:850}.references{display:grid;gap:11px}.reference{border:1px solid var(--line);border-radius:13px;padding:14px}.reference b{display:block;font-size:.88rem}.reference p{margin:5px 0 0;color:#666;font-size:.82rem}.footer{background:#171717;color:#fff;padding:28px 0}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer small{color:#c5c5c5}.hidden{display:none!important}.muted{color:#666}.center{text-align:center}.small{font-size:.8rem}.print-only{display:none}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr .48fr}.roadmap{grid-template-columns:repeat(3,1fr)}.coverage-grid{grid-template-columns:1fr 1fr}.sim-grid{grid-template-columns:1fr}.result-grid{grid-template-columns:210px 1fr}.result-metrics{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:min(100% - 22px,var(--max))}.head-inner{align-items:flex-start;flex-direction:column;gap:2px;padding:10px 0 8px}.brand{min-width:0}.brand-mark{height:34px}.nav{max-width:100%;width:100%;padding:5px 0 4px}.nav a{font-size:.76rem;padding:8px 10px}.hero{padding:42px 0 36px}.hero-grid{grid-template-columns:1fr;gap:22px}.hero-card{max-width:360px}.hero h1{font-size:clamp(2.15rem,11vw,3.3rem)}main{padding-top:16px}.section-shell{border-radius:18px;padding:17px}.roadmap{grid-template-columns:repeat(2,1fr);gap:8px}.roadmap li{min-height:98px;padding:11px}.coverage-grid{grid-template-columns:1fr}.topic-head{padding:16px;gap:9px}.topic-head h3{font-size:1.06rem}.source-chip{display:none}.topic-body{padding:15px}.two-col,.three-col{grid-template-columns:1fr}.vertical-visual{grid-template-columns:1fr 38px 1fr;gap:5px}.result-grid{grid-template-columns:1fr}.pie{width:160px;height:160px}.result-metrics{grid-template-columns:repeat(2,1fr)}.question-nav{grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}.qjump{min-height:32px;font-size:.72rem}.control-row{grid-template-columns:92px 1fr 45px;gap:7px;font-size:.78rem}.control-row select{grid-column:1/4}.sim-output{grid-template-columns:1fr 1fr 1fr}.metric{padding:8px}.metric strong{font-size:.9rem}.topic-result{grid-template-columns:1fr 48px;gap:6px}.topic-result .bar-track{grid-column:1/3;grid-row:2}.topic-result em{grid-column:2;grid-row:1}.energy-flow{grid-template-columns:1fr;gap:4px}.energy-arrow{transform:rotate(90deg)}.calorimeter{grid-template-columns:1fr}.calorimeter .equal{line-height:1}.quiz-controls .btn{flex:1}.quiz-controls #finishBtn{order:3;flex-basis:100%}}
+@media(max-width:360px){.question-nav{grid-template-columns:repeat(5,minmax(0,1fr))}.hero-meta{gap:6px}.pill{font-size:.7rem}.result-box strong{font-size:1.3rem}.vertical-visual .phase{font-size:.7rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Refinamento visual: mais respiro, diagramas proporcionais e legendas legíveis */
+.diagram{padding:16px 18px 14px;overflow:hidden}
+.diagram-heading{margin-bottom:14px;gap:6px}
+.diagram-heading strong{font-size:1.08rem;line-height:1.3}
+.diagram-heading small{font-size:.9rem;line-height:1.5;max-width:72ch}
+.diagram svg{max-height:360px}
+.diagram-legend{font-size:.86rem;gap:8px 18px;margin:12px 0 7px}
+.diagram-legend i{width:12px;height:12px}
+.diagram figcaption{font-size:.88rem;line-height:1.55;margin-top:10px;max-width:90ch}
+.topic#ch3 .two-col>figure{grid-column:1/-1}
+.topic#ch3 .two-col>.info-card{grid-column:1/-1}
+@media(max-width:700px){.diagram{padding:13px}.diagram-heading strong{font-size:1rem}.diagram-heading small{font-size:.84rem}.diagram-legend{font-size:.8rem;gap:8px 12px}.diagram figcaption{font-size:.82rem}.diagram svg{max-height:none}}
+
+
+/* Refinamento visual: mais respiro, diagramas proporcionais e legendas legíveis */
+.diagram{padding:16px 18px 14px;overflow:hidden}
+.diagram-heading{margin-bottom:14px;gap:6px}
+.diagram-heading strong{font-size:1.08rem;line-height:1.3}
+.diagram-heading small{font-size:.9rem;line-height:1.5;max-width:72ch}
+.diagram svg{max-height:360px}
+.diagram-legend{font-size:.86rem;gap:8px 18px;margin:12px 0 7px}
+.diagram-legend i{width:12px;height:12px}
+.diagram figcaption{font-size:.88rem;line-height:1.55;margin-top:10px;max-width:90ch}
+.topic#ch3 .two-col>figure{grid-column:1/-1}
+.topic#ch3 .two-col>.info-card{grid-column:1/-1}
+@media(max-width:700px){.diagram{padding:13px}.diagram-heading strong{font-size:1rem}.diagram-heading small{font-size:.84rem}.diagram-legend{font-size:.8rem;gap:8px 12px}.diagram figcaption{font-size:.82rem}.diagram svg{max-height:none}}
+
+
+/* Refinamento visual: mais respiro, diagramas proporcionais e legendas legíveis */
+.diagram{padding:16px 18px 14px;overflow:hidden}
+.diagram-heading{margin-bottom:14px;gap:6px}
+.diagram-heading strong{font-size:1.08rem;line-height:1.3}
+.diagram-heading small{font-size:.9rem;line-height:1.5;max-width:72ch}
+.diagram svg{max-height:360px}
+.diagram-legend{font-size:.86rem;gap:8px 18px;margin:12px 0 7px}
+.diagram-legend i{width:12px;height:12px}
+.diagram figcaption{font-size:.88rem;line-height:1.55;margin-top:10px;max-width:90ch}
+.topic#ch3 .two-col>figure{grid-column:1/-1}
+.topic#ch3 .two-col>.info-card{grid-column:1/-1}
+@media(max-width:700px){.diagram{padding:13px}.diagram-heading strong{font-size:1rem}.diagram-heading small{font-size:.84rem}.diagram-legend{font-size:.8rem;gap:8px 12px}.diagram figcaption{font-size:.82rem}.diagram svg{max-height:none}}
+
+</style>
+<style>
+/* Reconstrução visual e interativa — versão revisada */
+:root{--orange:#f28a24;--ink:#151515;--paper:#fffdf9;--bg:#f3f3f1}
+.brand-logo{width:clamp(180px,24vw,270px);height:auto;max-height:76px;object-fit:contain;display:block;border-radius:2px;background:#000}
+.head-inner{gap:22px}.nav{flex:1;justify-content:flex-end;flex-wrap:nowrap}.nav a{font-weight:650}
+.diagram{display:block;margin:14px 0!important;width:100%;max-width:100%;padding:15px 16px 12px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);border:1px solid #dfe5eb;border-radius:19px;box-shadow:0 12px 28px rgba(21,38,55,.07);overflow:hidden}
+.diagram-heading{display:grid;gap:4px;margin:0 0 11px}.diagram-eyebrow{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:900;color:#a75d16}.diagram-heading strong{font-size:1.03rem;line-height:1.35;color:#202d3a}.diagram-heading small{color:#697783;font-size:.82rem;line-height:1.4}.diagram svg{width:100%;height:auto;display:block;overflow:visible}.diagram-legend{display:flex;flex-wrap:wrap;gap:9px 16px;margin:9px 0 5px;font-size:.75rem;color:#485967}.diagram-legend span{display:inline-flex;align-items:center;gap:6px}.diagram-legend i,.launch-caption .dot,.torque-legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}.diagram figcaption{font-size:.78rem;line-height:1.48;color:#586775;margin:8px 1px 0}.diagram-equation{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:8px;background:#172433;color:#fff;border-radius:12px;padding:10px 12px;font-weight:750;font-size:.86rem;margin-top:9px}.diagram-equation b{color:#ffbe73}
+.lab-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}.lab-card{background:#fff;border:1px solid #dfe4e8;border-radius:22px;padding:clamp(15px,2.5vw,24px);box-shadow:0 14px 38px rgba(16,32,48,.075);min-width:0}.lab-head{margin-bottom:13px}.lab-index{display:inline-flex;background:#fff0df;color:#98500d;border-radius:999px;padding:5px 10px;font-size:.67rem;font-weight:900;letter-spacing:.1em}.lab-index.purple{background:#f1ecfa;color:#654b91}.lab-head h3{font-size:1.35rem;margin:9px 0 5px}.lab-head p{color:#5e6a74;font-size:.9rem;line-height:1.55;margin:0;max-width:850px}.lab-controls-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;background:#f7f8f9;border:1px solid #e7eaed;border-radius:16px;padding:14px;margin:14px 0}.lab-control{min-width:0}.lab-control label{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:.82rem;font-weight:700;color:#394957}.lab-control label strong{color:#a85e16;white-space:nowrap;font-variant-numeric:tabular-nums}.lab-control input[type=range]{width:100%;accent-color:#e98324;margin:9px 0 0;cursor:pointer}.lab-select{width:100%;padding:10px 12px;background:#fff;border:1px solid #d5dce2;border-radius:10px;color:#263746;font:inherit;margin-top:6px}.range-end{display:flex;justify-content:space-between;color:#8a949d;font-size:.68rem;margin-top:-3px}.lab-visual{background:radial-gradient(circle at 50% 40%,#fff 0%,#f6f9fb 78%);border:1px solid #dfe7ed;border-radius:17px;padding:8px 10px;margin:12px 0;overflow:hidden}.lab-visual svg{width:100%;height:auto;display:block}.launch-caption,.torque-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 20px;font-size:.73rem;color:#536270;padding:7px 4px 2px}.launch-caption span,.torque-legend span{display:flex;align-items:center;gap:6px}.dot.orange{background:#e58a24}.dot.blue{background:#2878c8}.dot.red{background:#d95f4c}.lab-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.lab-actions .btn{min-width:160px;flex:1}.btn.primary{background:#f28a24;color:#171717}.btn.secondary{background:#242c33;color:#fff;border:1px solid #3b4853}.lab-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:10px 0}.lab-metrics>div{background:#fff5e9;border:1px solid #f3d8b9;border-radius:13px;padding:11px}.lab-metrics small{display:block;font-size:.72rem;color:#79552f;line-height:1.3}.lab-metrics strong{display:block;font-size:1.05rem;color:#86470e;margin-top:4px;font-variant-numeric:tabular-nums}.live-panel{background:#f0f6fb;border:1px solid #d6e4ef;border-radius:14px;padding:12px;margin:12px 0}.live-title{font-size:.78rem;font-weight:900;color:#35566f;display:flex;align-items:center;gap:8px;margin-bottom:9px}.live-dot{width:8px;height:8px;background:#2878c8;border-radius:50%;box-shadow:0 0 0 4px #dcebf6}.live-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.live-grid>div{background:#fff;border:1px solid #e0e9ef;border-radius:10px;padding:8px;min-width:0}.live-grid small{display:block;color:#71808d;font-size:.68rem}.live-grid strong{font-size:.9rem;color:#233d53;font-variant-numeric:tabular-nums;display:block;overflow-wrap:anywhere}.lab-explain{background:#fff7ed;border-left:4px solid #e58a24;border-radius:0 12px 12px 0;padding:12px 14px;color:#654b2e;font-size:.84rem;line-height:1.5;margin:11px 0}.lab-footnote{color:#77838c;font-size:.75rem;line-height:1.45;margin:10px 2px 0}.torque-metrics>div:nth-child(1){background:#eef5fc;border-color:#ccdeef}.torque-metrics>div:nth-child(1) strong{color:#245f9d}.torque-metrics>div:nth-child(2){background:#fff0ed;border-color:#efd0c8}.torque-metrics>div:nth-child(2) strong{color:#b74f3e}.torque-metrics>div:nth-child(3){background:#f0f7f2;border-color:#cde4d3}.torque-metrics>div:nth-child(3) strong{color:#237b56}.torque-verdict{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:13px;margin:9px 0;border:1px solid}.torque-verdict strong{font-size:.91rem}.torque-verdict span{font-size:.82rem;line-height:1.4}.torque-verdict.balanced{background:#edf8f0;border-color:#b9dfc5;color:#1d6840}.torque-verdict.ccw{background:#eef5fc;border-color:#c8dced;color:#245f9d}.torque-verdict.cw{background:#fff1ee;border-color:#edcec7;color:#a84535}.lab-equation{background:#172433;color:#fff;border-radius:12px;padding:12px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums;font-size:.94rem;margin:10px 0}
+.quiz-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.quiz-summary>div{background:#fff;border:1px solid #e5e2dc;border-radius:13px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}.quiz-summary strong{font-size:.88rem;color:#272d33}.quiz-summary span{font-size:.76rem;color:#77818a}.quiz-sticky-progress{position:sticky;top:74px;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(9px);border:1px solid #e3e6e8;box-shadow:0 6px 20px rgba(0,0,0,.06);border-radius:15px;padding:12px 15px;margin:15px 0}.quiz-progress-info{display:flex;justify-content:space-between;gap:10px;font-size:.83rem;color:#394957;margin-bottom:7px}.quiz-progress-info span{font-weight:900;color:#a45a15}.progress{height:9px;background:#e9ecef;border-radius:999px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ef831f,#ffb458);border-radius:999px;transition:width .2s}
+.quiz-list{display:grid;gap:14px}.quiz-card{background:#fff;border:1px solid #e1e4e6;border-radius:17px;padding:clamp(15px,2.2vw,21px);box-shadow:0 6px 18px rgba(23,37,49,.045);scroll-margin-top:145px}.quiz-card:focus-within{border-color:#efb674;box-shadow:0 0 0 3px rgba(242,138,36,.12)}.question-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}.question-number{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:30px;padding:0 9px;background:#171b1f;color:#fff;border-radius:9px;font-size:.76rem;font-weight:900;letter-spacing:.04em}.question-topic{font-size:.74rem;color:#9a5b1a;font-weight:750}.quiz-card h3{font-size:1rem;line-height:1.55;color:#202b34;margin:0 0 15px;font-weight:700}.quiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.quiz-option{display:flex;align-items:flex-start;gap:10px;border:1px solid #e0e4e7;border-radius:12px;padding:11px 12px;min-height:48px;background:#fff;cursor:pointer;transition:border .15s,background .15s,box-shadow .15s;color:#394653;font-size:.88rem;line-height:1.45}.quiz-option:hover{border-color:#e8a052;background:#fffaf4}.quiz-option:has(input:checked){border-color:#e48a32;background:#fff4e7;box-shadow:inset 0 0 0 1px #e48a32;color:#4d351d}.quiz-option input{width:17px;height:17px;margin:2px 0 0;accent-color:#dc791d;flex:none}.option-letter{display:inline-flex;align-items:center;justify-content:center;width:23px;height:23px;flex:none;border-radius:7px;background:#f1f3f5;color:#526170;font-weight:900;font-size:.77rem}.quiz-option:has(input:checked) .option-letter{background:#e9943d;color:#171717}.quiz-option:has(input:checked){font-weight:650}.quiz-submit-panel{margin-top:20px;padding:17px 18px;background:#171b1f;color:#fff;border-radius:17px;display:flex;align-items:center;justify-content:space-between;gap:18px}.quiz-submit-panel strong{font-size:1rem}.quiz-submit-panel p{color:#d0d4d7;font-size:.82rem;margin:4px 0 0;max-width:560px}.quiz-submit-actions{display:flex;gap:8px;flex-wrap:wrap;flex:none}.quiz-finished{margin-top:14px;border:1px solid #b8dfc5;background:#eff8f1;border-radius:12px;color:#21643f;padding:12px 14px;font-weight:700}.hidden{display:none!important}
+@media(max-width:700px){.head-inner{flex-wrap:wrap;gap:10px}.brand-logo{width:190px;max-width:60vw}.nav{width:100%;justify-content:flex-start;overflow-x:auto}.diagram{padding:12px}.diagram-heading strong{font-size:.95rem}.lab-controls-grid{grid-template-columns:1fr;gap:11px}.quiz-sticky-progress{top:70px}.quiz-summary{grid-template-columns:1fr}.quiz-summary>div{padding:9px 12px}.quiz-submit-panel{display:block}.quiz-submit-actions{margin-top:12px}.quiz-submit-actions .btn{flex:1}.lab-actions .btn{min-width:0}.live-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.quiz-options{grid-template-columns:1fr}.quiz-card{padding:14px}.quiz-card h3{font-size:.93rem}.quiz-sticky-progress{top:67px}.lab-metrics{gap:6px}.lab-metrics>div{padding:8px}.lab-metrics small{font-size:.66rem}.lab-metrics strong{font-size:.91rem}.diagram-equation{font-size:.76rem}.diagram-legend{gap:7px 10px;font-size:.69rem}.brand-logo{width:170px}.nav a{padding:6px 8px;font-size:.75rem}}
+@media(max-width:360px){.brand-logo{width:145px}.live-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-metrics strong{font-size:.82rem}}
+</style><style>
+/* Revisão final de legibilidade dos esquemas */
+figure.diagram{overflow:hidden}
+figure.diagram svg{width:100%;height:auto;max-height:none;display:block}
+figure.diagram .diagram-legend{font-size:.88rem;line-height:1.5;gap:9px 18px}
+figure.diagram figcaption{font-size:.86rem;line-height:1.55;margin-top:10px}
+@media(max-width:700px){
+ figure.diagram{padding:12px}
+ figure.diagram .diagram-heading strong{font-size:1rem;line-height:1.4}
+ figure.diagram .diagram-heading small{font-size:.86rem;line-height:1.5}
+ figure.diagram .diagram-legend{font-size:.82rem;gap:8px 12px}
+ figure.diagram figcaption{font-size:.82rem}
+}
+</style><style>
+/* Diagramas móveis: versões empilhadas e com texto legível, sem ampliar letras sobre objetos */
+.mobile-diagram,.mobile-torque-diagram{display:none}
+.m-state-list{display:grid;gap:8px;margin-top:8px}
+.m-state{display:grid;grid-template-columns:78px 72px 72px 1fr;align-items:center;gap:7px;padding:9px 10px;border:1px solid #e1e7ec;border-radius:11px;background:#fff}
+.m-state strong{font-size:.78rem;color:#34495a}.m-state small{font-size:.75rem;line-height:1.35;color:#536574}.m-vector{font-size:.9rem;font-weight:900}.blue{color:#2878c8}.red,.red-text{color:#d45d4b}.blue-text{color:#2878c8}.orange-text{color:#c67819}
+.m-key-note{margin-top:10px;padding:10px 11px;border-radius:10px;background:#fff5e9;border-left:3px solid #e58a24;color:#63503a;font-size:.78rem;line-height:1.45}
+.m-work{display:grid;gap:8px}.m-work-row{display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:12px;border-radius:12px;border:1px solid #e2e7ec;background:#fff}.m-work-row.positive{background:#eff8f2;border-color:#c5e4d1}.m-work-row.neutral{background:#f0f6fd;border-color:#cbdced}.m-work-row.negative{background:#fff3ef;border-color:#f0cfc6}.m-work-row strong{display:block;font-size:.82rem}.m-work-row small{display:block;color:#566674;font-size:.74rem;line-height:1.35;margin-top:3px}.m-pair{display:grid;gap:3px;min-width:55px;font-size:.83rem;font-weight:800}.m-work-row.positive em{color:#237b56}.m-work-row.neutral em{color:#245f9d}.m-work-row.negative em{color:#b64c3a}.m-work-row em{font-style:normal;font-weight:900;font-size:.8rem;grid-column:1/-1;text-align:right}
+.m-collision{display:grid;gap:8px}.m-collision-step{padding:10px 12px;border-radius:12px;background:#f2f7fc;border:1px solid #d8e3ed}.m-collision-step:nth-child(2){background:#fff8ec;border-color:#f0dfc2}.m-collision-step:nth-child(3){background:#f0f8f2;border-color:#d0e5d6}.m-collision-step strong{display:block;font-size:.8rem;color:#34495a;margin-bottom:5px}.m-collision-step small{font-size:.73rem;color:#566674;line-height:1.4}.m-carts{display:flex;gap:12px;align-items:flex-end;margin:4px 0 8px;min-height:34px}.m-cart{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:27px;border-radius:7px 7px 5px 5px;font-size:.75rem;font-weight:900;border:2px solid #557b9b;position:relative}.m-cart:before,.m-cart:after{content:"";position:absolute;bottom:-8px;width:9px;height:9px;border-radius:50%;background:#465565}.m-cart:before{left:7px}.m-cart:after{right:7px}.blue-cart{background:#91bce0}.gold-cart{background:#f1c77d;border-color:#b98737}.joined-cart{min-width:112px;background:#d9b77e;border-color:#a87a3e}.green-cart{min-width:112px;background:#9bd0ad;border-color:#438a61}.m-cart.joined-cart i{position:absolute;bottom:-8px;width:9px;height:9px;border-radius:50%;background:#465565}.m-cart.joined-cart i:first-of-type{left:35px}.m-cart.joined-cart i:last-of-type{right:35px}
+.m-force-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}.m-force-pair>div{display:grid;gap:3px;padding:10px;background:#fff;border-radius:10px;border:1px solid #e5e9ed}.m-force-pair b{font-size:.82rem;color:#b64c3a}.m-force-pair span{font-size:1.1rem;font-weight:900}.m-force-pair small{font-size:.72rem;color:#536574}.m-beam{height:34px;margin:14px 14px 0;position:relative;border-radius:99px;background:#d99a48;border:2px solid #99601f}.m-beam:after{content:"";position:absolute;left:50%;bottom:-35px;transform:translateX(-50%);width:0;height:0;border-left:17px solid transparent;border-right:17px solid transparent;border-top:34px solid #64798a}.m-beam-dot{position:absolute;top:9px;width:11px;height:11px;border-radius:50%;background:#2878c8}.m-beam-dot.left{left:22%}.m-beam-dot.right{right:22%;background:#d95f4c}.m-pivot{position:absolute;left:50%;top:4px;width:14px;height:14px;border-radius:50%;background:#253c4e;transform:translateX(-50%)}.m-pivot-caption{text-align:center;font-size:.72rem;color:#536574;margin-top:26px}.m-moment-pair{display:grid;gap:5px;margin-top:9px;font-size:.76rem;color:#536574}.m-moment-pair span{display:flex;justify-content:space-between;gap:8px;padding:7px 9px;border-radius:8px;background:#f4f7fa}.m-moment-pair b{color:#34495a}
+.m-heat-transfer{display:grid;gap:8px}.m-heat-row{display:grid;grid-template-columns:1fr 90px;gap:10px;align-items:center;padding:11px;border-radius:12px;border:1px solid #e7e1d9;background:#fff8ef}.m-heat-row.convection{background:#f1f8fb;border-color:#d1e5ee}.m-heat-row.radiation{background:#f7f3fb;border-color:#e1d7ee}.m-heat-row strong{font-size:.8rem;display:block}.m-heat-row small{display:block;font-size:.73rem;line-height:1.35;color:#536574;margin-top:3px}.m-heat-icon{display:flex;align-items:center;justify-content:center;gap:5px;color:#da8424;font-weight:900;font-size:1.25rem}.hot-dot{width:17px;height:17px;border-radius:50%;background:#ee9343}.metal-bar{height:7px;width:38px;background:#8799a6;border-radius:5px}.m-heat-icon .cycle{font-size:2rem;color:#2878c8}.sun-earth{font-size:.95rem;color:#8660b4;white-space:nowrap}
+.m-expansion{display:grid;gap:9px}.m-expansion-card{padding:12px;border:1px solid #d8e1e8;border-radius:12px;background:#f5f9fc}.m-expansion-card.liquid{background:#fff7ee;border-color:#efd7b7}.m-expansion-card strong{font-size:.8rem;display:block;color:#34495a}.m-expansion-card small{display:block;font-size:.74rem;color:#536574;margin-top:3px}.m-expansion-card>b{display:block;font-size:.82rem;color:#9c5b18;margin-top:7px}.m-bars{display:grid;gap:7px;margin:10px 0 4px}.m-bars span{display:block;height:8px;border-radius:8px}.short-bar{width:48%;background:#8296a8}.long-bar{width:72%;background:#e58a24}.m-bar-labels{display:flex;justify-content:space-between;font-size:.7rem;color:#536574}.m-liquid-level{height:62px;width:90px;border:3px solid #538eaa;border-top:0;border-radius:0 0 12px 12px;margin:10px auto 6px;position:relative;background:#e8f4f8}.m-liquid-level i{position:absolute;left:0;right:0;bottom:0;height:40%;background:#75bfd9}.m-liquid-level .level-initial{position:absolute;left:0;right:0;bottom:40%;border-top:2px dashed #2878c8}.m-liquid-level .level-final{position:absolute;left:0;right:0;bottom:60%;border-top:3px solid #e58a24}
+.m-heat-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.m-heat-material{padding:11px 7px;border-radius:11px;text-align:center;display:grid;gap:4px;background:#fff1e5;border:1px solid #f0c99d}.m-heat-material.cold{background:#eaf6fb;border-color:#c1dfeb}.m-heat-material strong{font-size:.78rem}.m-heat-material span{font-size:.82rem;font-weight:800}.m-heat-material small{font-size:.66rem;color:#536574}.m-heat-flow{display:flex;justify-content:center;align-items:center;gap:7px;color:#9b5c19;font-size:.73rem;font-weight:800;padding:7px}.m-heat-flow b{color:#df8a22}.m-equilibrium{text-align:center;padding:10px;background:#eaf3fb;color:#245f9d;border-radius:10px;font-size:.82rem}.m-equilibrium strong{font-size:1.1rem}.m-note{display:block;color:#536574;font-size:.73rem;line-height:1.4;margin-top:7px}
+.m-first-law{display:grid;gap:8px}.m-energy-step{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid #e3e8ed;border-radius:12px;background:#fff}.m-energy-step:nth-child(1){background:#fff3ef}.m-energy-step:nth-child(2){background:#eff8f2}.m-energy-step:nth-child(3){background:#f0f6fd}.energy-icon{width:62px;flex:none;text-align:center;font-size:1.1rem;font-weight:900}.green-text{color:#29976a}.m-energy-step strong{font-size:.79rem;display:block}.m-energy-step small{font-size:.73rem;display:block;color:#536574;margin-top:3px;line-height:1.35}
+.launch-vector-readout{margin-top:10px;padding:11px;border-radius:12px;background:#edf4fb;border:1px solid #d4e2ef}.vector-readout-title{font-size:.78rem;font-weight:800;color:#34495a;margin-bottom:8px}.vector-readout-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.vector-readout-card{display:flex;align-items:center;gap:7px;padding:8px;border-radius:9px;background:#fff;min-width:0}.vector-readout-card .readout-arrow{font-size:1.2rem;font-weight:900;flex:none}.vector-readout-card.vx{color:#a76518}.vector-readout-card.vy{color:#245f9d}.vector-readout-card.grav{color:#bd4f3d}.vector-readout-card small{display:block;font-size:.66rem;line-height:1.25;color:#647789}.vector-readout-card strong{display:block;font-size:.76rem;line-height:1.3;color:#334d61;overflow-wrap:anywhere}
+.mobile-torque-forces{display:grid;grid-template-columns:1fr 70px 1fr;gap:5px;align-items:end;text-align:center}.mobile-torque-side{display:grid;gap:4px}.mobile-torque-side strong{font-size:.78rem;color:#245f9d}.mobile-torque-side.right strong{color:#bd4f3d}.mobile-torque-side span{font-size:.66rem;color:#536574}.mobile-torque-pivot-label{font-size:.66rem;font-weight:800;color:#536574}.mobile-torque-beam{height:22px;margin:0 13px;position:relative;border-radius:99px;background:#d99a48;border:2px solid #99601f}.mobile-torque-beam:after{content:"";position:absolute;left:50%;top:16px;transform:translateX(-50%);width:0;height:0;border-left:15px solid transparent;border-right:15px solid transparent;border-top:29px solid #64798a}.mobile-torque-point{position:absolute;top:5px;width:9px;height:9px;border-radius:50%;background:#2878c8}.mobile-torque-point.left{left:22%}.mobile-torque-point.right{right:22%;background:#d95f4c}.mobile-torque-support{position:absolute;left:50%;top:2px;width:12px;height:12px;border-radius:50%;background:#253c4e;transform:translateX(-50%)}.mobile-torque-arms{display:grid;grid-template-columns:1fr 1fr;margin:32px 12px 8px;gap:8px;text-align:center;color:#245f9d;font-weight:800;font-size:.75rem}.mobile-torque-result{padding:9px;text-align:center;border-radius:9px;background:#edf4fb;color:#34495a;font-size:.78rem}.mobile-torque-result strong{font-size:.9rem}
+@media(max-width:700px){
+ figure.diagram.has-mobile-version>svg{display:none!important}
+ figure.diagram.has-mobile-version .mobile-diagram{display:grid}
+ #torqueSvg{display:none!important}.mobile-torque-diagram{display:block;padding:12px;border-radius:12px;background:#f8fafc;border:1px solid #e2e8ee;margin-top:8px}
+ .vector-readout-grid{grid-template-columns:1fr 1fr}.vector-readout-card.grav{grid-column:1/-1}
+}
+</style>
+<style id="diagram-clarity-final">
+figure.diagram.has-mobile-version > .mobile-diagram { display: none !important; }
+@media (max-width: 700px) {
+  figure.diagram.has-mobile-version > .mobile-diagram { display: grid !important; }
+  figure.diagram.has-mobile-version .diagram-equation { display: none !important; }
+}
+</style>
+<style id="torque-static-proportions">
+.m-torque-static .m-beam-dot.left { left: 2%; }
+.m-torque-static .m-beam-dot.right { right: 2%; }
+.m-torque-static .m-pivot { left: 33.333%; }
+.m-torque-static .m-beam:after { left: 33.333%; }
+</style>
+
+<style id="physics-diagram-revisions-2026">
+/* Movimento vertical em plano cartesiano */
+.vertical-behavior-legend{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 14px!important;margin-top:12px}
+.vertical-behavior-legend span{align-items:flex-start;display:flex;gap:7px;line-height:1.4;min-width:0}
+.vertical-behavior-legend i{flex:none;margin-top:4px}
+.phase-dot{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
+.phase-up{background:#5aa3df}.phase-top{background:#a78bce}.phase-down{background:#61b58d}
+.m-state-list.vertical-legend .m-state{grid-template-columns:14px 76px 1fr;align-items:center}
+.m-state-list.vertical-legend .m-state small{font-size:.74rem}
+/* Componentes do lançamento: rótulos correspondem diretamente às setas */
+.m-launch-components{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:8px}
+.m-launch-components>div{padding:9px 7px;border:1px solid #e1e7ec;border-radius:10px;background:#fff;min-width:0}
+.m-launch-components>div:nth-child(2){background:#f7f3fb;border-color:#dfd4ee}
+.m-launch-components strong{display:block;font-size:.72rem;margin-bottom:5px;color:#34495a}
+.m-launch-components small{font-size:.68rem;line-height:1.5;display:block;color:#526574}
+/* Carrinhos distintos, unidos por um engate: não se transformam numa peça sem identidade. */
+.m-cart.joined-cart{display:grid;grid-template-columns:1fr 1fr;gap:0;min-width:118px;height:30px;padding:0;border:0;background:transparent;border-radius:0;overflow:visible;position:relative}
+.m-cart.joined-cart>b{height:30px;display:grid;place-items:center;font-size:.72rem;color:#223747;border:2px solid;position:relative}
+.m-cart.joined-cart>b:first-child{background:#91bce0;border-color:#3d78a9;border-radius:7px 2px 2px 7px}
+.m-cart.joined-cart>b:nth-child(2){background:#f1c77d;border-color:#b98737;border-radius:2px 7px 7px 2px}
+.m-cart.joined-cart:before,.m-cart.joined-cart:after{bottom:-8px;width:9px;height:9px}
+.m-cart.joined-cart:before{left:9px}.m-cart.joined-cart:after{right:9px}
+.m-cart.joined-cart .coupler{position:absolute;left:calc(50% - 5px);top:9px;width:10px;height:8px;border-radius:2px;background:#445564;border:1px solid #263746;z-index:2}
+.m-cart.joined-cart .inner-wheel{position:absolute;bottom:-8px;width:9px;height:9px;border-radius:50%;background:#465565}
+.m-cart.joined-cart .inner-wheel.one{left:39px}.m-cart.joined-cart .inner-wheel.two{right:39px}
+@media(max-width:700px){.vertical-behavior-legend{grid-template-columns:1fr!important}.m-launch-components{gap:5px}.m-launch-components>div{padding:8px 5px}}
+</style>
+
+
+<style id="physics-mobile-phase-clarity">
+@media(max-width:700px){
+ .m-launch-components{grid-template-columns:1fr!important;gap:7px!important}
+ .m-launch-components>div{display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;gap:8px;padding:10px 12px}
+ .m-launch-components strong{font-size:.77rem;margin:0}
+ .m-launch-components small{font-size:.76rem;line-height:1.5}
+ .m-state-list.vertical-legend .m-state{grid-template-columns:14px 76px minmax(0,1fr)}
+}
+</style>
+
+</head>
+<body>
+<header class="site-header">
+<div class="wrap head-inner">
+<div aria-label="Curso Preparatório Professora Samanta" class="brand"><img alt="Professora Samanta — Cursos Preparatórios" class="brand-logo" src="data:image/webp;base64,UklGRl4nAABXRUJQVlA4WAoAAAAgAAAAxgEAtwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggcCUAADCUAJ0BKscBuAA+bTKVR6QioiEnUkuQgA2JYm7hbREDVF/sewiuf4/+yfkJ711bftX5N9o3XL155aPmn67/3P8L+Z3zj/wX+4/w/uO/RX/m9wD9W/14/yPwO/2f7X+5f9xPUH/V/8J+5nu8/5P9wfdF/g/9h7AX9h/wf/69bX2HP8j/w/YO/cz01f3d+GD+w/8v92vay//XZ7dHP1m/0P9t7kf7Z/bv2h6/fzt7YfvD0Zur/NX+R/bP9P/f/3H+MH7f/tPt29D/kp/ieoL+Tfyz/Qfl9+YHrXdszbr9ZvYF9rfqX/D/x/5CfGV7l/pvQz7Ff7L3AP5//ZP9hxsPnHsC/yz+0f9r/He7r/Y/+v/Tf6z0+/of+d/9P+i+Bf+d/3D/uf4j2vv//7hv3O///ux/sl//zesxDg3Ylt8yFchXIVyFchXIVxzCf6HiYulxhuxLb5kK5CuQrkK5CtHDjz3xH/+A/zKSemQxhTS83xmbgJQF/gxtlmSAsh69p/PkELToikGpMiwjE0G/tw17mq4z37FwlFdTjudBq/O/dRZZsEyZuR38qLd1v9ADyaQGJHNj8fVzjwNiyZz20pXRGhH9An3VBGNGR7WyMz537G599HYN7NWwwF/Lksv0eSAYFr1wUplh3xunlM8g6h8NasLGhqm44NwIc2cOA4PTsmExhL4oVx9OE6qnnTllhcxEiwx1Ay8veNjp2j9f2kpyTP3Gijhjs6Ril4ZH9oWrUnosxYfbx4dXDhV0/CR7CBqZxHyqpQXNLLaM5bKx5iVbFAGWD7ROjdvcBSaDWNAC9XI6Rbo0QtJIeWMJ1JUbGMs+gN75FulbUXQRwSIuhF9Cwr9x271+7cEBz5nGQ8mxrsvScjjHt1PYhzG4ZrnOo7GtmmidvUGqtd0TA975G272O7HFcCM+6q3ql2uXq38iFjyvrWZldOUpvK5TlbKxPKrNW0wg1qcrqqrW/SfIUutaqt/UBEsCLpj0VvBYGOrEIP5uf2tF117qisCemcoAhkOMC24Ftt4lIn2dcr48mTw5iWxlQDs7PXrBDhlJXskF6fCDxKgrrd4l6u4mfK4jp8RS361zvvEMb+zecqIJgExpYUZZs1I7pXp3WIFkyF1n+YLO3myMXSxk3CGfYrpn4iLDIE7jIfmFsGbgk72Uqu3AufFcJrhJgJK5NCKQmHzmeXgfWJiuUKusYOcOETcUGIen1hj85LcWt7zSZhQXxOTW1rglQ5OT/WzkiBJyVRsMnvFfg6bFDRlFiI02DTGiJCSZ5R9qVmD9Fe8StaPjoyZbJrOkvO+Bcl7pwPYIwG9+uhqUerUgIAf85mIsHgKUw1P/ddtjWVvkXZxbTCCLMdBDDkPth0CCyT5Ak5bx27nYNH1//ajqYNCcJD8Jcx7j6FpPnZAjc6t1DJulGCyHr7W9iNQPJfumjlAvjRq0anwuNNBLis3DkM25z98lBaS7EMRzFr5iDvA8tEM7cHZ6djrmI95GkFWD4+rR6gamW52BjtOY2xitcMqd1DNdf8K8toQ+hUARDaXxvmBYhQO8rVwZLKHV76TTuIktCH/PJR4dPCW3zIVyFchXIVyEcAD+/xP4AAByZWB7KJ5QQsotl7WMumGSVvhSzHV/949ktqdjoiWFSReVBQ/WZyuhsZaSnXt2a2/AmPHZdqfDXbClqJ7kTOQ3SsTvgekw2l1/AAgqcH40O1VtWaSKV6zEwd6PYLrWsws6m/CExytvd73u6w3LZf2a/TX1DLC5GOe8Wj+Zc20EIpWwhhH/YhuISw1Vl+0OswVJWle5ZTXi+UKpFhXEMH+Nbbc5OJPdU3H2tYywf0Saog3djtE/xAgGBNdmI1mDnruX7e961qwAocwcQv0SWh1wZO+wuzp0+4UDn9jQLlsIZy2RLy9WCDv5vItm6ZZY9KkloZLvkVN+Dd6kGg4KN8yA70EPmqKg0Wt6esSwu9o4jY3iI9RaXS0hr8i8mqrTD0d95lV5XFvlguap7Gu69B8UmqUgXNYvqOXh9Nn0R0kDSEI8A9TYslrOlH2O1N0unJxpOuqbQYZYAPK95gd0Tvrob0sHfceBunwXISY6zNg/L2GANBhOwZbOuuDJabHO6UGWaXsCyOVeuq3nXmR/HtmjegRWOpJJ/A9H00tMHDU25kItAn54m4Nr2N3/w0Vpoh3ZfD/vy11IH7tVFZIS1h/5Xa73DPnnsqRN5nl7nHXuQsvg6Eg8nH4IgEkT1NUIgrJhbbjXJ5duTmdsTISLeEiOF+eIAJSGWF8OYUvvwz+2KCBQLAxamas9eD4c1f1pzITNBwXvdv9vp009JK5rpfSWAQ8qm6pOmb0lGtIMSx9QVpC+I2WXavTxvwzgiXZD78NEAaaAUgJyNiGdruUj8sh/uiubMAO2Gjh5mjXRwD09vdQiobqXf2BEfXq6dTf/E2aS4Ax5QzV6yJCYh2SDzUTaI1E4nMPDAl2heqATdurAgUlW90Eakh35CHiD9W6Kc5W2jjDArFdNDz6mXNWP0uFI8y6wD7tsZhR/DaKHRkg1h1g/7jqyKbYFJVCDkB+eqUM6PtdRTgK7hOHkSe3Ivn316hs9B/9y8kB7oERWxaeXTxS4j/NmevkScboSt2NqKdxx3PR2uvayO9tzTQkJrj0lCQmYg3y6bgbs9h6fa0tJwbydcnSir74xOozHZ4Ap+S5aGwt0o3wA1jnFbyqM4Mvdguzzn6YDJ2/4IPJDSClLt0Nkui3QePy4XGEtFRDT3l+9P2kBuc9eRahmPNOhSWbRluX81UgUPlbCYK8YfJeghQwOBQmc+71ZbeEtvRjbY+UlDVhpjBAJy9M6m/SpFvNY6beO5v484ojkiJ/fRx3MpV8HdP7ZGsIUhKPiJOuaCbcLhBWb3XR5YzRkPtzPY9TubKCCsMLhfpmIamSGnNbNorCyVe3JdkMEcGvSGhEJs/gEZ+a4jx34lR+fc0JT/uXDujnuXXylKQ3VmswuiyLOSaTFz3tr6qAIfUTFuA6l1s7g1rTTOn2+oXrokUGqdqB+v7xSF5ZbeunUgWj2TEjgTyr/2jv1fWpEorBGFVK5PmHiz4xHoLg7o7y/Ulm32z4EFw0xl+CVTWPEdk058RSpwZKyuzT8Pqpv8TO9BhY8TVDKsz8JsYgOUUEkimQwgBfUOEjw8wtXe5X1+xfujVI5kb34V0Ud9RU6KdG/vTbzI3fs4l/5uNR4ZwtAbzZSm1LWoUHl2vkmh72dApl3SWB9UPCeiXn69fQUQU8ULAqhgCOBrrz0/sdj0P+OjMUcWdw9yVqXqBFpAAfqH+e0PbMRG0IAbggjc1Ode2fxrNagPNJ9hIXiZgr4djI4fSRGDg/zhe+vAYKRejutQEw8jWmQ2Op5xUcE2Q/NYwkBRe0Qfadqa9nJ5Zs0lDTSzlwc0UjCZwktrDpHQu376/V5IyvTqvFgIadyPhaR3Bdv5VT+VM5SL66xuVgHFzNcG3FOPA1gqnal5clH2JULAYhQwJuwuolj9wZz6iccs2pmOTFx3vkoToSgirdj402M/gej4uXlsXk+wBRPQ4NzN7wBAxpXTqM0ZzAcjRUwFfWFtEupIjzNSGkI203Ma8gXTobAQFwbKHaO0LjHoaLjNeiShfK7jbZwXy1pU7hpXh+yfDXSYu0KxgO+2KoH0F1MCAJUzTbMkqYejHtG+aP88DqK6mJAgllKfFmxpPuoFPeKwQSIaxNaqr5EPYFZbuLjjz7UfiYnAdQW+NR27FYtVLphJPPgDuJJoBrsNW6sA2VFcJyFxCbgJT8CWdzR5ZYUjlAL+0dMn2byizpK3BWnKnJI72tO/caCDewzR5zhAX9c5p9vXJGoclFVD8/+gDRb8+kwzRZex6PPr2AFTIzbIVjjDH5kjZEXSc2NQOqJ+iAr5ZsIIQgrBhAcE+O/5udBAGBcmI6XdcEQMiHrsd7NKHXPkFz25rGbY/CWOieVO95UPRBTfnDa3HESsP8YZ1kwQaKfVKeh62j6fBVootAl3DCBYGRd3kTN3SQfYQuRsqbYsv6Nw+yeIMtk0m88tO0eSjQyosfYH9Pkg1C1MFoJi5bCi01NWmQlKFhWv7okjjQW5l2/7hnwzHTkYoBAhFoBgHpOAqXUp/JVcgTBwq4Z53qVdw+HuRQV2hTGTnI5y89SFlMLN+bYfTqLqZgN/yva4nLkhm5HQxNy0+c80LNxidrUKcQ1MpPFTu/5lWA+4tVN1Z+c7htCDfCqkA7n1VpQKou3jY3NF3Zy0NgOZ5GtLcqSGWnkspnE4XCfheOJvoiRpGHFWfbj3IuFmHdK0vARMmwzP4hMIYjmn2OQh3B9SsvchwnrI2x9Gx4yFnzbsAZuvM290Wv2ccWjnxY95CrPySBGtvzq6n/Y79XiZ+mxxjbmjWXAazxx0KI1dIVMLVV+vVT6PshfxwNGFrxgPpNQKHm7tsGqPvYPZRyEk/5G+fZWkdIgHv/qDw0nqdHU/2h9jqKaXWmmYYnoN1HCllWh06TJXqo3O8sWEMj96PcNemJYVSlkryfWJv22Bep6oVtgBHbz4ZVCrR+BFI46Z87FU/arFQQ4Wvyci3zUOhod/4I1bbno7Z4o24sdnGty/2nc2bNsrSROCm37vpmeoU2H+d3ohEPAZTI1zqO+SL0x2yWYLjYpq+v53/DmlL4/pqm3e56Uz/gBlipSXw+yYFMbzNipFXAFKnuKa5YFx9FLnMFLpAsLiL8BZ4oMUtslLdy2J1C72Arn5KfVWBRe6Orj3hSMz3gC414VtsYm68LPG4L6DI4R/BzSlJFDtWsyfmdBaoPJKn6gI9EuSGSqoVikOfSPwRo0mCW3ff+DXnxpVcMeteH1/d1NT8mS29BPAmh6P2eg/ALZhn/5es7UlIw6ynQ2zRBuR0jZO62cM/x83ci42BS3LJgpTjoSiPmUaqzpVMMDa8s/45YFw7PW8ftejTrm2+O7PLo3vSfCkp572JNYP0Bi/oz8GCbo2D0T+GoIaQVYlU7an0ab7bor47LBLQ6b0rtVJOe7+/ZCt5DeaL7bSmOD3Ly1uquXDk3QWfewoJR6skAsEVLHnWKNJynWLaDwPHLkv0H4KVC1vhrX/WHwDLW5MI+BId2o6RY7J84k7vqK1NGMPLvalvNN8yqtxFKwDHsH0/xceoT25MD7c2TmhjGXeFgXUyFEOm2N9LvhV4l0qr8yisNFtR2k1fR0gZB/juGgmEVcEY339uVKOZ/Tnp60+JgDHxHEjiA84n9lyXw5w8tufgXKHWsz5URhTylv6sEcX7km7IbmFlF/Tno96md+Kpd9cUFb35gE8b9TcJLxSSB+0Mv4pNGp7yRMKnfWtrVElsme/2Po04bSxaiVXpd1/j/iQufLaxcLaFXiVFYRPYBTCwQd6kLrrJ2i39WCOM0f4BvlQ9B+U68xroL+7GrB1u9LxPEyKEXPTor/DlRvS14FYuM8hAfpimIeGeSnkw2yR12LShNnE4RpqJNlfT8MLoAF4qnX91S5nyx7xgQyIO0bcxcSwj76ykyt+ZoXajZNjYSOm+pLH65YbpY8FPBHc6+w7K6LqIbGVPfjLvRngtpl4Cr2rS3uJVvK3S8PBv9wnqoxz6bZauAhQqpUvESiw3AZfGYisfluqfmCRDPaYKF6K8jXbpLTLOW2jHbXDlMztdUKoYTlNLO3Zdlm1b5k4ABK8qbmwsX+eysriVEd5MfVU2bkts6qSGnAM/vrAWgCUWM0UaCEEoESCJfqi+rtThD8/q57H9cgEkCvt2qYNjD+XA3K30qenQKqdaSflGZBi01jT72gYe8JJ+s8XGP8qEdeRyX6tqZI9EwzPnG74EBGBfQ32XbPHhlod+r6dkoR3Fe6BHq/GS3yFhl37Zcvxhs/gAeYGY4YPtIPMR8X1WpUaGDWhqVym0/8715NX2ZHYv6Q6j6pE3hXMx/AsVJQhAjSuve6JMX5PlEcUbHPmIxWElUm9TK1P9GsnY00yEJ+u6lAOs7RZTWS15Goc/tQecsKOe4Lz6ZNXi3O9bjAd6ODrhGRLX3v+F5CPcrmn/eq83D03WxnvJjCzp1FdzCdbA/gF5BNe5G6xtDYfhHc94bsuUOFicebU12dcZHAljCIXOYzRaL3tF0Uhf/eVLPd+dwLyQXrJhBFidiNtu3Xd7RiNj0jOjwKCAUeX36w+5B8FfElvV9O4nePZE1H4RbPKrsSOgfEwgRRZiuaBF1wQLiSw/84R9Wse5BzB2oki3Oz2Oz1lr0ekN6X8eG8nsL1PojloMHnx8KG4oO90UT/hhlWfVn3ff/mnqOxLJWBGkGgzjM2FMDJ/Ib4v3UyR8djE+ZkANp7tB/ydsgTH46D120hg6OkiDvqEoa3ISut2U9Iy9FHMOEbtXBDhIX1X2eU1BzLga6vFu3U5io1vBwIyIVmFH01R1o6R592GcauB2iL347wkM+WyFZFTqUIwP9v+8C/dH7aAwX+0MzJlPevPMODdCjap/fo5NN3pw9oqweYYZyuTf9NOUGztsGJD01hRMCPCtzaGZrwwlQ3FhS6RQuiFzmiDogxl1aBbm2g4aXjcq6gJ3bpKXMqvO+0qyqSLECF/rBV/08cn7Psz+hV5xpvsX1j7D8o3L/sGrTqRDK657MvP1piDGXcWeVY+9B/4SdTQg3udyhjXtT89XX6YLdaSAaS3MGKtTE4r6CBmaWwM0sbPbCVqoHpFH9Rc01ItHiWxsytQu6h2ac3RWsVZXaY9vym6iYRPkIbrjY2t02j/oX2KFEZ0n7k8U2EjKn8V3TY2LDk4qkR8O+vcRzkliSVhk/Wa2AZ4mER7tUXWQObuSkKB0Rs6zeRmzxKApTmntb34bFlZ0nh4ZVhL7XzOXOASljjz7FQP/d/BChBRMmXnDEb8YqxkW3pO0rR+QAdCfiWCD58hwlvOziMbr5ix7qqgJSGvj4oECW8xfiG9BnArbYkjS+gBSCqDndn22LCKfaziGKZjLj/CI7H46qcRrpvaQpD9UsLuyGtDhFtvNX8I1SotEYK2Jdj0Dfl3WgYcTyHlZoWE+SwbG7I+88pkwHwN4jLopmW1wyRquKX5cQksMRAFHgcHefj5+JQax73htGKVLVgFVhQ3mGA6atuVA+OxwomyMxsHKqN+EQbIUswNzLDRl6BR5oOJa587t7Aby111Zi01gcxvJZhcQuQM+YwmEfqyrhdFj6VPQbz+0+V8OMM2NJ85kIQFHzszdUCOg9OjbHgBEMLdbBNHgmwkEgNAE7hMZbNSvrDr/wAV+nxwgaD4F4ADMMxg7BQRmyZtyr3a7/Il/ekGAYNb0M8zcwGiA+TO27frvyQvqB4C/B6EMHqL4O+mRwu+gmenaCiYjpYdg6zaH04yWeNo6lHixZzGXNvaHo1IQkM7xs/Ucdo6VqpnJUSfruEu6djEsUUY8MXFHw4QgnVcpmTN3vKNZVUbsfRNAERmmKDpxIq3ay+KAP/sh3/8prdqN1qDpFKCNf9w0eOuDbxEWmaM8ysZFuvqPPufOYP10VsfWVCDU49bIGFmyaQPNGVafAQThaOLG+2s/+364bG6eVfroclAWFWIn8ALjHVcyG51WbfrivO/pAVpWu6d9JqbMzX2YhfyY5bKjSELw1lXSq7KM39MJs4T7rc88f+IsmpIiLK/O0tbrj3kicgkGp8pa6jeQbGHvr77BQkHTX2YQd8PrSne+3GKktbGCQue07/tPbaOB6w4C5RYvN2Fav+RFg5tv7CgS7sVwjRo/ycukalQeopOcnfIn6Nle9cYTBIjqfxbeUiBZyb+YaGlPESSAoLJQKvyvelou/6M6311TNiv8peaiHwM4xlSWMlE2DR8hCG3T4fbCL8Awqv1agVe0/zREtyOcRIAu4Fx+B/igUKqpXeRK5gpqGJZuv+53cIDvIuygmJZbgZwkpsYExkx0ZdZIFpFB0fc1Du17H3s8oUyJJ8IdmMGgI5XAy4vR/lPalUo+91oIeAm6tzn7wMqR4OcZvUaTowET8qAdVIAd3ebKKp8sz+RsTl81k+VnsTfUc0Gu/codJUJ9I+nlKFDBqOCT7pjk4UpzdML74wcEcE1GrZ0MnPr7xsn7FD96URkqDLJu6nub6Yyik6OJSMsNezaau6TZ0X/iUzKNnzUeF6R82kv1npjcmXuZ92kU+rDYHHtoLBDzjxQH5DQqDa0Syl5vVa95bnwVShZsLyy1n6Y2nWeyMYQI6uBTNh5nSDBwJqSwhkPu26McuEjCa4VKgoTL8CPfrNVb0s+ZoREVzTKF999GXLIpluQRvqvjtqk41oTZCPxakDyhR1xykJlHD8gBMNSVu/Kvpch12VMLOgWfuEiBZmOwLt9pKnrGIiKpC1eGa1EIqpWr5Mg16wtOKn3ql1vvrxy9h5UwI2gdpEFIEweoJMl46SVg+VpnWut2T3NuQ69pWsgVxZTtwt14GxS7AnoBfikwwANAXtKm5k0Xagwp8bMOWvbvtZpiQUlEAZjeQ9m2M35lNeAaZqXuCSvDtm5kqExh+3zLYknWNrbpba1sOsIgGQIObdRfILPBrEIvoHnjitHH4flLqRDVSydlOVBtPeM+KrKH0A6pFYdY57JQlQAvB/IbEJ+RGt88gJCu6cnAAso7wDli+iM4WnxAvzII2aHjX3Yonzi4cxEAk8YAYd/gPSC7DFKVYyhfX+3z3G/QaWwILBpcUJDmk9+I+YXJvZ3jD14WSRf9Cc1czdH5pUyia4PrdkpgwoMb3SjoetEuKiOcPZiqQw+i+5CFejMTyWe/u/zjLkIOb6Xpxgd29WdZ1yDiSntlogiWWTqhS70TZ5bIMKIK9KIUNaIWCRKS2JSv+sC0za5c+f7xeZc1gDb5Mi6e7Chcsus/H+jaUYb0bwUEVBkzDCNOZ9+t12XLkT1ICevA66/iQ6vJhrtOA9XRweaC6cMK+LnYh8PmNRXVNL/Yg4LUHixPyZOQn+OOv5EuKp1/QlOIVJS5aA0hcVDisCOlBRJ6G32+F5ppc95OqQ7oBj1Qunvr1yUWGp3QVvZureGw8efCo0cuKQE5fDi7FPF/ts8TY9xQZwJyBqWe59anZJkYqpn3z52Zm+g5nH+kzYgct+ylWF18e517GBlzPUHneetUkBVNj4SvKlE4NLHwpeS21kj/OQVxEMxkqpd3sPZo879XD4VzeOmMSPYK3ujHjVHSloGcVXYlcvcj/uvyK7thzVqp54l0F/kHOO0O56HzskVHMIvBZSkWIpOqixgVmN0I33+SjjrTYIErMZ3ETmTI4ymuXY0rF4LRvnRq/xCW7vXJuHhKwH8Mrvw/GpkVa+i50rNoBWYwzUGviSrV88/Wcuj40dX/03AqIT0tV8VxVNSEFAXx/2MD48mWfLUd2AaWH3zRFbwwr9w5FLSDGQDXTKOWt9tIryikL7qLiN/OrqN346rOpf1DQfHGpyPNc/aRfCZlCzHA2afkdHyKjYDYa3g3Wkph5armX4D4+o0dUewQ3IdkWWXNa9WESERmRqSuCH76A/4LNhMzXIWNBuRSoU4C7W0OTxHU0lJOSHl9aAFgza+H2N5avPn0B/P0g15I9qfawH0/dQSUFhtJ9TI8bTLzT+NDlS2WWgwt7QsQJYA6kFMrJu3YKIFKdyAciL8Tap6k+Fw5bgYp4SagPDMUkBM/xPSm28GahJ77eaDbM4T2QE0RsoxevqqGxyjeIqsiXUyTlv4IHx0235pBPrPyvVSCiWmKGJUzWmrD7W8HVniV2ynCnvKD504eKVEHm6ndQOpcrl7t7cH7MJWKqalCqgYzFi4+jk0di4vqL9u+8MJcUBBnzU96IDtgWgz9gIv85eILSl2UOcIMtiMdyRC8jWl5dARb7tpTPLVleVFtD9FMD+rzF/LtB+p5k+vm/orvGySgPre5ANWHurag6FEaOK3CdVAW45XDc6iCc4v6o1vZf7inQQWUTy8pJpZc1vaOagZJE94z0PCdjeursZo6KgsXLMzoYEXsguJMFE6yzQKiuTQvDyP1D+Nz08nyDSZ8ckKZCxNe8B9IeK4kKnebgQSfaUVVJXi0lVNAAHc5f58ZLeRU6BKFxFhyq8W9HGfI9eLdK+jUxpDi1MORUzIeaqRLIttawmUpRfhIpazkl59L0xpfqHcNXORIWSG+17RFt3RLAJbCUDnmCAFabiXq1R7Hr++wY6L7YiG68b61Sk0rU0Q0nHy6wQDGw+PtV3BHpq/ZkLkMQ1uw9q3Y89wCRfDaQbrGH+FOZagUwGDy9SvoFXM1gLhZFQ50MhXN37KNlnQJztzDZzdTbkx3GdIJT/eEf5WNiZUDWHSaGZh5aR+SGmCCPH+1kspGiVX1hDOE3c98O6a1tdkSIDuM1Jl7d4+6s+UfOlXgXYtaQWKectM+5F1bhjRjBFxP/bWJxTt/zKDKyun+iUfQWCR+XK5zHs7bXuk2k7BUJ0cIBDMXpS16irlYpmE16mFdxmeJtr0h86Wr+PfIRn9f8uM0Spnec4gr0k7MNb7h5hOGK2Biw2pMjI+xp3YpWxI0WK1Ikqan/xxI89y6xgN6Ul32LN18kICFVZCm8KgSybCPnxIgt4JAiNxXIlzqVnec6+hsRklUywlnYIMEMIa3zcJWJDyBCJQz9a5kqUceHwjLQ9THkzMmu0eMNM29sHk8f5OZdiFQd5ykLT8hwHTt2aJ4kF8X5P6LT4uQR7+v/1X4GtMfswzLO+VAqXHLkzrb7CErilIfIur6p/qzX/g2R3D6oEEyUUhr68TI6W8/Tj7fX2b/MXW3YpG/zC6eu5PcrJ52pDXCApta8FXau1y0QilRy+v2NmLeFzEn1kEjFxixbu/NUXdA4wgikRLWxm3iacPmJk/krIc983lxFhOqkotE17GwsdeVSXbuDSkEh88w9qYnJN7slIZKfJq1Bjp58L2spur6t1/scDr/76euncP0XYN7wFRE2QaOlgExbkSaVglk0pb3cwHOlc2H1xvDEGVxs0sbiT0ldXECYTtE9LT5PzgqKnVmlBTD83/UiWZXQyCA6xJoP4o9+P5dD05nC4UgExVt9C8y1toNbaefEn5wXXbiINbRKc4mnhcuG9V39XYHnNsYck6o4d+ncUO/b0sakLLwCe8/SXXv+wMwhA8kiR2VvoEJiknVe1s8kE5wxerlNYAbuF0nG13JWm/ENF0xBKeSZ0ST5hh0SFVzsJmf+KHkOkFkfEuLWy/ojsVDxDjStztc7VtZI61oGNgGodLsZWYnSqB4+/yH17pV9/qBAAFq4LoI6FgZLrHI8pBclHV/o40NZEh9cKqxizg5yFi1wejOqL7XXpeZZO+k9wbmyFiFHwCqbLwZ+CZqEDyzoo9GrY3i+4z6ZZKvLlOfqWdJiCjRH1rSAGkZ2QgmSJTWF18IAoW5drZnk/JoV01OvZY/3Yed5iG2BFmBbzBpGjLbErO6NgE9uqg2TIaFgkC+FPMi2kM6TJ5rOkuXY6R49Ub2zCnr0wgsOL0K6Tn+DPu4rXgeqZ4ltXqfLvRt212mq/CKFlMDVdV+GBSGAs1nxsYUmP80TRpZYMDyEalaG3m+0gPsMW61ASMWRd/kh3wsBn/u/JvbIiiYAPaajjBENxLE45TJ3QEIaNd5oQ56wRwij+NSZ3T6q9v7KPL5RPB807S70k1cuXqxsb9usJfhNaWzz6PzXIJ31uN9PTtu99xCfhWVWZbFlRuzNEP5PJVKwNWdP6BAcyWKR1oV+F7FsB9LQ/KO4oR/LQenT2zZTd/LvB2Tf5ZWAzYKG1yhPFcOHzj4OdiJ7C8AlKzHiZDOlbGMXUPJh6iy1KGH7xFXII7XIZPLeE8ah02sHhP0swKesJmMATc3d1WfVrmzXYam0dN+B+jIot90K8Cj9uJUc7uuvw6QbJ1/sszlYa1VkbgZaGZMDYOHfTJVyaNt5wZ6KIjE+R9ReTxsFIhL47qDpIrj8MXRpe+wXBX5q3KZtsLe70mnPLlTmZ9j0OJ5c4er4M0pdx60r/kwkYx8+AeUiLsosquUwqB95LobsnBSO1aK6PUjTUlrkudlK0wev9HW5PjeNTaWh6OPWVZ+/6M9QjJyMx5m0qfi3f/pv2HqVVhCb/miXvtZUc4xcBLeO3skD8LOQsbHr97MFua+A5oLfVXwlFZRsf6c8OeC4wyARTg99+TNQ2dClRIwV6/ieWHB0maDCu//Dji2qMrtjXG6XaWnOiVo3Dew2V/sHJGtVzDtQGx7B976Sj0Mzx1SjFitbrUBCaBF6q5M2A66Cjw1Fw3QIouYMxSNCmC39vkqCkNNIEnxebQSyz4pXvzpZK36LZynUGmhZomrneryzkSiWjUJn3WIYuIqWiH8nkqlb8Jhwu0HAoXETB28Cf8ShscGVrGX18FLF26lNOpXMysPBPd7DckQgNW7T9R5HVDbxN/Msf5H8PnFthn4MUgDcNGtBE38mMisEXky7wcmFGDMWoGAVqEWs1PVk6qHbo5TOgQgZuDVercwuHAoGX65Of0wn5rPmRSN3/FE6NV6a8urCCjCn9A73NNSSG63MVLkZ/u8aq6clAvu9NaFG2Y1Tl9AdnOMoqCkl/e2QLTTTVeqwg/X0CNCx6lhQddErZKBbFsxnID9NHoSxXuqW44mx+uXpBK4SrVH04+YTritBUmAOzyp9AEFo3Z14qhXV1nmM1c04V3+nFxc7sOxrKKa4IO4hxQHTe6Ltvg9z3IBuVOuSP26coYGYI7ZO5+6yMW/E1nHEtFJB0ukR+Q6nnR2uU4JGQ2c0j79xFuyCatBqb80EkiQ9IOV6o9esYC4AAAAAAAAAAAAAAAAAAAAAA"/></div>
+<nav aria-label="Navegação principal" class="nav">
+<a href="#inicio">Início</a><a href="#mapa">Mapa</a><a href="#revisao">Revisão</a><a href="#simulacoes">Simulações</a><a href="#questionario">Questionário</a><a href="#resultados">Desempenho</a><a href="#referencias">Referências</a>
+</nav>
+</div>
+</header>
+<section class="hero" id="inicio">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Material de revisão • Física</div>
+<h1>Entenda os conceitos.<br/><span>Resolva com método.</span></h1>
+<p>Uma revisão visual e interativa dos conteúdos indicados para o 1º ano do Ensino Médio, com exemplos, simulações e uma avaliação de 40 questões.</p>
+<div class="hero-meta"><span class="pill">1º ano • Ensino Médio</span><span class="pill">10 núcleos temáticos</span><span class="pill">40 questões objetivas</span><span class="pill">Uso offline</span></div>
+</div>
+<aside aria-label="Resumo do material" class="hero-card">
+<div class="big">40</div><p>questões para verificar a aprendizagem e orientar a retomada dos conteúdos.</p>
+<div class="mini-line"><span></span></div>
+<p class="small">Preencha a avaliação no seu ritmo. O gabarito e o diagnóstico são liberados somente ao finalizar.</p>
+</aside>
+</div>
+</section>
+<main>
+<div class="wrap">
+<section class="section section-shell" id="mapa">
+<div class="section-kicker">Visão geral</div><h2>Mapa dos conteúdos</h2>
+<p class="section-intro">A sequência parte do movimento dos corpos, passa pelas interações e pelo equilíbrio e chega aos processos térmicos. Os capítulos seguem a lista enviada na imagem de planejamento.</p>
+<ol class="roadmap">
+<li><b>Movimento vertical</b><span>Capítulo 3 • queda livre e lançamento</span></li>
+<li><b>Lançamentos</b><span>Capítulo 6 • horizontal e oblíquo</span></li>
+<li><b>Dinâmica</b><span>Capítulo 8 • forças e Leis de Newton</span></li>
+<li><b>Trabalho e potência</b><span>Capítulo 11 • energia transferida</span></li>
+<li><b>Quantidade de movimento</b><span>Capítulo 13 • impulso e colisões</span></li>
+<li><b>Equilíbrio</b><span>Capítulo 15 • ponto material e corpo extenso</span></li>
+<li><b>Termologia</b><span>Capítulo 18 • temperatura e calor</span></li>
+<li><b>Dilatação térmica</b><span>Capítulo 19 • sólidos e líquidos</span></li>
+<li><b>Calorimetria</b><span>Capítulo 20 • calor sensível e latente</span></li>
+<li><b>Termodinâmica</b><span>Capítulo 23 • primeira lei</span></li>
+</ol>
+<div class="note" style="margin-top:20px"><strong>Convenção para os exercícios:</strong> quando o enunciado não informar outro valor, adote <b>g = 10 m/s²</b>. Nos lançamentos, despreze a resistência do ar. Confira sempre a unidade e o sentido positivo escolhidos.</div>
+</section>
+<section class="section" id="revisao">
+<div class="section-shell">
+<div class="section-kicker">Estude antes de responder</div><h2>Revisão teórica</h2>
+<p class="section-intro">Leia as definições, observe os esquemas e acompanhe os exemplos. A tabela de fórmulas ajuda a escolher a relação adequada para cada situação.</p>
+<div class="topic-list">
+<article class="topic" id="ch3">
+<div class="topic-head"><span class="chapter">CAP. 03</span><div><h3>Movimento vertical</h3><small>Queda livre e lançamento vertical</small></div></div>
+<div class="topic-body">
+<p>É o movimento em linha vertical sob a ação da gravidade. Na situação ideal, despreza-se a resistência do ar e a aceleração gravitacional permanece dirigida para baixo, tanto na subida quanto na descida. A queda livre é o caso em que o corpo é abandonado, isto é, parte do repouso.</p>
+<div class="two-col">
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Movimento vertical</span><strong>Na subida e na descida, a gravidade aponta para baixo</strong><small>Compare os vetores de velocidade e aceleração em três instantes.</small></div>
+<svg aria-labelledby="d3t d3d" role="img" viewbox="0 0 800 410">
+<title id="d3t">Lançamento vertical representado em um plano cartesiano</title>
+<desc id="d3d">Eixos x e y, trajetória vertical e três posições sucessivas da bola: azul na subida, roxa no ponto mais alto e verde na descida. A velocidade muda de sentido, mas a aceleração gravitacional aponta para baixo nas três posições.</desc>
+<defs>
+ <marker id="d3axisArrow" markerHeight="8" markerWidth="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#506477"/></marker>
+ <marker id="d3vArrow" markerHeight="8" markerWidth="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#2878c8"/></marker>
+ <marker id="d3gArrow" markerHeight="8" markerWidth="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#d95f4c"/></marker>
+</defs>
+<g stroke="#e5ebf0" stroke-width="1">
+ <path d="M105 90H730 M105 150H730 M105 210H730 M105 270H730 M190 45V330 M275 45V330 M360 45V330 M445 45V330 M530 45V330 M615 45V330 M700 45V330"/>
+</g>
+<path d="M105 330V40 M105 330H748" fill="none" stroke="#506477" stroke-width="3" marker-end="url(#d3axisArrow)"/>
+<path d="M435 310V70" fill="none" stroke="#d99a48" stroke-width="5" stroke-dasharray="9 8"/>
+<g font-family="Arial" fill="#506477" font-size="17" font-weight="700"><text x="80" y="46">y (m)</text><text x="748" y="355" text-anchor="end">x (m)</text><text x="450" y="326" font-size="13" font-weight="400">x constante</text></g>
+<!-- posições sucessivas em cores distintas -->
+<g stroke-width="3">
+ <circle cx="435" cy="270" r="17" fill="#5aa3df" stroke="#246aa4"/>
+ <circle cx="435" cy="85" r="17" fill="#a78bce" stroke="#6f5398"/>
+ <circle cx="435" cy="175" r="17" fill="#61b58d" stroke="#287a58"/>
+</g>
+<!-- subida: velocidade para cima, gravidade para baixo -->
+<path d="M350 263V226" fill="none" stroke="#2878c8" stroke-width="6" marker-end="url(#d3vArrow)"/>
+<text x="336" y="218" fill="#245f9d" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle">v ↑</text>
+<path d="M505 250V307" fill="none" stroke="#d95f4c" stroke-width="6" marker-end="url(#d3gArrow)"/>
+<text x="520" y="307" fill="#b64e3f" font-family="Arial" font-size="17" font-weight="700">g ↓</text>
+<rect x="525" y="243" width="170" height="42" rx="10" fill="#edf5fc" stroke="#cbdced"/>
+<text x="610" y="260" fill="#245f9d" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">SUBIDA</text>
+<text x="610" y="277" fill="#405366" text-anchor="middle" font-family="Arial" font-size="12">rapidez diminui</text>
+<!-- topo: velocidade instantânea nula, aceleração não nula -->
+<path d="M495 102V158" fill="none" stroke="#d95f4c" stroke-width="6" marker-end="url(#d3gArrow)"/>
+<text x="510" y="158" fill="#b64e3f" font-family="Arial" font-size="17" font-weight="700">g ↓</text>
+<rect x="205" y="65" width="155" height="43" rx="10" fill="#f5f1fa" stroke="#ddd0ef"/>
+<text x="282" y="83" fill="#76559b" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">PONTO MAIS ALTO</text>
+<text x="282" y="100" fill="#405366" text-anchor="middle" font-family="Arial" font-size="12">v = 0 por um instante</text>
+<!-- descida: velocidade e gravidade para baixo, em linhas paralelas separadas -->
+<path d="M382 188V225" fill="none" stroke="#2878c8" stroke-width="6" marker-end="url(#d3vArrow)"/>
+<text x="382" y="247" fill="#245f9d" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle">v ↓</text>
+<path d="M515 191V247" fill="none" stroke="#d95f4c" stroke-width="6" marker-end="url(#d3gArrow)"/>
+<text x="530" y="248" fill="#b64e3f" font-family="Arial" font-size="17" font-weight="700">g ↓</text>
+<rect x="525" y="160" width="170" height="42" rx="10" fill="#edf8f2" stroke="#c8e5d5"/>
+<text x="610" y="177" fill="#287a58" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">DESCIDA</text>
+<text x="610" y="194" fill="#405366" text-anchor="middle" font-family="Arial" font-size="12">rapidez aumenta</text>
+<g fill="#617383" font-family="Arial" font-size="12"><text x="435" y="385" text-anchor="middle">Representação esquemática · posições em instantes diferentes</text></g>
+</svg>
+<div class="mobile-diagram m-vertical">
+<svg aria-label="Plano cartesiano do movimento vertical com três posições coloridas" role="img" viewbox="0 0 340 290">
+ <defs><marker id="m3vArrow" markerHeight="7" markerWidth="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#2878c8"/></marker><marker id="m3gArrow" markerHeight="7" markerWidth="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#d95f4c"/></marker></defs>
+ <g stroke="#e5ebf0"><path d="M42 55H322 M42 105H322 M42 155H322 M42 205H322 M42 255H322"/></g>
+ <path d="M42 258V24 M42 258H325" fill="none" stroke="#526779" stroke-width="2.4"/>
+ <path d="M177 242V40" stroke="#d99a48" stroke-width="3.5" stroke-dasharray="6 5"/>
+ <g font-family="Arial" fill="#536879" font-size="11"><text x="18" y="28">y</text><text x="325" y="276" text-anchor="end">x</text></g>
+ <circle cx="177" cy="205" r="11" fill="#5aa3df" stroke="#246aa4" stroke-width="2"/><circle cx="177" cy="55" r="11" fill="#a78bce" stroke="#6f5398" stroke-width="2"/><circle cx="177" cy="130" r="11" fill="#61b58d" stroke="#287a58" stroke-width="2"/>
+ <path d="M135 199V178" stroke="#2878c8" stroke-width="4" marker-end="url(#m3vArrow)"/><path d="M220 188V235" stroke="#d95f4c" stroke-width="4" marker-end="url(#m3gArrow)"/>
+ <path d="M220 68V108" stroke="#d95f4c" stroke-width="4" marker-end="url(#m3gArrow)"/>
+ <path d="M112 143V168" stroke="#2878c8" stroke-width="4" marker-end="url(#m3vArrow)"/><path d="M220 143V180" stroke="#d95f4c" stroke-width="4" marker-end="url(#m3gArrow)"/>
+ <g font-family="Arial" font-size="11" font-weight="700"><text x="77" y="158" fill="#245f9d">v ↑</text><text x="234" y="236" fill="#b64e3f">g ↓</text><text x="234" y="109" fill="#b64e3f">g ↓</text><text x="86" y="184" fill="#245f9d">v ↓</text><text x="191" y="43" fill="#76559b">v = 0</text></g>
+</svg>
+<div class="m-state-list vertical-legend">
+ <div class="m-state"><span class="phase-dot phase-up"></span><strong>SUBIDA</strong><small>v ↑ · rapidez diminui</small></div>
+ <div class="m-state"><span class="phase-dot phase-top"></span><strong>TOPO</strong><small>v = 0 por um instante</small></div>
+ <div class="m-state"><span class="phase-dot phase-down"></span><strong>DESCIDA</strong><small>v ↓ · rapidez aumenta</small></div>
+</div>
+<div class="m-key-note">Em todas as posições, a aceleração gravitacional g aponta para baixo. No topo, somente a velocidade vertical é nula.</div>
+</div><div class="diagram-legend vertical-behavior-legend"><span><i style="background:#5aa3df"></i><b>Azul:</b> subida — velocidade para cima; rapidez diminui.</span><span><i style="background:#a78bce"></i><b>Roxo:</b> ponto mais alto — v = 0; gravidade continua.</span><span><i style="background:#61b58d"></i><b>Verde:</b> descida — velocidade para baixo; rapidez aumenta.</span><span><i style="background:#d95f4c"></i><b>Vermelho:</b> aceleração da gravidade, sempre para baixo.</span></div><figcaption>Mesmo quando a bola para instantaneamente no ponto mais alto, a gravidade continua atuando. As setas mostram direção e sentido, não estão em escala.</figcaption>
+</figure>
+<div class="info-card"><h4>Subida e descida</h4><ul><li>Na subida, a rapidez diminui: movimento retardado.</li><li>No ponto mais alto, v = 0 por um instante.</li><li>Na descida, a rapidez aumenta: movimento acelerado.</li><li>Ao retornar à mesma altura, o módulo da velocidade é igual ao do lançamento, no modelo sem resistência do ar.</li><li>O tempo de subida é igual ao de descida quando o corpo retorna ao nível de lançamento.</li></ul></div>
+</div>
+<div class="subhead">Equações úteis (eixo positivo para cima)</div>
+<div class="table-wrap"><table><thead><tr><th>Relação</th><th>Expressão</th><th>Quando usar</th></tr></thead><tbody>
+<tr><td>Velocidade</td><td><b>v = v₀ − g·t</b></td><td>Relaciona velocidade e tempo.</td></tr>
+<tr><td>Posição</td><td><b>Δy = v₀·t − (g·t²)/2</b></td><td>Calcula deslocamento vertical.</td></tr>
+<tr><td>Torricelli</td><td><b>v² = v₀² − 2g·Δy</b></td><td>Não exige conhecer o tempo.</td></tr>
+<tr><td>Queda a partir do repouso</td><td><b>h = g·t²/2</b></td><td>Corpo abandonado; h é a distância caída.</td></tr>
+<tr><td>Altura máxima</td><td><b>H = v₀²/(2g)</b></td><td>Lançamento para cima, medido a partir da origem.</td></tr>
+</tbody></table></div>
+<div class="info-card"><h4>Exemplo resolvido</h4><p>Uma bola é lançada verticalmente para cima a 20 m/s. Com g = 10 m/s², o tempo até o ponto mais alto é encontrado impondo v = 0:</p><span class="formula">0 = 20 − 10t → <em>t = 2 s</em></span><p>A altura máxima é H = 20²/(2·10) = 400/20 = <b>20 m</b>.</p></div>
+<p class="small muted">Erro comum: considerar que a aceleração é nula no ponto mais alto. Nesse instante somente a velocidade é nula; a aceleração continua valendo g para baixo.</p>
+</div>
+</article>
+<article class="topic" id="ch6">
+<div class="topic-head"><span class="chapter">CAP. 06</span><div><h3>Lançamento horizontal e lançamento oblíquo</h3><small>Decomposição do movimento em eixos independentes</small></div></div>
+<div class="topic-body">
+<p>Nos lançamentos, o movimento horizontal e o vertical são analisados separadamente. Sem resistência do ar, a componente horizontal da velocidade permanece constante; a componente vertical sofre aceleração gravitacional.</p>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Lançamentos</span><strong>Uma trajetória, dois movimentos simultâneos</strong><small>Na horizontal, a velocidade é constante; na vertical, a gravidade altera a velocidade.</small></div>
+<svg aria-labelledby="d6t d6d" role="img" viewbox="0 0 800 455">
+<title id="d6t">Lançamento oblíquo: trajetória e componentes da velocidade</title>
+<desc id="d6d">Uma trajetória parabólica com três posições. Em cada posição, a componente horizontal da velocidade aponta para a direita e permanece constante; a componente vertical aponta para cima na subida, é nula no topo e aponta para baixo na descida. A aceleração gravitacional aponta para baixo nas três posições.</desc>
+<defs>
+ <marker id="d6o2" markerHeight="8" markerWidth="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#df8a22"/></marker>
+ <marker id="d6b2" markerHeight="8" markerWidth="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#2878c8"/></marker>
+ <marker id="d6r2" markerHeight="8" markerWidth="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#d95f4c"/></marker>
+ <marker id="d6axis" markerHeight="7" markerWidth="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#536879"/></marker>
+</defs>
+<rect x="18" y="12" width="764" height="276" rx="17" fill="#fbfcfd" stroke="#e2e8ee"/>
+<path d="M70 260H748 M70 260V38" fill="none" stroke="#536879" stroke-width="2" marker-end="url(#d6axis)"/>
+<g fill="#536879" font-family="Arial" font-size="13"><text x="54" y="40">y</text><text x="748" y="280" text-anchor="end">x</text></g>
+<path d="M70 260 Q400 -10 730 260" fill="none" stroke="#df982f" stroke-width="5" stroke-dasharray="10 8"/>
+<g stroke="#aebbc7" stroke-width="1.5" stroke-dasharray="4 6"><path d="M205 165V260 M400 125V260 M595 165V260"/></g>
+<g font-family="Arial" font-size="15" font-weight="700" text-anchor="middle"><text x="205" y="35" fill="#245f9d">SUBIDA</text><text x="400" y="35" fill="#76559b">PONTO MAIS ALTO</text><text x="595" y="35" fill="#245f9d">DESCIDA</text></g>
+<g fill="#f28a24" stroke="#985914" stroke-width="2.5"><circle cx="205" cy="165" r="12"/><circle cx="400" cy="125" r="12"/><circle cx="595" cy="165" r="12"/></g>
+<!-- SUBIDA: três vetores saem de uma região ao redor do projétil e não se cruzam -->
+<path d="M220 148H286" stroke="#df8a22" stroke-width="5" marker-end="url(#d6o2)"/><text x="253" y="137" fill="#a76518" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">vₓ</text>
+<path d="M188 153V94" stroke="#2878c8" stroke-width="5" marker-end="url(#d6b2)"/><text x="169" y="86" fill="#245f9d" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">vᵧ ↑</text>
+<path d="M226 181V236" stroke="#d95f4c" stroke-width="5" marker-end="url(#d6r2)"/><text x="241" y="239" fill="#b64e3f" font-family="Arial" font-size="15" font-weight="700">g ↓</text>
+<!-- TOPO -->
+<path d="M415 108H481" stroke="#df8a22" stroke-width="5" marker-end="url(#d6o2)"/><text x="448" y="96" fill="#a76518" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">vₓ</text>
+<rect x="326" y="151" width="112" height="32" rx="9" fill="#eef4fb" stroke="#cbdced"/><text x="382" y="172" fill="#245f9d" font-family="Arial" font-size="14" font-weight="700" text-anchor="middle">vᵧ = 0</text>
+<path d="M418 143V205" stroke="#d95f4c" stroke-width="5" marker-end="url(#d6r2)"/><text x="432" y="210" fill="#b64e3f" font-family="Arial" font-size="15" font-weight="700">g ↓</text>
+<!-- DESCIDA -->
+<path d="M610 148H676" stroke="#df8a22" stroke-width="5" marker-end="url(#d6o2)"/><text x="643" y="137" fill="#a76518" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">vₓ</text>
+<path d="M577 181V239" stroke="#2878c8" stroke-width="5" marker-end="url(#d6b2)"/><text x="562" y="254" fill="#245f9d" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">vᵧ ↓</text>
+<path d="M625 181V236" stroke="#d95f4c" stroke-width="5" marker-end="url(#d6r2)"/><text x="640" y="239" fill="#b64e3f" font-family="Arial" font-size="15" font-weight="700">g ↓</text>
+<!-- Síntese abaixo do gráfico: cada linha descreve uma componente -->
+<g font-family="Arial">
+ <rect x="18" y="302" width="244" height="132" rx="14" fill="#f0f6fd" stroke="#c9dcee"/>
+ <rect x="278" y="302" width="244" height="132" rx="14" fill="#f7f3fb" stroke="#dfd4ee"/>
+ <rect x="538" y="302" width="244" height="132" rx="14" fill="#f0f6fd" stroke="#c9dcee"/>
+ <g font-size="16" font-weight="700" text-anchor="middle"><text x="140" y="328" fill="#245f9d">SUBIDA</text><text x="400" y="328" fill="#76559b">PONTO MAIS ALTO</text><text x="660" y="328" fill="#245f9d">DESCIDA</text></g>
+ <g font-size="13"><text x="34" y="356" fill="#a76518">vₓ: constante →</text><text x="34" y="380" fill="#245f9d">vᵧ: para cima, diminuindo</text><text x="34" y="404" fill="#b64e3f">aᵧ: −g, para baixo</text>
+ <text x="294" y="356" fill="#a76518">vₓ: constante →</text><text x="294" y="380" fill="#245f9d">vᵧ: zero por um instante</text><text x="294" y="404" fill="#b64e3f">aᵧ: −g, para baixo</text>
+ <text x="554" y="356" fill="#a76518">vₓ: constante →</text><text x="554" y="380" fill="#245f9d">vᵧ: para baixo, aumentando</text><text x="554" y="404" fill="#b64e3f">aᵧ: −g, para baixo</text></g>
+</g>
+</svg><div class="mobile-diagram m-launch-path">
+<svg aria-label="Trajetória parabólica do lançamento oblíquo com as três fases do movimento" role="img" viewbox="0 0 340 145">
+ <path d="M14 124 Q170 -18 326 124" fill="none" stroke="#df982f" stroke-width="4" stroke-dasharray="7 5"/>
+ <g stroke="#aebbc7" stroke-dasharray="3 4"><path d="M90 69V126"/><path d="M170 50V126"/><path d="M250 69V126"/></g>
+ <g stroke-width="2"><circle cx="90" cy="69" r="8" fill="#5aa3df" stroke="#246aa4"/><circle cx="170" cy="50" r="8" fill="#a78bce" stroke="#6f5398"/><circle cx="250" cy="69" r="8" fill="#61b58d" stroke="#287a58"/></g>
+ <g font-family="Arial" font-size="11" font-weight="700" text-anchor="middle"><text x="90" y="20" fill="#245f9d">SUBIDA</text><text x="170" y="20" fill="#76559b">TOPO</text><text x="250" y="20" fill="#287a58">DESCIDA</text></g>
+ <g font-family="Arial" font-size="10" text-anchor="middle" fill="#536879"><text x="90" y="140">vᵧ ↑</text><text x="170" y="140">vᵧ = 0</text><text x="250" y="140">vᵧ ↓</text></g>
+</svg>
+<div class="m-launch-components">
+ <div><strong>SUBIDA</strong><small><b class="orange-text">vₓ constante</b><br><b class="blue-text">vᵧ ↑ e diminui</b><br><b class="red-text">g ↓</b></small></div>
+ <div><strong>TOPO</strong><small><b class="orange-text">vₓ constante</b><br><b class="blue-text">vᵧ = 0</b><br><b class="red-text">g ↓</b></small></div>
+ <div><strong>DESCIDA</strong><small><b class="orange-text">vₓ constante</b><br><b class="blue-text">vᵧ ↓ e aumenta</b><br><b class="red-text">g ↓</b></small></div>
+</div>
+<div class="m-key-note">Os três vetores têm funções diferentes: vₓ mostra o movimento horizontal; vᵧ mostra o movimento vertical; g é a aceleração da gravidade e aponta sempre para baixo.</div>
+</div><div class="diagram-legend"><span><i style="background:#df8a22"></i>vₓ — componente horizontal</span><span><i style="background:#2878c8"></i>vᵧ — componente vertical</span><span><i style="background:#d95f4c"></i>g — aceleração gravitacional</span></div><figcaption>O rastro mostra a trajetória parabólica. Os vetores horizontais têm mesmo módulo; os verticais mudam ao longo do voo. Esquema ilustrativo, sem escala.</figcaption>
+</figure>
+<div class="two-col">
+<div class="info-card"><h4>Lançamento horizontal</h4><p>O corpo sai de uma altura h com velocidade inicial somente horizontal.</p><span class="formula">t = √(2h/g)</span><span class="formula">A = v₀ · t</span><p>Na vertical, é uma queda livre com v₀ᵧ = 0. Na horizontal, x = v₀ₓt.</p></div>
+<div class="info-card"><h4>Lançamento oblíquo</h4><p>A velocidade inicial forma um ângulo θ com a horizontal e deve ser decomposta:</p><span class="formula">v₀ₓ = v₀ cos θ</span><span class="formula">v₀ᵧ = v₀ sen θ</span><p>Quando o corpo retorna à mesma altura, o tempo total é 2v₀senθ/g e o alcance é v₀²sen(2θ)/g.</p></div>
+</div>
+<div class="table-wrap"><table><thead><tr><th>Grandeza</th><th>Lançamento horizontal</th><th>Lançamento oblíquo (mesmo nível)</th></tr></thead><tbody>
+<tr><td>Velocidade horizontal</td><td>Constante: vₓ = v₀</td><td>Constante: vₓ = v₀cosθ</td></tr>
+<tr><td>Velocidade vertical inicial</td><td>Zero</td><td>v₀ᵧ = v₀senθ</td></tr>
+<tr><td>Aceleração vertical</td><td>−g</td><td>−g</td></tr>
+<tr><td>Tempo de voo</td><td>√(2h/g)</td><td>2v₀senθ/g</td></tr>
+<tr><td>Trajetória</td><td>Parábola</td><td>Parábola</td></tr>
+</tbody></table></div>
+<div class="info-card"><h4>Exemplo resolvido — lançamento horizontal</h4><p>Uma esfera sai horizontalmente de uma mesa de 1,25 m com velocidade de 4 m/s. Com g = 10 m/s²:</p><p>t = √(2·1,25/10) = √0,25 = 0,5 s. O alcance é A = 4·0,5 = <b>2 m</b>.</p></div>
+</div>
+</article>
+<article class="topic" id="ch8">
+<div class="topic-head"><span class="chapter">CAP. 08</span><div><h3>Introdução à Dinâmica e Leis de Newton</h3><small>Forças, resultante, massa, peso, normal e atrito</small></div></div>
+<div class="topic-body">
+<p>A Dinâmica estuda as causas das mudanças de movimento. Força é uma interação vetorial: possui intensidade, direção e sentido. Para analisar um corpo, desenhe apenas as forças que atuam nele e determine a resultante.</p>
+<div class="two-col">
+<figure class="visual diagram">
+<div class="diagram-heading"><span class="diagram-eyebrow">Leis de Newton</span><strong>Diagrama de corpo livre: cada força tem uma origem</strong><small>Bloco sobre uma superfície horizontal, puxado para a direita e sujeito ao atrito.</small></div>
+<svg aria-labelledby="d8t d8d" role="img" viewbox="0 0 400 160"><title id="d8t">Diagrama de forças de um bloco sobre superfície</title><desc id="d8d">Bloco com força normal para cima, peso para baixo, força aplicada para a direita e atrito para a esquerda. As forças começam no bloco.</desc>
+<g transform="scale(0.5)"><defs><marker id="d8blue" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#2878c8"></path></marker><marker id="d8red" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#d95f4c"></path></marker><marker id="d8green" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#29976a"></path></marker><marker id="d8purple" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#8d64b8"></path></marker></defs><path d="M80 240H720" stroke="#687887" stroke-width="7"></path><path d="M80 249H720" stroke="#c5d0d9" stroke-width="3"></path><rect fill="#e9f1fb" height="94" rx="15" stroke="#5484b6" stroke-width="3" width="200" x="300" y="145"></rect><text fill="#234f7b" font-size="37.5" font-weight="700" text-anchor="middle" x="400" y="200">BLOCO</text><g stroke-width="6"><path d="M400 145V55" marker-end="url(#d8blue)" stroke="#2878c8"></path><path d="M400 239V300" marker-end="url(#d8red)" stroke="#d95f4c"></path><path d="M500 190H660" marker-end="url(#d8green)" stroke="#29976a"></path><path d="M300 190H160" marker-end="url(#d8purple)" stroke="#8d64b8"></path></g><g font-family="Arial" font-size="32.0" font-weight="700"><text fill="#245f9d" x="418" y="63">N — normal</text><text fill="#bd4f3d" x="418" y="294">P = mg — peso</text><text fill="#237b56" x="590" y="174">F — aplicada</text><text fill="#72519b" x="110" y="174">fₐₜ — atrito</text></g></g></svg><div class="diagram-legend"><span><i style="background:#2878c8"></i>Normal</span><span><i style="background:#d95f4c"></i>Peso</span><span><i style="background:#29976a"></i>Força aplicada</span><span><i style="background:#8d64b8"></i>Atrito</span></div><figcaption>As setas partem do corpo porque representam forças que atuam sobre o bloco. O diagrama é um modelo de análise, não uma fotografia da situação.</figcaption>
+</figure>
+<div class="info-card"><h4>As três leis</h4><ol style="padding-left:18px;margin:0"><li><b>Inércia:</b> se a resultante for nula, o corpo permanece em repouso ou em movimento retilíneo uniforme.</li><li><b>Princípio fundamental:</b> a resultante das forças é igual ao produto da massa pela aceleração.</li><li><b>Ação e reação:</b> forças de mesma intensidade e direção, sentidos opostos, que atuam em corpos diferentes.</li></ol></div>
+</div>
+<div class="table-wrap"><table><thead><tr><th>Força / relação</th><th>Expressão</th><th>Observação</th></tr></thead><tbody>
+<tr><td>Resultante</td><td><b>ΣF = m·a</b></td><td>A aceleração tem a direção e o sentido da resultante.</td></tr>
+<tr><td>Peso</td><td><b>P = m·g</b></td><td>É a força gravitacional sobre o corpo.</td></tr>
+<tr><td>Normal</td><td><b>N</b></td><td>Força de contato perpendicular à superfície.</td></tr>
+<tr><td>Atrito cinético</td><td><b>Fₐₜ = μ·N</b></td><td>Modelo simples de deslizamento; μ é o coeficiente de atrito.</td></tr>
+<tr><td>Plano inclinado</td><td><b>P∥ = mg senθ</b><br/><b>P⊥ = mg cosθ</b></td><td>Componentes do peso paralela e perpendicular ao plano.</td></tr>
+</tbody></table></div>
+<div class="info-card"><h4>Exemplo resolvido</h4><p>Um bloco de 5 kg recebe 30 N para a direita e 10 N para a esquerda, sem outras forças horizontais. A resultante horizontal é 30 − 10 = 20 N. Logo, a = 20/5 = <b>4 m/s² para a direita</b>.</p></div>
+</div>
+</article>
+<article class="topic" id="ch11">
+<div class="topic-head"><span class="chapter">CAP. 11</span><div><h3>Trabalho e potência</h3><small>Transferência de energia por uma força e rapidez da realização</small></div></div>
+<div class="topic-body">
+<p>O trabalho de uma força constante mede a energia transferida por essa força durante um deslocamento. Ele depende da intensidade da força, do deslocamento e do ângulo entre eles.</p>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Trabalho de uma força</span><strong>O ângulo entre força e deslocamento determina o trabalho</strong><small>As três situações abaixo mostram como a orientação altera o sinal da transferência de energia.</small></div>
+<svg aria-labelledby="d11t d11d" role="img" viewbox="0 0 800 330">
+<title id="d11t">Trabalho de uma força em três ângulos</title><desc id="d11d">Três exemplos mostram força paralela ao deslocamento, perpendicular ao deslocamento e em sentido contrário.</desc>
+<defs><marker id="w11o2" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0 0L7 4L0 8Z" fill="#df8a22"></path></marker><marker id="w11b2" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0 0L7 4L0 8Z" fill="#2878c8"></path></marker></defs>
+<g font-family="Arial">
+<rect fill="#eff8f2" height="96" rx="15" stroke="#c5e4d1" width="776" x="12" y="10"></rect>
+<rect fill="#f0f6fd" height="96" rx="15" stroke="#cbdced" width="776" x="12" y="117"></rect>
+<rect fill="#fff3ef" height="96" rx="15" stroke="#f0cfc6" width="776" x="12" y="224"></rect>
+<g font-size="20" font-weight="700"><text fill="#237b56" x="32" y="43">0° · TRABALHO POSITIVO</text><text fill="#245f9d" x="32" y="150">90° · TRABALHO NULO</text><text fill="#b64c3a" x="32" y="257">180° · TRABALHO NEGATIVO</text></g>
+<g fill="#4a5d6b" font-size="15"><text x="32" y="70">F aponta no mesmo sentido de d.</text><text x="32" y="177">F é perpendicular a d.</text><text x="32" y="284">F aponta no sentido contrário a d.</text></g>
+<!-- 0 degrees: aligned arrows -->
+<rect fill="#dceafa" height="42" rx="9" stroke="#5484b6" stroke-width="2" width="72" x="500" y="35"></rect>
+<path d="M576 48H710" marker-end="url(#w11o2)" stroke="#df8a22" stroke-width="4"></path><text fill="#9b5a15" font-size="14" font-weight="700" x="640" y="38">F →</text>
+<path d="M486 88H710" marker-end="url(#w11b2)" stroke="#2878c8" stroke-width="4"></path><text fill="#245f9d" font-size="14" font-weight="700" x="650" y="83">d →</text>
+<!-- 90 degrees: perpendicular arrows -->
+<rect fill="#dceafa" height="42" rx="9" stroke="#5484b6" stroke-width="2" width="72" x="500" y="142"></rect>
+<path d="M536 140V123" marker-end="url(#w11o2)" stroke="#df8a22" stroke-width="4"></path><text fill="#9b5a15" font-size="14" font-weight="700" x="552" y="132">F ↑</text>
+<path d="M486 195H710" marker-end="url(#w11b2)" stroke="#2878c8" stroke-width="4"></path><text fill="#245f9d" font-size="14" font-weight="700" x="650" y="190">d →</text>
+<!-- 180 degrees: opposite arrows -->
+<rect fill="#dceafa" height="42" rx="9" stroke="#5484b6" stroke-width="2" width="72" x="500" y="249"></rect>
+<path d="M496 270H370" marker-end="url(#w11o2)" stroke="#df8a22" stroke-width="4"></path><text fill="#9b5a15" font-size="14" font-weight="700" x="405" y="263">← F</text>
+<path d="M486 302H710" marker-end="url(#w11b2)" stroke="#2878c8" stroke-width="4"></path><text fill="#245f9d" font-size="14" font-weight="700" x="650" y="297">d →</text>
+</g></svg><div class="mobile-diagram m-work">
+<div class="m-work-row positive"><div><strong>0° · POSITIVO</strong><small>Força e deslocamento no mesmo sentido.</small></div><div class="m-pair"><b>F →</b><b>d →</b></div><em>W &gt; 0</em></div>
+<div class="m-work-row neutral"><div><strong>90° · NULO</strong><small>Força perpendicular ao deslocamento.</small></div><div class="m-pair"><b>F ↑</b><b>d →</b></div><em>W = 0</em></div>
+<div class="m-work-row negative"><div><strong>180° · NEGATIVO</strong><small>Força em sentido contrário ao deslocamento.</small></div><div class="m-pair"><b>F ←</b><b>d →</b></div><em>W &lt; 0</em></div>
+</div><div class="diagram-legend"><span><i style="background:#2878c8"></i>Deslocamento</span><span><i style="background:#e58a24"></i>Força aplicada</span><span><i style="background:#29976a"></i>Trabalho positivo</span><span><i style="background:#b64c3a"></i>Trabalho negativo</span></div><figcaption>A expressão W = F·d·cosθ considera apenas a componente da força na direção do deslocamento. A força perpendicular não realiza trabalho sobre esse deslocamento.</figcaption>
+</figure>
+<div class="formula">W = F · d · cos θ</div>
+<div class="table-wrap"><table><thead><tr><th>Ângulo entre força e deslocamento</th><th>Trabalho</th><th>Interpretação</th></tr></thead><tbody><tr><td>0°</td><td>Positivo</td><td>A força favorece o movimento.</td></tr><tr><td>90°</td><td>Nulo</td><td>A força não tem componente na direção do deslocamento.</td></tr><tr><td>180°</td><td>Negativo</td><td>A força se opõe ao movimento.</td></tr></tbody></table></div>
+<div class="two-col"><div class="info-card"><h4>Potência média</h4><span class="formula">P = W/Δt</span><p>Indica quanto trabalho é realizado por unidade de tempo. Unidade: watt (W), com 1 W = 1 J/s.</p></div><div class="info-card"><h4>Teorema trabalho–energia</h4><span class="formula">Wᵣₑₛ = ΔE꜀</span><p>O trabalho da força resultante é igual à variação da energia cinética do corpo.</p></div></div>
+<div class="info-card"><h4>Exemplo resolvido</h4><p>Uma força de 50 N atua na mesma direção do deslocamento de 4 m. W = 50·4·cos0° = <b>200 J</b>. Se esse trabalho for realizado em 5 s, a potência média será 200/5 = <b>40 W</b>.</p></div>
+</div>
+</article>
+<article class="topic" id="ch13">
+<div class="topic-head"><span class="chapter">CAP. 13</span><div><h3>Quantidade de movimento, impulso e colisões</h3><small>Como o movimento é alterado por uma força ao longo do tempo</small></div></div>
+<div class="topic-body">
+<p>A quantidade de movimento depende da massa e da velocidade. É uma grandeza vetorial, portanto seu sentido acompanha o da velocidade. O impulso mede o efeito de uma força durante um intervalo de tempo e corresponde à variação da quantidade de movimento.</p>
+<div class="two-col"><div class="info-card"><h4>Quantidade de movimento</h4><span class="formula">p = m · v</span><p>Unidade no SI: kg·m/s. Para a mesma massa, maior velocidade significa maior módulo de p.</p></div><div class="info-card"><h4>Impulso de força constante</h4><span class="formula">I = F · Δt = Δp</span><p>Unidade: N·s. Para a mesma variação de movimento, aumentar o tempo reduz a força média.</p></div></div>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Colisão perfeitamente inelástica</span><strong>Compare a quantidade de movimento antes e depois do choque</strong><small>Dois carrinhos de 2 kg: o primeiro chega a 4 m/s; o segundo começa em repouso.</small></div>
+<svg aria-labelledby="d13t d13d" role="img" viewbox="0 0 800 300">
+<title id="d13t">Colisão perfeitamente inelástica</title><desc id="d13d">Antes do choque, um carrinho de dois quilogramas move-se a quatro metros por segundo e outro carrinho de dois quilogramas está em repouso. Eles se unem e seguem com velocidade de dois metros por segundo.</desc>
+<defs><marker id="c13a2" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0 0L7 4L0 8Z" fill="#df8a22"></path></marker></defs>
+<g font-family="Arial">
+<rect fill="#f0f6fd" height="278" rx="16" stroke="#cbdced" width="246" x="12" y="10"></rect>
+<rect fill="#fff7e9" height="278" rx="16" stroke="#efd7af" width="246" x="277" y="10"></rect>
+<rect fill="#eff8f2" height="278" rx="16" stroke="#c9e5d3" width="246" x="542" y="10"></rect>
+<g font-size="18" font-weight="700"><text fill="#245f9d" x="30" y="42">1 · ANTES</text><text fill="#9a601b" x="295" y="42">2 · IMPACTO</text><text fill="#237b56" x="560" y="42">3 · DEPOIS</text></g>
+<g fill="#40566b" font-size="14"><text x="30" y="70">A: 2 kg · 4 m/s</text><text x="30" y="91">B: 2 kg · 0 m/s</text></g>
+<path d="M28 202H242" stroke="#8b9ba8" stroke-width="3"></path>
+<!-- two carts before -->
+<rect fill="#80b1dd" height="47" rx="9" stroke="#3d78a9" stroke-width="2" width="70" x="43" y="139"></rect><rect fill="#efbe72" height="47" rx="9" stroke="#bd812e" stroke-width="2" width="70" x="150" y="139"></rect>
+<g fill="#3e4d5b"><circle cx="60" cy="190" r="9"></circle><circle cx="96" cy="190" r="9"></circle><circle cx="167" cy="190" r="9"></circle><circle cx="203" cy="190" r="9"></circle></g>
+<path d="M48 123H115" marker-end="url(#c13a2)" stroke="#df8a22" stroke-width="4"></path><text fill="#9a5b17" font-size="13" font-weight="700" text-anchor="middle" x="82" y="115">4 m/s →</text>
+<text fill="#536575" font-size="13" text-anchor="middle" x="131" y="235">A e B separados</text>
+<!-- impact: joined pair represented as one coupled trolley with 4 wheels -->
+<text fill="#76542d" font-size="14" x="295" y="75">Os dois carrinhos se conectam.</text>
+<path d="M294 202H506" stroke="#8b9ba8" stroke-width="3"></path>
+<!-- Cor azul preserva a identificação de A; cor dourada preserva B. O engate central mostra a união. -->
+<rect fill="#80b1dd" height="48" rx="9" stroke="#3d78a9" stroke-width="2" width="72" x="328" y="138"></rect>
+<rect fill="#efbe72" height="48" rx="9" stroke="#bd812e" stroke-width="2" width="72" x="400" y="138"></rect>
+<rect fill="#445564" height="10" rx="3" width="13" x="394" y="156"></rect>
+<g fill="#3e4d5b"><circle cx="344" cy="190" r="9"></circle><circle cx="382" cy="190" r="9"></circle><circle cx="418" cy="190" r="9"></circle><circle cx="456" cy="190" r="9"></circle></g>
+<path d="M332 122H457" marker-end="url(#c13a2)" stroke="#df8a22" stroke-width="4"></path><text fill="#9a5b17" font-size="13" font-weight="700" text-anchor="middle" x="394" y="113">p total constante</text>
+<text fill="#76542d" font-size="13" text-anchor="middle" x="400" y="235">A (azul) + B (dourado) conectados</text>
+<!-- after -->
+<g fill="#3f6550" font-size="14"><text x="560" y="76">Massa total: 4 kg</text><text x="560" y="97">Velocidade final: 2 m/s</text></g>
+<path d="M558 202H772" stroke="#8b9ba8" stroke-width="3"></path>
+<rect fill="#8fc9a5" height="47" rx="9" stroke="#438a61" stroke-width="2" width="145" x="592" y="139"></rect>
+<g fill="#3e4d5b"><circle cx="609" cy="190" r="9"></circle><circle cx="640" cy="190" r="9"></circle><circle cx="689" cy="190" r="9"></circle><circle cx="720" cy="190" r="9"></circle></g>
+<path d="M598 123H741" marker-end="url(#c13a2)" stroke="#df8a22" stroke-width="4"></path><text fill="#9a5b17" font-size="13" font-weight="700" text-anchor="middle" x="669" y="115">2 m/s →</text>
+<text fill="#237b56" font-size="13" text-anchor="middle" x="665" y="235">Seguem como um único conjunto</text>
+</g></svg><div class="mobile-diagram m-collision">
+<div class="m-collision-step"><strong>1 · ANTES DO CHOQUE</strong><div class="m-carts"><span class="m-cart blue-cart">A</span><span class="m-cart gold-cart">B</span></div><small>A: 2 kg · 4 m/s →   |   B: 2 kg · 0 m/s</small></div>
+<div class="m-collision-step"><strong>2 · IMPACTO</strong><div class="m-carts"><span class="m-cart joined-cart"><b>A</b><b>B</b><i class="coupler"></i><i class="inner-wheel one"></i><i class="inner-wheel two"></i></span></div><small>Os carrinhos ficam unidos após a colisão.</small></div>
+<div class="m-collision-step"><strong>3 · DEPOIS DO CHOQUE</strong><div class="m-carts"><span class="m-cart green-cart">A + B →</span></div><small>Massa conjunta: 4 kg · velocidade: 2 m/s</small></div>
+<div class="m-key-note">p antes = 2·4 + 2·0 = 8 kg·m/s = p depois = 4·2</div>
+</div><div class="diagram-equation">p antes = 2·4 + 2·0 = 8 kg·m/s   =   p depois = 4·2 = 8 kg·m/s</div><div class="diagram-legend"><span><i style="background:#80b1dd"></i>Carrinho A</span><span><i style="background:#efb969"></i>Carrinho B</span><span><i style="background:#e58a24"></i>Velocidade</span></div><figcaption>Os carrinhos ficam unidos: é uma colisão perfeitamente inelástica. A quantidade de movimento total se conserva em um sistema isolado, embora a energia cinética não se conserve.</figcaption>
+</figure>
+<div class="table-wrap"><table><thead><tr><th>Tipo de colisão</th><th>Quantidade de movimento</th><th>Energia cinética</th></tr></thead><tbody><tr><td>Elástica</td><td>Conserva-se no sistema isolado.</td><td>Conserva-se.</td></tr><tr><td>Inelástica</td><td>Conserva-se no sistema isolado.</td><td>Não se conserva como energia cinética.</td></tr><tr><td>Perfeitamente inelástica</td><td>Conserva-se no sistema isolado.</td><td>Os corpos ficam unidos após o choque.</td></tr></tbody></table></div>
+<div class="info-card"><h4>Exemplo resolvido — carrinhos que ficam unidos</h4><p>Um carrinho de 2 kg move-se a 4 m/s e colide com outro de 2 kg em repouso. Depois, os dois seguem juntos. Conservação:</p><span class="formula">2·4 + 2·0 = (2+2)·v → <em>v = 2 m/s</em></span></div>
+<div class="note dark"><b>Aplicação: zona de deformação do automóvel.</b> Ao aumentar o tempo de colisão, a zona deformável reduz a força média necessária para produzir a mesma variação da quantidade de movimento. Cintos e airbags também ajudam a reduzir lesões.</div>
+</div>
+</article>
+<article class="topic" id="ch15">
+<div class="topic-head"><span class="chapter">CAP. 15</span><div><h3>Equilíbrio de ponto material e de corpo extenso</h3><small>Forças equilibradas e momentos de força</small></div></div>
+<div class="topic-body">
+<p>Um ponto material está em equilíbrio translacional quando a força resultante é nula. Um corpo extenso, além de não apresentar aceleração translacional, deve ter momento resultante nulo para não começar a girar.</p>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Equilíbrio de corpo extenso</span><strong>Dois momentos opostos podem se compensar</strong><small>As forças atuam perpendicularmente à barra e em lados opostos do apoio.</small></div>
+<svg aria-labelledby="d15t d15d" role="img" viewbox="0 0 800 300">
+<title id="d15t">Equilíbrio de uma barra com duas forças</title><desc id="d15d">Uma barra recebe duas forças verticais para baixo e está apoiada em um eixo deslocado para a esquerda. À esquerda, dez newtons a dois metros do eixo; à direita, cinco newtons a quatro metros. Os momentos têm módulos iguais e sentidos opostos.</desc>
+<defs><marker id="e15down2" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4"><path d="M0 0L8 4L0 8Z" fill="#d95f4c"></path></marker></defs>
+<rect fill="#f8fafc" height="270" rx="18" stroke="#dce4eb" width="764" x="18" y="12"></rect>
+<g font-family="Arial">
+<text fill="#334d61" font-size="17" font-weight="700" text-anchor="middle" x="310" y="40">Ponto de apoio (eixo)</text>
+<rect fill="#d99a48" height="22" rx="11" stroke="#99601f" stroke-width="3" width="540" x="130" y="130"></rect>
+<circle cx="310" cy="141" fill="#263746" r="10"></circle>
+<path d="M310 153L345 219H275Z" fill="#66798a" stroke="#3d5264" stroke-width="3"></path>
+<!-- arrows genuinely point downward onto the beam -->
+<path d="M130 64V119" marker-end="url(#e15down2)" stroke="#d95f4c" stroke-width="6"></path>
+<path d="M670 64V119" marker-end="url(#e15down2)" stroke="#d95f4c" stroke-width="6"></path>
+<rect fill="#fff" height="29" rx="9" stroke="#f0cfc6" width="140" x="60" y="45"></rect><text fill="#b54c3b" font-size="17" font-weight="700" text-anchor="middle" x="130" y="65">F₁ = 10 N ↓</text>
+<rect fill="#fff" height="29" rx="9" stroke="#f0cfc6" width="140" x="600" y="45"></rect><text fill="#b54c3b" font-size="17" font-weight="700" text-anchor="middle" x="670" y="65">F₂ = 5 N ↓</text>
+<!-- dimension lines -->
+<g fill="none" stroke="#2878c8" stroke-width="2"><path d="M130 226V247M310 226V247M670 226V247M130 238H310M310 238H670"></path></g>
+<g fill="#245f9d" font-size="17" font-weight="700" text-anchor="middle"><text x="220" y="265">d₁ = 2,0 m</text><text x="490" y="265">d₂ = 4,0 m</text></g>
+<g fill="#526575" font-size="13" text-anchor="middle"><text x="220" y="95">momento anti-horário</text><text x="490" y="95">momento horário</text></g>
+</g></svg><div class="mobile-diagram m-torque-static">
+<div class="m-force-pair"><div><b>F₁ = 10 N</b><span class="red-text">↓</span><small>2,0 m à esquerda</small></div><div><b>F₂ = 5 N</b><span class="red-text">↓</span><small>4,0 m à direita</small></div></div>
+<div class="m-beam"><span class="m-beam-dot left"></span><span class="m-pivot"></span><span class="m-beam-dot right"></span></div>
+<div class="m-pivot-caption">Eixo de rotação</div>
+<div class="m-moment-pair"><span>τ₁ = 10 × 2 = <b>20 N·m ↺</b></span><span>τ₂ = 5 × 4 = <b>20 N·m ↻</b></span></div>
+<div class="m-key-note">Os momentos têm módulos iguais e sentidos opostos: τ resultante = 0.</div>
+</div><div class="diagram-equation"><span>τ₁ = 10 × 2 = 20 N·m</span><b>τ resultante = 20 − 20 = 0</b><span>τ₂ = 5 × 4 = 20 N·m</span></div><div class="diagram-legend"><span><i style="background:#d18a31"></i>Barra rígida</span><span><i style="background:#d95f4c"></i>Forças</span><span><i style="background:#2878c8"></i>Braços de alavanca</span></div><figcaption>O equilíbrio rotacional exige que a soma algébrica dos momentos seja nula. O exemplo mostra momentos iguais em módulos e sentidos opostos.</figcaption>
+</figure>
+<div class="two-col"><div class="info-card"><h4>Equilíbrio de ponto material</h4><span class="formula">ΣFₓ = 0   e   ΣFᵧ = 0</span><p>As componentes das forças se anulam em cada eixo. A aceleração translacional é nula.</p></div><div class="info-card"><h4>Equilíbrio de corpo extenso</h4><span class="formula">Στ = 0</span><p>A soma algébrica dos momentos em relação a qualquer eixo conveniente deve ser zero.</p></div></div>
+<p><b>Momento de uma força (torque):</b> mede a tendência de rotação produzida pela força em torno de um ponto ou eixo.</p><span class="formula">τ = F · d⊥</span><p class="formula-note">d⊥ é a distância perpendicular entre o eixo e a linha de ação da força. Unidade: N·m.</p>
+<div class="info-card"><h4>Exemplo resolvido</h4><p>Uma força de 10 N atua perpendicularmente a uma barra a 2 m do apoio. Seu momento tem módulo 10·2 = <b>20 N·m</b>. Para equilibrar uma força de 5 N no lado oposto, a distância perpendicular deve ser 20/5 = <b>4 m</b>.</p></div>
+</div>
+</article>
+<article class="topic" id="ch18">
+<div class="topic-head"><span class="chapter">CAP. 18</span><div><h3>Introdução à Termologia, termometria e transmissão de calor</h3><small>Temperatura, calor, equilíbrio térmico e escalas</small></div></div>
+<div class="topic-body">
+<p><b>Temperatura</b> está relacionada à energia cinética média de agitação das partículas. <b>Calor</b> é energia térmica em trânsito devido a uma diferença de temperatura. Espontaneamente, o calor passa do corpo de maior temperatura para o de menor temperatura até o equilíbrio térmico.</p>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Transmissão de calor</span><strong>Três mecanismos, três formas de transferência de energia</strong><small>Observe o meio e o processo pelo qual a energia térmica se propaga.</small></div>
+<svg aria-labelledby="d18t d18d" role="img" viewbox="0 0 800 450">
+<title id="d18t">Condução, convecção e radiação térmica</title><desc id="d18d">A condução ocorre ao longo de uma barra metálica aquecida; a convecção ocorre pelo movimento circular do líquido; a radiação transfere energia do Sol até a Terra por ondas eletromagnéticas.</desc>
+<defs>
+<marker id="h18orange2" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0 0L7 4L0 8Z" fill="#e58a24"></path></marker>
+<marker id="h18purple2" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0 0L7 4L0 8Z" fill="#8964b5"></path></marker>
+</defs>
+<g font-family="Arial">
+<rect fill="#fff5e9" height="132" rx="16" stroke="#efd5b2" width="772" x="14" y="10"></rect>
+<rect fill="#eef8fc" height="132" rx="16" stroke="#c7e0ea" width="772" x="14" y="159"></rect>
+<rect fill="#f5f1fb" height="132" rx="16" stroke="#d9cfee" width="772" x="14" y="308"></rect>
+<!-- conduction -->
+<text fill="#a55c17" font-size="21" font-weight="700" x="34" y="43">1 · CONDUÇÃO</text>
+<text fill="#795126" font-size="16" x="34" y="72">Energia passa por contato</text><text fill="#795126" font-size="16" x="34" y="96">e se propaga no sólido.</text>
+<text fill="#795126" font-size="14" font-weight="700" x="34" y="122">Exemplo: colher metálica aquecida.</text>
+<path d="M500 80H730" stroke="#8d9ba5" stroke-linecap="round" stroke-width="14"></path><ellipse cx="490" cy="80" fill="#8d9ba5" rx="23" ry="14" stroke="#647987" stroke-width="3"></ellipse>
+<path d="M510 80H695" marker-end="url(#h18orange2)" stroke="#e58a24" stroke-width="4"></path><path d="M465 105C450 88 466 74 480 60C486 79 499 84 490 105Z" fill="#ef8a3a" stroke="#d56b2d" stroke-width="2"></path>
+<text fill="#9a5b17" font-size="14" font-weight="700" text-anchor="middle" x="605" y="52">calor percorre o metal</text>
+<!-- convection -->
+<text fill="#286c91" font-size="21" font-weight="700" x="34" y="193">2 · CONVECÇÃO</text>
+<text fill="#3e6478" font-size="16" x="34" y="222">O fluido se movimenta;</text><text fill="#3e6478" font-size="16" x="34" y="246">porções quentes e frias circulam.</text>
+<text fill="#3e6478" font-size="14" font-weight="700" x="34" y="272">Exemplo: água aquecida em uma panela.</text>
+<rect fill="#d8eef6" height="88" rx="10" stroke="#4d99b9" stroke-width="3" width="174" x="540" y="184"></rect><path d="M548 230H706V264H548Z" fill="#8bcce1"></path>
+<path d="M570 251C550 220 572 197 603 202C631 207 642 245 619 254" fill="none" marker-end="url(#h18orange2)" stroke="#e58a24" stroke-width="5"></path>
+<path d="M680 202C703 227 682 255 652 250C636 247 631 229 641 216" fill="none" marker-end="url(#h18purple2)" stroke="#2878c8" stroke-width="5"></path>
+<text fill="#286c91" font-size="14" font-weight="700" text-anchor="middle" x="627" y="178">correntes de convecção</text>
+<!-- radiation -->
+<text fill="#72519b" font-size="21" font-weight="700" x="34" y="342">3 · RADIAÇÃO</text>
+<text fill="#5b4f70" font-size="16" x="34" y="371">Energia se propaga por ondas</text><text fill="#5b4f70" font-size="16" x="34" y="395">e não precisa de meio material.</text>
+<text fill="#5b4f70" font-size="14" font-weight="700" x="34" y="421">Exemplo: energia solar chegando à Terra.</text>
+<circle cx="545" cy="375" fill="#f3b74c" r="29" stroke="#d88b25" stroke-width="3"></circle><g stroke="#e58a24" stroke-width="3"><path d="M545 335V325M545 425V415M505 375H495M595 375H585M517 347L510 340M573 403L580 410M573 347L580 340M517 403L510 410"></path></g>
+<path d="M585 375H706" marker-end="url(#h18purple2)" stroke="#8964b5" stroke-dasharray="8 7" stroke-width="4"></path><circle cx="742" cy="375" fill="#4d92b5" r="19" stroke="#2d6d8c" stroke-width="2"></circle><path d="M729 374Q742 358 755 374Q742 390 729 374" fill="none" stroke="#e6f5fb" stroke-width="3"></path><text fill="#72519b" font-size="13" font-weight="700" text-anchor="middle" x="650" y="348">ondas eletromagnéticas</text>
+</g></svg><div class="mobile-diagram m-heat-transfer">
+<div class="m-heat-row conduction"><div><strong>1 · CONDUÇÃO</strong><small>Transferência por contato, ao longo de um sólido.</small><small><b>Exemplo:</b> colher metálica aquecida.</small></div><div class="m-heat-icon"><span class="hot-dot"></span><span class="metal-bar"></span><b>→</b></div></div>
+<div class="m-heat-row convection"><div><strong>2 · CONVECÇÃO</strong><small>O líquido ou gás se movimenta e transporta energia.</small><small><b>Exemplo:</b> água circulando ao ser aquecida.</small></div><div class="m-heat-icon"><b class="cycle">↻</b></div></div>
+<div class="m-heat-row radiation"><div><strong>3 · RADIAÇÃO</strong><small>Energia transportada por ondas eletromagnéticas.</small><small><b>Exemplo:</b> Sol → Terra, sem contato material.</small></div><div class="m-heat-icon"><b class="sun-earth">☀ → ◉</b></div></div>
+</div><div class="diagram-legend"><span><i style="background:#e58a24"></i>Energia transferida</span><span><i style="background:#4d99b9"></i>Fluido/ambiente</span><span><i style="background:#8d64b8"></i>Radiação</span></div><figcaption>Condução: transferência por contato. Convecção: movimento de porções de líquidos ou gases. Radiação: ondas eletromagnéticas, inclusive no vácuo.</figcaption>
+</figure>
+<div class="subhead">Escalas termométricas</div>
+<div class="table-wrap"><table><thead><tr><th>Conversão</th><th>Relação</th><th>Referência</th></tr></thead><tbody><tr><td>Celsius para Fahrenheit</td><td>F = (9/5)·C + 32</td><td>0 °C = 32 °F</td></tr><tr><td>Fahrenheit para Celsius</td><td>C = (5/9)·(F − 32)</td><td>100 °C = 212 °F</td></tr><tr><td>Celsius para Kelvin</td><td>K = C + 273</td><td>0 °C ≈ 273 K</td></tr></tbody></table></div>
+<div class="three-col"><div class="mode-card"><div class="mode-icon">▰</div><b>Condução</b><p>Transferência por contato e interação entre partículas, sem transporte macroscópico do material. Ex.: colher metálica aquecida.</p></div><div class="mode-card"><div class="mode-icon">↻</div><b>Convecção</b><p>Ocorre com movimento de porções de fluidos, como líquidos e gases. Ex.: circulação da água aquecida.</p></div><div class="mode-card"><div class="mode-icon">☼</div><b>Radiação</b><p>Transferência por ondas eletromagnéticas; não exige meio material. Ex.: energia solar chegando à Terra.</p></div></div>
+<div class="note dark">Não confunda calor com temperatura: calor é energia transferida; temperatura caracteriza o estado térmico do corpo.</div>
+</div>
+</article>
+<article class="topic" id="ch19">
+<div class="topic-head"><span class="chapter">CAP. 19</span><div><h3>Dilatação térmica dos sólidos e dos líquidos</h3><small>Variação das dimensões causada pela mudança de temperatura</small></div></div>
+<div class="topic-body">
+<p>Em geral, quando a temperatura aumenta, as dimensões de um material aumentam; quando diminui, pode ocorrer contração. O coeficiente de dilatação indica o quanto cada material se dilata para uma mesma variação de temperatura.</p>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Dilatação térmica</span><strong>O aquecimento altera as dimensões do material</strong><small>Compare a dimensão inicial com a dimensão após o aquecimento.</small></div>
+<svg aria-labelledby="d19t d19d" role="img" viewbox="0 0 800 350">
+<title id="d19t">Dilatação linear e volumétrica</title><desc id="d19d">Uma barra sólida fica mais comprida após aquecimento. Em um recipiente, o nível do líquido sobe quando seu volume aumenta.</desc>
+<defs><marker id="d19arr2" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0 0L7 4L0 8Z" fill="#e58a24"></path></marker></defs>
+<g font-family="Arial">
+<rect fill="#f5f9fc" height="154" rx="16" stroke="#d7e0e8" width="772" x="14" y="12"></rect>
+<rect fill="#fff7ee" height="154" rx="16" stroke="#efd7b7" width="772" x="14" y="182"></rect>
+<!-- solid -->
+<text fill="#334d61" font-size="22" font-weight="700" x="36" y="48">SÓLIDO · DILATAÇÃO LINEAR</text>
+<text fill="#526a80" font-size="17" x="36" y="82">O comprimento aumenta</text>
+<text fill="#9c5b18" font-size="20" font-weight="700" x="36" y="112">ΔL = L₀ · α · ΔT</text>
+<text fill="#617282" font-size="13" x="36" y="139">Comparação conceitual, sem escala.</text>
+<path d="M420 76H590" stroke="#7e93a7" stroke-linecap="round" stroke-width="16"></path><path d="M420 116H710" stroke="#e58a24" stroke-linecap="round" stroke-width="16"></path>
+<path d="M420 61V132M590 60V92M710 100V132" stroke="#526a80" stroke-width="2"></path>
+<text fill="#526a80" font-size="15" font-weight="700" text-anchor="middle" x="505" y="57">L₀</text>
+<text fill="#9c5b18" font-size="15" font-weight="700" text-anchor="middle" x="565" y="148">L após aquecer</text>
+<path d="M605 98H690" marker-end="url(#d19arr2)" stroke="#e58a24" stroke-width="3"></path>
+<!-- liquid -->
+<text fill="#9b5b1b" font-size="22" font-weight="700" x="36" y="220">LÍQUIDO · DILATAÇÃO VOLUMÉTRICA</text>
+<text fill="#80572e" font-size="17" x="36" y="254">O volume aumenta</text>
+<text fill="#9c5b18" font-size="20" font-weight="700" x="36" y="284">ΔV = V₀ · γ · ΔT</text>
+<text fill="#80694e" font-size="13" x="36" y="311">O recipiente também pode se dilatar.</text>
+<path d="M505 218V300Q505 319 524 319H665Q684 319 684 300V218" fill="#e8f3f8" stroke="#4c8ba8" stroke-width="5"></path>
+<path d="M513 277H676V299Q676 311 663 311H526Q513 311 513 299Z" fill="#66b5d7"></path>
+<path d="M513 252H676" stroke="#e58a24" stroke-dasharray="7 5" stroke-width="4"></path>
+<path d="M698 277V252" marker-end="url(#d19arr2)" stroke="#e58a24" stroke-width="4"></path>
+<text fill="#9c5b18" font-size="13" text-anchor="middle" x="700" y="237">nível final</text>
+<text fill="#347b9d" font-size="13" text-anchor="middle" x="700" y="296">nível inicial</text>
+</g></svg><div class="mobile-diagram m-expansion">
+<div class="m-expansion-card"><strong>SÓLIDO · DILATAÇÃO LINEAR</strong><small>A barra fica mais comprida quando aquecida.</small><div class="m-bars"><span class="short-bar"></span><span class="long-bar"></span></div><div class="m-bar-labels"><span>L₀ · inicial</span><span>L final · aquecida</span></div><b>ΔL = L₀ · α · ΔT</b></div>
+<div class="m-expansion-card liquid"><strong>LÍQUIDO · DILATAÇÃO VOLUMÉTRICA</strong><small>O volume do líquido aumenta.</small><div class="m-liquid-level"><span class="level-initial"></span><span class="level-final"></span><i></i></div><div class="m-bar-labels"><span>Nível inicial</span><span>Nível após aquecer</span></div><b>ΔV = V₀ · γ · ΔT</b></div>
+</div><div class="diagram-legend"><span><i style="background:#7e93a7"></i>Dimensão inicial</span><span><i style="background:#e58a24"></i>Variação dimensional</span><span><i style="background:#66b5d7"></i>Líquido</span></div><figcaption>Esquema conceitual, sem escala. Ao resfriar, em geral ocorre contração. Para líquidos, considere também a dilatação do recipiente quando o problema pedir a dilatação aparente.</figcaption>
+</figure>
+<div class="table-wrap"><table><thead><tr><th>Tipo</th><th>Fórmula</th><th>Coeficiente e unidade</th></tr></thead><tbody><tr><td>Linear</td><td><b>ΔL = L₀·α·ΔT</b></td><td>α: dilatação linear (°C⁻¹)</td></tr><tr><td>Superficial</td><td><b>ΔA = A₀·β·ΔT</b></td><td>β: dilatação superficial (°C⁻¹)</td></tr><tr><td>Volumétrica</td><td><b>ΔV = V₀·γ·ΔT</b></td><td>γ: dilatação volumétrica (°C⁻¹)</td></tr></tbody></table></div>
+<div class="two-col"><div class="info-card"><h4>Sólidos</h4><p>Use a expressão de acordo com a dimensão analisada: comprimento, área ou volume. Para sólidos isotrópicos, em aproximação usual, β ≈ 2α e γ ≈ 3α.</p></div><div class="info-card"><h4>Líquidos</h4><p>O líquido ocupa o recipiente e também se dilata. Se o recipiente se dilata, o aumento observado do volume que transborda é a dilatação aparente: ΔV aparente = ΔV líquido − ΔV recipiente.</p></div></div>
+<div class="info-card"><h4>Exemplo resolvido</h4><p>Uma barra de 5 m tem α = 2,0×10⁻⁵ °C⁻¹ e é aquecida em 50 °C. ΔL = 5·2,0×10⁻⁵·50 = <b>0,005 m</b> (5 mm).</p></div>
+</div>
+</article>
+<article class="topic" id="ch20">
+<div class="topic-head"><span class="chapter">CAP. 20</span><div><h3>Calorimetria</h3><small>Calor sensível, calor latente e trocas térmicas</small></div></div>
+<div class="topic-body">
+<p>Calorimetria estuda as quantidades de calor trocadas pelos corpos. O calor sensível altera a temperatura sem mudar o estado físico. O calor latente participa da mudança de estado físico sem variar a temperatura durante a transformação de uma substância pura sob pressão constante.</p>
+<div class="two-col"><div class="info-card"><h4>Calor sensível</h4><span class="formula">Q = m · c · ΔT</span><p>m: massa; c: calor específico; ΔT: variação de temperatura. Em unidades usuais: g, cal/g°C e °C.</p></div><div class="info-card"><h4>Calor latente</h4><span class="formula">Q = m · L</span><p>L: calor latente específico. A energia altera o estado físico, não a temperatura durante a mudança.</p></div></div>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Calorimetria</span><strong>O corpo quente cede energia; o corpo frio recebe</strong><small>Exemplo: peça de alumínio a 75 °C em água a 25 °C, dentro de um calorímetro ideal.</small></div>
+<svg aria-labelledby="d20t d20d" role="img" viewbox="0 0 800 370">
+<title id="d20t">Troca de calor entre alumínio e água</title><desc id="d20d">Uma peça de alumínio de 100 gramas a 75 graus Celsius é colocada em 180 gramas de água a 25 graus Celsius. O calor flui do alumínio para a água até o equilíbrio térmico a 30 graus Celsius.</desc>
+<defs><marker id="d20heat2" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4"><path d="M0 0L8 4L0 8Z" fill="#e58a24"></path></marker></defs>
+<g font-family="Arial">
+<rect fill="#fff1e5" height="112" rx="16" stroke="#f0c99d" width="350" x="18" y="12"></rect>
+<rect fill="#eaf6fb" height="112" rx="16" stroke="#c1dfeb" width="350" x="432" y="12"></rect>
+<text fill="#a55c17" font-size="21" font-weight="700" text-anchor="middle" x="193" y="43">ALUMÍNIO · CORPO QUENTE</text>
+<text fill="#7c4517" font-size="18" text-anchor="middle" x="193" y="73">m = 100 g</text><text fill="#7c4517" font-size="18" text-anchor="middle" x="193" y="99">Tᵢ = 75 °C · c = 0,20 cal/g°C</text>
+<text fill="#286c91" font-size="21" font-weight="700" text-anchor="middle" x="607" y="43">ÁGUA · CORPO FRIO</text>
+<text fill="#205e7a" font-size="18" text-anchor="middle" x="607" y="73">m = 180 g</text><text fill="#205e7a" font-size="18" text-anchor="middle" x="607" y="99">Tᵢ = 25 °C · c = 1,0 cal/g°C</text>
+<!-- beaker and material -->
+<path d="M285 163V289Q285 322 318 322H482Q515 322 515 289V163" fill="#edf5f8" stroke="#637f91" stroke-width="6"></path>
+<path d="M297 228H503V287Q503 310 480 310H320Q297 310 297 287Z" fill="#83c9e1"></path>
+<path d="M297 228H503" stroke="#4b9fbe" stroke-width="3"></path>
+<rect fill="#c7d2dc" height="43" rx="11" stroke="#748b9e" stroke-width="3" width="92" x="354" y="244"></rect>
+<text fill="#3d5264" font-size="22" font-weight="700" text-anchor="middle" x="400" y="272">Al</text>
+<!-- O sentido da troca está indicado no rótulo acima do calorímetro. -->
+<rect fill="#fff7e9" height="27" rx="10" stroke="#f0d3ab" width="200" x="300" y="133"></rect>
+<text fill="#9b5c19" font-size="14" font-weight="700" text-anchor="middle" x="400" y="152">calor: alumínio → água</text>
+<rect fill="#eaf3fb" height="27" rx="12" stroke="#bed6e8" width="380" x="210" y="335"></rect>
+<text fill="#245f9d" font-size="17" font-weight="700" text-anchor="middle" x="400" y="354">Equilíbrio térmico: T final = 30 °C</text>
+</g></svg><div class="mobile-diagram m-calorimetry">
+<div class="m-heat-pair"><div class="m-heat-material hot"><strong>ALUMÍNIO</strong><span>100 g</span><span>75 °C</span><small>c = 0,20 cal/g°C</small></div><div class="m-heat-material cold"><strong>ÁGUA</strong><span>180 g</span><span>25 °C</span><small>c = 1,0 cal/g°C</small></div></div>
+<div class="m-heat-flow"><span>corpo quente</span><b>calor →</b><span>corpo frio</span></div>
+<div class="m-equilibrium">Equilíbrio térmico: <strong>30 °C</strong></div>
+<small class="m-note">O alumínio cede calor; a água recebe calor até os dois atingirem a mesma temperatura.</small>
+</div><div class="diagram-equation">Q alumínio + Q água = 0</div><div class="diagram-legend"><span><i style="background:#c7d2dc"></i>Corpo quente</span><span><i style="background:#83c9e1"></i>Corpo frio</span><span><i style="background:#e58a24"></i>Fluxo de calor</span></div><figcaption>O calor flui espontaneamente do corpo de maior temperatura para o de menor temperatura. Em um sistema isolado, a soma algébrica das trocas de calor é zero.</figcaption>
+</figure>
+<div class="table-wrap"><table><thead><tr><th>Conceito</th><th>Relação</th><th>Unidade frequente</th></tr></thead><tbody><tr><td>Capacidade térmica</td><td>C = Q/ΔT = m·c</td><td>cal/°C ou J/°C</td></tr><tr><td>Calor sensível</td><td>Q = m·c·ΔT</td><td>cal ou J</td></tr><tr><td>Calor latente</td><td>Q = m·L</td><td>cal ou J</td></tr><tr><td>Trocas em sistema isolado</td><td>ΣQ = 0</td><td>Calor cedido + calor recebido = 0</td></tr></tbody></table></div>
+<div class="info-card"><h4>Exemplo resolvido — equilíbrio térmico</h4><p>180 g de água a 25 °C recebem uma peça de alumínio de 100 g a 75 °C. Considere cágua = 1,0 cal/g°C e cAl = 0,20 cal/g°C:</p><p>Qcedido + Qrecebido = 0 → 100·0,20·(T − 75) + 180·1·(T − 25) = 0. Resolvendo, 20T − 1500 + 180T − 4500 = 0 → 200T = 6000 → <b>T = 30 °C</b>.</p></div>
+<p class="small muted">O arquivo da IV unidade apresenta questões de calor sensível, calor latente, calor específico e equilíbrio térmico, com exemplos de água, cobre, ferro e alumínio.</p>
+</div>
+</article>
+<article class="topic" id="ch23">
+<div class="topic-head"><span class="chapter">CAP. 23</span><div><h3>Primeira Lei da Termodinâmica</h3><small>Conservação da energia em processos térmicos</small></div></div>
+<div class="topic-body">
+<p>A Primeira Lei expressa a conservação da energia: o calor recebido por um sistema pode alterar sua energia interna e/ou ser convertido em trabalho. Para manter os sinais consistentes, nesta revisão considera-se <b>W positivo quando o sistema realiza trabalho sobre o meio externo</b>.</p>
+<figure class="visual diagram has-mobile-version">
+<div class="diagram-heading"><span class="diagram-eyebrow">Primeira Lei da Termodinâmica</span><strong>Calor entra, o gás pode realizar trabalho e sua energia interna varia</strong><small>Convenção: W é positivo quando o gás realiza trabalho sobre o meio externo.</small></div>
+<svg aria-labelledby="d23t d23d" role="img" viewbox="0 0 800 360">
+<title id="d23t">Primeira Lei da Termodinâmica em um gás com pistão</title>
+<desc id="d23d">O calor Q entra pela lateral do cilindro, o gás empurra o pistão para cima e realiza trabalho W; a energia interna do gás também varia. O esquema não presume o sinal de ΔU.</desc>
+<defs>
+<marker id="d23q2" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4"><path d="M0 0L8 4L0 8Z" fill="#d95f4c"></path></marker>
+<marker id="d23w2" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4"><path d="M0 0L8 4L0 8Z" fill="#29976a"></path></marker>
+</defs>
+<g font-family="Arial">
+<!-- cylinder -->
+<rect fill="#eaf2f8" height="180" rx="18" stroke="#58758d" stroke-width="5" width="250" x="270" y="132"></rect>
+<rect fill="#cfe8f3" height="67" width="222" x="284" y="225"></rect>
+<rect fill="#647b8d" height="18" rx="7" stroke="#344d60" stroke-width="3" width="274" x="258" y="125"></rect>
+<g fill="#e58a24" stroke="#ad661b" stroke-width="2"><circle cx="320" cy="253" r="8"></circle><circle cx="365" cy="273" r="8"></circle><circle cx="412" cy="247" r="8"></circle><circle cx="460" cy="276" r="8"></circle><circle cx="345" cy="235" r="8"></circle><circle cx="435" cy="263" r="8"></circle></g>
+<text fill="#334d61" font-size="17" font-weight="700" text-anchor="middle" x="395" y="300">GÁS NO CILINDRO</text>
+<!-- heat entering -->
+<path d="M45 207H245" marker-end="url(#d23q2)" stroke="#d95f4c" stroke-width="6"></path>
+<rect fill="#fff1ed" height="43" rx="11" stroke="#f0c8bf" width="190" x="38" y="148"></rect>
+<text fill="#b64c3a" font-size="21" font-weight="700" text-anchor="middle" x="133" y="176">Q recebido</text>
+<text fill="#8f4b40" font-size="15" text-anchor="middle" x="133" y="235">calor entra no gás</text>
+<!-- work: piston moves upwards -->
+<path d="M395 112V42" marker-end="url(#d23w2)" stroke="#29976a" stroke-width="6"></path>
+<rect fill="#edf8f1" height="61" rx="12" stroke="#bfe1cb" width="210" x="455" y="34"></rect>
+<text fill="#237b56" font-size="21" font-weight="700" text-anchor="middle" x="560" y="60">W realizado</text>
+<text fill="#3f765a" font-size="15" text-anchor="middle" x="560" y="82">gás empurra o pistão ↑</text>
+<!-- internal energy state -->
+<rect fill="#edf4fc" height="118" rx="16" stroke="#bdd3e9" stroke-width="2" width="205" x="570" y="164"></rect>
+<text fill="#245f9d" font-size="24" font-weight="700" text-anchor="middle" x="672" y="201">ΔU</text>
+<text fill="#456986" font-size="16" text-anchor="middle" x="672" y="229">variação da</text>
+<text fill="#456986" font-size="16" text-anchor="middle" x="672" y="251">energia interna</text>
+<text fill="#647789" font-size="12" text-anchor="middle" x="672" y="271">pode aumentar ou diminuir</text>
+</g></svg><div class="mobile-diagram m-first-law">
+<div class="m-energy-step"><span class="energy-icon red-text">Q →</span><div><strong>1 · CALOR RECEBIDO</strong><small>Energia térmica entra no gás.</small></div></div>
+<div class="m-energy-step"><span class="energy-icon green-text">↑ W</span><div><strong>2 · TRABALHO REALIZADO</strong><small>O gás se expande e empurra o pistão para cima.</small></div></div>
+<div class="m-energy-step"><span class="energy-icon blue-text">ΔU</span><div><strong>3 · ENERGIA INTERNA</strong><small>A energia interna também varia; seu sinal depende do balanço entre Q e W.</small></div></div>
+<div class="m-key-note">ΔU = Q − W   ·   W é positivo quando o gás realiza trabalho.</div>
+</div><div class="diagram-equation">ΔU = Q − W    |    Q = ΔU + W</div><div class="diagram-legend"><span><i style="background:#d95f4c"></i>Calor recebido Q</span><span><i style="background:#29976a"></i>Trabalho realizado W</span><span><i style="background:#2878c8"></i>Variação da energia interna ΔU</span></div><figcaption>O calor recebido pode aumentar a energia interna e também ser convertido em trabalho. A equação expressa a conservação de energia para a convenção de sinais indicada.</figcaption>
+</figure>
+<span class="formula">ΔU = Q − W   ou   Q = ΔU + W</span>
+<div class="table-wrap"><table><thead><tr><th>Situação</th><th>Sinal / consequência</th></tr></thead><tbody><tr><td>Sistema recebe calor</td><td>Q &gt; 0</td></tr><tr><td>Sistema cede calor</td><td>Q &lt; 0</td></tr><tr><td>Sistema realiza trabalho</td><td>W &gt; 0</td></tr><tr><td>Meio externo realiza trabalho sobre o sistema</td><td>W &lt; 0 (na convenção adotada)</td></tr><tr><td>Transformação cíclica</td><td>ΔU = 0; então Q líquido = W líquido.</td></tr></tbody></table></div>
+<div class="info-card"><h4>Exemplo resolvido</h4><p>Um gás recebe 500 J de calor e realiza 200 J de trabalho. Pela Primeira Lei: ΔU = 500 − 200 = <b>300 J</b>. A energia interna aumenta 300 J.</p></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section section-shell" id="simulacoes">
+<div class="section-kicker">Aprender investigando</div>
+<h2>Laboratórios interativos</h2>
+<p class="section-intro">Altere os parâmetros, execute o fenômeno e acompanhe a resposta visual e numérica. Os modelos consideram g = 10 m/s² e não incluem resistência do ar.</p>
+<div class="lab-grid">
+<article class="lab-card" id="launchLab">
+<div class="lab-head"><span class="lab-index">LABORATÓRIO 01 · CINEMÁTICA</span><h3>Trajetória em movimento</h3><p>Escolha o tipo de lançamento, ajuste as condições iniciais e veja o projétil percorrer a trajetória. Durante a animação, acompanhe posição e velocidade instantâneas.</p></div>
+<div class="lab-controls-grid">
+<div class="lab-control"><label for="launchType">Tipo de lançamento</label><select class="lab-select" id="launchType"><option value="horizontal">Horizontal, a partir de uma altura</option><option value="oblique">Oblíquo, retornando ao mesmo nível</option></select></div>
+<div class="lab-control"><label for="v0Range">Velocidade inicial <strong id="v0Value">15 m/s</strong></label><input id="v0Range" max="30" min="5" step="1" type="range" value="15"/><div class="range-end"><span>5 m/s</span><span>30 m/s</span></div></div>
+<div class="lab-control" id="heightControl"><label for="heightRange">Altura inicial <strong id="heightValue">20 m</strong></label><input id="heightRange" max="45" min="5" step="1" type="range" value="20"/><div class="range-end"><span>5 m</span><span>45 m</span></div></div>
+<div class="lab-control hidden" id="angleControl"><label for="angleRange">Ângulo de lançamento <strong id="angleValue">45°</strong></label><input id="angleRange" max="75" min="15" step="1" type="range" value="45"/><div class="range-end"><span>15°</span><span>75°</span></div></div>
+</div>
+<div class="lab-visual launch-stage">
+<svg aria-label="Animação da trajetória do projétil com vetores de velocidade e gravidade" id="launchSvg" role="img" viewbox="0 0 800 420">
+<defs><marker id="launchArrowX" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#e58a24"></path></marker><marker id="launchArrowY" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#2878c8"></path></marker><marker id="launchArrowG" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#d95f4c"></path></marker></defs>
+<g id="launchGrid"></g><path d="M70 350H755" id="launchFloor" stroke="#647789" stroke-width="4"></path><path d="" fill="none" id="launchTrajectory" stroke="#e58a24" stroke-dasharray="10 7" stroke-linecap="round" stroke-width="5"></path><path d="" fill="none" id="launchTrail" stroke="#e58a24" stroke-linecap="round" stroke-width="6"></path>
+<g id="launchVectors" aria-hidden="true"></g><g id="launchBallGroup"><circle cx="80" cy="80" fill="#f28a24" id="launchBall" r="13" stroke="#9a5414" stroke-width="3"></circle></g>
+<text fill="#526476" font-size="14" id="launchStartLabel" x="88" y="336">Lançamento</text><text fill="#526476" font-size="14" id="launchEndLabel" text-anchor="end" x="730" y="336">Solo</text>
+<g font-family="Arial" font-size="13"><text fill="#526476" x="18" y="24">y (m)</text><text fill="#526476" text-anchor="end" x="754" y="397">x (m)</text></g>
+</svg>
+<div aria-live="polite" class="launch-vector-readout">
+<div class="vector-readout-title">Componentes da velocidade e aceleração no ponto atual</div>
+<div class="vector-readout-grid">
+<div class="vector-readout-card vx"><span class="readout-arrow">→</span><div><small>Horizontal · vₓ</small><strong id="launchVxPanelValue">15,00 m/s</strong></div></div>
+<div class="vector-readout-card vy"><span class="readout-arrow" id="launchVyDirection">↑</span><div><small>Vertical · vᵧ</small><strong id="launchVyPanelValue">0,00 m/s</strong></div></div>
+<div class="vector-readout-card grav"><span class="readout-arrow">↓</span><div><small>Gravidade · g</small><strong>10 m/s²</strong></div></div>
+</div>
+</div><div class="launch-caption"><span><i class="dot orange"></i>Trajetória e vₓ</span><span><i class="dot blue"></i>Componente vᵧ</span><span><i class="dot red"></i>Gravidade g</span></div>
+</div>
+<div class="lab-actions"><button class="btn primary" id="launchPlay" type="button">▶ Iniciar animação</button><button class="btn secondary" id="launchReset" type="button">↺ Reiniciar</button></div>
+<div class="lab-metrics">
+<div><small>Tempo total</small><strong id="flightTime">2,00 s</strong></div><div><small>Alcance</small><strong id="rangeOut">30,0 m</strong></div><div><small>Altura máxima</small><strong id="maxHeight">20,0 m</strong></div>
+</div>
+<div class="live-panel"><div class="live-title"><span class="live-dot"></span>Leitura durante o movimento</div><div class="live-grid"><div><small>Tempo t</small><strong id="liveT">0,00 s</strong></div><div><small>Posição x</small><strong id="liveX">0,00 m</strong></div><div><small>Altura y</small><strong id="liveY">20,00 m</strong></div><div><small>Velocidade vₓ</small><strong id="liveVx">15,00 m/s</strong></div><div><small>Velocidade vᵧ</small><strong id="liveVy">0,00 m/s</strong></div><div><small>Aceleração</small><strong id="liveG">−10,00 m/s²</strong></div></div></div>
+<p aria-live="polite" class="lab-explain" id="launchStatus">Pressione “Iniciar animação” para acompanhar o projétil. O traço mostra o caminho já percorrido; as setas mostram as componentes instantâneas da velocidade e a gravidade.</p>
+<p class="lab-footnote">Modelo sem resistência do ar. O vetor velocidade é decomposto em vₓ e vᵧ; a aceleração gravitacional mantém direção e sentido para baixo durante todo o voo.</p>
+</article>
+<article class="lab-card" id="torqueLab">
+<div class="lab-head"><span class="lab-index purple">LABORATÓRIO 02 · ESTÁTICA</span><h3>Oficina de torque e equilíbrio</h3><p>Regule as duas forças e os braços de alavanca. A barra inclina-se conforme o momento resultante; quando os momentos se compensam, permanece horizontal.</p></div>
+<div class="lab-controls-grid torque-controls">
+<div class="lab-control"><label for="force1Range">Força F₁ — lado esquerdo <strong id="force1Value">30 N</strong></label><input id="force1Range" max="100" min="5" step="5" type="range" value="30"/><div class="range-end"><span>5 N</span><span>100 N</span></div></div>
+<div class="lab-control"><label for="arm1Range">Braço d₁ <strong id="arm1Value">2,0 m</strong></label><input id="arm1Range" max="3" min="0.5" step="0.1" type="range" value="2"/><div class="range-end"><span>0,5 m</span><span>3,0 m</span></div></div>
+<div class="lab-control"><label for="force2Range">Força F₂ — lado direito <strong id="force2Value">20 N</strong></label><input id="force2Range" max="100" min="5" step="5" type="range" value="20"/><div class="range-end"><span>5 N</span><span>100 N</span></div></div>
+<div class="lab-control"><label for="arm2Range">Braço d₂ <strong id="arm2Value">3,0 m</strong></label><input id="arm2Range" max="3" min="0.5" step="0.1" type="range" value="3"/><div class="range-end"><span>0,5 m</span><span>3,0 m</span></div></div>
+</div>
+<div class="lab-visual torque-stage">
+<div class="mobile-torque-diagram" id="mobileTorqueDiagram">
+<div class="mobile-torque-forces">
+<div class="mobile-torque-side left"><strong id="mobileForce1">F₁ = 30 N ↓</strong><span>momento anti-horário ↺</span></div>
+<div class="mobile-torque-pivot-label">APOIO</div>
+<div class="mobile-torque-side right"><strong id="mobileForce2">F₂ = 20 N ↓</strong><span>momento horário ↻</span></div>
+</div>
+<div class="mobile-torque-beam"><span class="mobile-torque-point left"></span><span class="mobile-torque-support"></span><span class="mobile-torque-point right"></span></div>
+<div class="mobile-torque-arms"><span id="mobileArm1">d₁ = 2,0 m</span><span id="mobileArm2">d₂ = 3,0 m</span></div>
+<div class="mobile-torque-result">Momento resultante: <strong id="mobileTorqueResult">0 N·m</strong></div>
+</div><svg aria-label="Barra sobre um pivô submetida a duas forças verticais ajustáveis" id="torqueSvg" role="img" viewbox="0 0 800 380">
+<defs><marker id="torqueArrow1" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#2878c8"></path></marker><marker id="torqueArrow2" markerheight="8" markerwidth="8" orient="auto" refx="5" refy="3"><path d="M0 0L6 3L0 6" fill="#d95f4c"></path></marker></defs>
+<path d="M45 300H755" stroke="#c7d0d8" stroke-width="3"></path><g id="torqueBeam" transform="rotate(0 400 190)"><rect fill="#d99a48" height="24" rx="12" stroke="#99601f" stroke-width="3" width="540" x="130" y="177"></rect><path d="M250 178V90" id="force1Vector" marker-end="url(#torqueArrow1)" stroke="#2878c8" stroke-width="6"></path><path d="M550 178V90" id="force2Vector" marker-end="url(#torqueArrow2)" stroke="#d95f4c" stroke-width="6"></path><circle cx="250" cy="190" fill="#2878c8" r="9"></circle><circle cx="550" cy="190" fill="#d95f4c" r="9"></circle></g>
+<path d="M400 202L431 270H369Z" fill="#5f7486" stroke="#334b60" stroke-width="3"></path><circle cx="400" cy="190" fill="#253c4e" r="11"></circle>
+<g id="torqueDistances" stroke="#2878c8" stroke-width="2"><path d="M250 320V338 M400 320V338 M250 330H400" id="dim1"></path><path d="M400 320V338 M550 320V338 M400 330H550" id="dim2"></path></g>
+<g font-family="Arial" font-size="23" font-weight="700"><text fill="#245f9d" id="force1Label" text-anchor="end" x="236" y="110">F₁ = 30 N ↓</text><text fill="#bd4f3d" id="force2Label" text-anchor="start" x="564" y="110">F₂ = 20 N ↓</text><text fill="#245f9d" id="distance1Label" text-anchor="middle" x="325" y="360">d₁ = 2,0 m</text><text fill="#245f9d" id="distance2Label" text-anchor="middle" x="475" y="360">d₂ = 3,0 m</text><text fill="#334d61" font-size="16" text-anchor="middle" x="400" y="25">Ponto de apoio (eixo)</text></g>
+</svg>
+<div class="torque-legend"><span><i class="dot blue"></i>Força F₁ (momento anti-horário)</span><span><i class="dot red"></i>Força F₂ (momento horário)</span></div>
+</div>
+<div class="lab-metrics torque-metrics"><div><small>Momento de F₁</small><strong id="moment1Out">60 N·m</strong></div><div><small>Momento de F₂</small><strong id="moment2Out">60 N·m</strong></div><div><small>Momento resultante</small><strong id="momentNetOut">0 N·m</strong></div></div>
+<div aria-live="polite" class="torque-verdict balanced" id="torqueVerdict"><strong id="torqueVerdictTitle">Equilíbrio rotacional</strong><span id="torqueVerdictText">Os momentos se compensam. A barra permanece horizontal.</span></div>
+<div class="lab-actions"><button class="btn primary" id="balanceTorque" type="button">⚖ Ajustar para equilíbrio</button><button class="btn secondary" id="resetTorque" type="button">↺ Restaurar valores</button></div>
+<div class="lab-equation" id="torqueEquation">τ resultante = τ₁ − τ₂ = 60 − 60 = 0 N·m</div>
+<p class="lab-footnote">As forças são aplicadas perpendicularmente à barra. O sentido anti-horário foi definido como positivo. O ângulo desenhado representa a tendência de rotação de forma qualitativa; a simulação não calcula aceleração angular.</p>
+</article>
+</div>
+</section>
+<section class="section section-shell" id="questionario">
+<div class="section-kicker">Avaliação de aprendizagem</div>
+<h2>Questionário de Física — 40 questões</h2>
+<p class="section-intro">Responda às questões em sequência. Todas ficam visíveis para que você possa revisar e alterar suas marcações antes de finalizar.</p>
+<div class="quiz-summary"><div><strong>40 questões</strong><span>Quatro alternativas por questão</span></div><div><strong>Correção comentada</strong><span>Liberada somente ao concluir</span></div><div><strong>Diagnóstico</strong><span>Desempenho nos dez conteúdos</span></div></div>
+<div class="quiz-sticky-progress"><div class="quiz-progress-info"><strong id="answeredCounter">0 de 40 respondidas</strong><span id="progressPct">0%</span></div><div aria-label="Progresso do questionário" aria-valuemax="40" aria-valuemin="0" aria-valuenow="0" class="progress" id="progressTrack" role="progressbar"><span id="progressFill"></span></div></div>
+<div class="quiz-list" id="quizList"></div>
+<div class="quiz-submit-panel"><div><strong>Terminou de responder?</strong><p>Você poderá finalizar mesmo com questões em branco. Elas serão contabilizadas separadamente dos erros.</p></div><div class="quiz-submit-actions"><button class="btn primary" id="finishBtn" type="button">Finalizar e corrigir</button><button class="btn secondary" id="restartBtn" type="button">Reiniciar avaliação</button></div></div>
+<div class="quiz-finished hidden" id="finishedNotice" role="status">Avaliação finalizada. O resultado e o gabarito comentado estão disponíveis nas seções abaixo.</div>
+</section>
+<section class="section section-shell hidden" id="resultados">
+<div class="section-kicker">Seu desempenho</div><h2>Painel de resultados</h2>
+<p class="section-intro">O painel utiliza as respostas desta tentativa. As questões em branco aparecem separadas e não são classificadas como erros.</p>
+<div class="result-grid">
+<div class="pie-wrap"><div aria-label="Gráfico de questões corretas, incorretas e em branco" class="pie" id="resultPie" role="img"></div><div class="pie-legend"><span><i class="swatch"></i><b id="correctLegend">Corretas: 0</b></span><span><i class="swatch wrong"></i><b id="wrongLegend">Incorretas: 0</b></span><span><i class="swatch blank"></i><b id="blankLegend">Em branco: 0</b></span></div></div>
+<div><div class="result-metrics"><div class="result-box primary"><small>Aproveitamento geral</small><strong id="scorePercent">0%</strong></div><div class="result-box"><small>Acertos</small><strong id="correctCount">0</strong></div><div class="result-box"><small>Erros</small><strong id="wrongCount">0</strong></div><div class="result-box"><small>Em branco</small><strong id="blankCount">0</strong></div></div><p class="small muted" style="margin:12px 0 0">Percentual geral = acertos ÷ 40. As questões em branco são exibidas como uma categoria própria no gráfico.</p></div>
+</div>
+<div class="subhead" style="margin-top:25px">Desempenho por conteúdo</div><div class="topic-result-list" id="topicResults"></div>
+<div class="subhead" style="margin-top:25px">Estudo orientado</div><p class="muted small">A sequência abaixo prioriza conteúdos com menor percentual de acertos e considera também as questões que ficaram em branco.</p><div class="recommendations" id="recommendations"></div>
+<button class="btn secondary" id="restartAfterResults" type="button">Refazer avaliação</button></section>
+<section class="section section-shell hidden" id="gabarito">
+<div class="section-kicker">Correção após a tentativa</div><h2>Gabarito comentado</h2><p class="section-intro">Abra cada item para conferir a alternativa correta, o texto da resposta e a justificativa. Nas questões numéricas, a resolução apresenta as etapas do cálculo.</p>
+<div class="answer-key" id="answerKey"></div>
+</section>
+<section class="section section-shell" id="referencias">
+<div class="section-kicker">Fontes de estudo</div><h2>Materiais de referência</h2>
+<div class="card reference-card"><p>Esta revisão foi construída com base nos materiais de Física anexados nesta conversa, especialmente:</p><ul><li><strong>Movimento Vertical</strong> — queda livre e lançamento vertical.</li><li><strong>Movimento Uniformemente Variado</strong> e <strong>Movimento Uniforme</strong> — relações entre posição, velocidade, aceleração e tempo.</li><li><strong>Gravitação e Leis de Kepler</strong> — modelos geocêntrico e heliocêntrico, leis de Kepler e gravitação.</li><li><strong>Aula de Recuperação — Física, 1º ano</strong> — quantidade de movimento, impulso, conservação, hidrostática e termologia.</li><li><strong>Revisão de Física — 1º ano, IV unidade</strong> — dilatação térmica, calorimetria, fases da matéria, gases e termodinâmica.</li><li>Fotografias de atividades e avaliações enviadas nesta conversa.</li></ul><p class="reference-note">As ilustrações vetoriais são esquemas didáticos originais e os valores dos exemplos são hipotéticos, indicados nos próprios enunciados. Quando um tópico apareceu apenas na programação ou em atividades, sua explicação foi organizada em linguagem compatível com o 1º ano do Ensino Médio.</p></div>
+</section>
+</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><b>Curso Preparatório Professora Samanta</b><br/><small>Revisão interativa de Física • 1º ano do Ensino Médio</small></div><small>Material autossuficiente • sem envio de respostas para servidores</small></div></footer>
+<script>
+'use strict';
+const topicInfo = {
+  vertical:{name:'Movimento vertical • Capítulo 3',section:'ch3',review:'Releia queda livre, lançamento vertical, equações com aceleração gravitacional e a interpretação da velocidade no ponto mais alto.',practice:'Resolva exercícios que relacionem tempo, velocidade e altura; alterne problemas de queda a partir do repouso e lançamento para cima.',goal:'Resolver corretamente dois problemas de queda livre e dois de lançamento vertical, justificando o sentido da aceleração.'},
+  launch:{name:'Lançamentos • Capítulo 6',section:'ch6',review:'Retome a separação dos movimentos horizontal e vertical, a decomposição da velocidade inicial e as condições de alcance e altura máxima.',practice:'Pratique questões com tempo de queda, alcance horizontal, componentes seno/cosseno e altura máxima.',goal:'Decompor a velocidade inicial e calcular tempo de voo e alcance em pelo menos três situações.'},
+  newton:{name:'Dinâmica e Leis de Newton • Capítulo 8',section:'ch8',review:'Retome as três leis, diagrama de corpo livre, força resultante, peso, normal, atrito e componentes do peso no plano inclinado.',practice:'Desenhe as forças antes de aplicar ΣF = ma; pratique blocos, elevadores, rampas e sistemas com atrito.',goal:'Montar corretamente um diagrama de forças e determinar a aceleração em quatro situações.'},
+  work:{name:'Trabalho e potência • Capítulo 11',section:'ch11',review:'Revise W = F·d·cosθ, o sinal do trabalho, potência média e teorema trabalho–energia.',practice:'Treine problemas que envolvam força paralela, perpendicular ou contrária ao deslocamento e cálculo de potência.',goal:'Identificar o sinal do trabalho e resolver três cálculos de trabalho/potência com unidades corretas.'},
+  momentum:{name:'Quantidade de movimento, impulso e colisões • Capítulo 13',section:'ch13',review:'Retome p = mv, I = FΔt = Δp e a conservação da quantidade de movimento em sistema isolado.',practice:'Pratique colisões em uma dimensão, especialmente situações em que os corpos ficam unidos, além de problemas de impulso médio.',goal:'Resolver dois problemas de impulso e dois de conservação, indicando o sentido das velocidades.'},
+  equilibrium:{name:'Equilíbrio • Capítulo 15',section:'ch15',review:'Revise ΣFx = 0, ΣFy = 0, momento τ = F·d⊥ e Στ = 0 para corpos extensos.',practice:'Desenhe os apoios, as trações e os braços perpendiculares; pratique barras, cabos e alavancas.',goal:'Montar as equações de equilíbrio translacional e rotacional em três esquemas.'},
+  thermo:{name:'Termologia, termometria e transmissão • Capítulo 18',section:'ch18',review:'Retome temperatura versus calor, equilíbrio térmico, escalas Celsius/Fahrenheit/Kelvin e os três modos de transferência.',practice:'Pratique conversões de temperatura e identifique condução, convecção e radiação em situações cotidianas.',goal:'Fazer corretamente três conversões e classificar cinco exemplos de transferência de calor.'},
+  dilation:{name:'Dilatação térmica • Capítulo 19',section:'ch19',review:'Retome ΔL = L₀αΔT, ΔA = A₀βΔT e ΔV = V₀γΔT, conferindo coeficiente, dimensão e unidade.',practice:'Resolva problemas de aquecimento e resfriamento de barras, placas e líquidos; diferencie dilatação real e aparente.',goal:'Escolher a fórmula correta e calcular a variação dimensional em três exercícios.'},
+  calorimetry:{name:'Calorimetria • Capítulo 20',section:'ch20',review:'Releia calor sensível, calor latente, calor específico, capacidade térmica e princípio das trocas de calor.',practice:'Pratique Q = mcΔT, Q = mL e ΣQ = 0, identificando quem cede e quem recebe calor.',goal:'Resolver um exercício de cada relação, mantendo as unidades consistentes.'},
+  firstlaw:{name:'Primeira Lei da Termodinâmica • Capítulo 23',section:'ch23',review:'Retome a conservação de energia e a convenção ΔU = Q − W, com W positivo quando o sistema realiza trabalho.',practice:'Faça balanços energéticos com calor recebido/cedido, trabalho realizado e transformações cíclicas.',goal:'Determinar a variação de energia interna em três balanços e explicar o significado do sinal.'}
+};
+const questions = [
+ {topic:'vertical',chapter:'Capítulo 3',difficulty:'Básica',text:'Uma pedra é abandonada do repouso de uma altura e cai livremente durante 3 s. Desprezando a resistência do ar e adotando g = 10 m/s², qual distância ela percorre nesse intervalo?',options:['30 m','45 m','60 m','90 m'],answer:1,explanation:'Na queda livre a partir do repouso, h = g·t²/2. Substituindo: h = 10·3²/2 = 10·9/2 = 45 m. Portanto, a distância percorrida é 45 m.'},
+ {topic:'vertical',chapter:'Capítulo 3',difficulty:'Intermediária',text:'Uma bola é lançada verticalmente para cima com velocidade inicial de 20 m/s. Considere g = 10 m/s² e despreze o ar. Quanto tempo ela leva para atingir o ponto mais alto?',options:['1 s','1,5 s','2 s','4 s'],answer:2,explanation:'No ponto mais alto, a velocidade vertical é zero. Pela equação v = v₀ − gt: 0 = 20 − 10t. Logo, 10t = 20 e t = 2 s.'},
+ {topic:'vertical',chapter:'Capítulo 3',difficulty:'Intermediária',text:'Um objeto é lançado verticalmente para cima com velocidade inicial de 30 m/s. Qual é a altura máxima atingida em relação ao ponto de lançamento? Adote g = 10 m/s².',options:['15 m','30 m','45 m','60 m'],answer:2,explanation:'Na altura máxima v = 0. Pela equação de Torricelli, v² = v₀² − 2gH. Assim, 0 = 30² − 2·10·H; 20H = 900; H = 45 m.'},
+ {topic:'vertical',chapter:'Capítulo 3',difficulty:'Básica',text:'Durante um lançamento vertical para cima, o corpo chega ao ponto mais alto da trajetória. Nesse instante, qual afirmação está correta?',options:['A velocidade e a aceleração são nulas.','A velocidade é nula, mas a aceleração continua dirigida para baixo.','A velocidade é máxima e a aceleração é nula.','A velocidade e a aceleração apontam para cima.'],answer:1,explanation:'No ponto mais alto, a velocidade instantânea é zero porque ocorre a inversão do sentido do movimento. A gravidade continua atuando; portanto, a aceleração permanece igual a g e dirigida para baixo.'},
+ {topic:'launch',chapter:'Capítulo 6',difficulty:'Intermediária',text:'Uma esfera é lançada horizontalmente do alto de uma plataforma de 45 m, com velocidade horizontal de 8 m/s. Desprezando o ar e adotando g = 10 m/s², qual é o alcance horizontal até tocar o solo?',options:['12 m','18 m','24 m','30 m'],answer:2,explanation:'Primeiro, calcule o tempo de queda: h = gt²/2 → 45 = 10t²/2 → t² = 9 → t = 3 s. Na horizontal, a velocidade é constante: A = v₀t = 8·3 = 24 m.'},
+ {topic:'launch',chapter:'Capítulo 6',difficulty:'Intermediária',text:'Um objeto é lançado horizontalmente com velocidade de 15 m/s de uma altura de 20 m. Com g = 10 m/s², qual distância horizontal ele percorre até atingir o solo?',options:['15 m','20 m','30 m','40 m'],answer:2,explanation:'O tempo de queda é t = √(2h/g) = √(40/10) = √4 = 2 s. O alcance é A = v₀t = 15·2 = 30 m.'},
+ {topic:'launch',chapter:'Capítulo 6',difficulty:'Intermediária',text:'Uma bola é lançada obliquamente com velocidade inicial de 20 m/s, formando 30° com a horizontal. Adote g = 10 m/s². Quanto tempo ela leva para chegar ao ponto mais alto?',options:['0,5 s','1 s','2 s','4 s'],answer:1,explanation:'A componente vertical inicial é v₀ᵧ = v₀sen30° = 20·0,5 = 10 m/s. No ponto mais alto, vᵧ = 0. Então 0 = 10 − 10t, resultando em t = 1 s.'},
+ {topic:'launch',chapter:'Capítulo 6',difficulty:'Avançada',text:'Um projétil é lançado com velocidade inicial de 20 m/s a 30° acima da horizontal. Considerando g = 10 m/s², qual é a altura máxima em relação ao ponto de lançamento?',options:['2,5 m','5 m','10 m','20 m'],answer:1,explanation:'A componente vertical inicial vale v₀ᵧ = 20·sen30° = 10 m/s. Na altura máxima, 0 = v₀ᵧ² − 2gH. Assim, H = 10²/(2·10) = 100/20 = 5 m.'},
+ {topic:'newton',chapter:'Capítulo 8',difficulty:'Básica',text:'De acordo com a Primeira Lei de Newton, um corpo sobre o qual a força resultante é nula tende a:',options:['Permanecer em repouso ou em movimento retilíneo uniforme.','Aumentar continuamente sua velocidade.','Descrever obrigatoriamente uma trajetória circular.','Parar imediatamente, qualquer que seja seu movimento.'],answer:0,explanation:'A Primeira Lei é o princípio da inércia. Se a resultante é zero, a aceleração é zero. O corpo mantém seu estado: repouso ou velocidade vetorial constante em linha reta.'},
+ {topic:'newton',chapter:'Capítulo 8',difficulty:'Intermediária',text:'Um bloco de massa 5 kg recebe uma força horizontal de 30 N para a direita e outra de 10 N para a esquerda. Desprezando outras forças horizontais, qual é sua aceleração?',options:['2 m/s² para a esquerda.','2 m/s² para a direita.','4 m/s² para a esquerda.','4 m/s² para a direita.'],answer:3,explanation:'A resultante é 30 − 10 = 20 N para a direita. Pela Segunda Lei, ΣF = ma: a = 20/5 = 4 m/s², para a direita.'},
+ {topic:'newton',chapter:'Capítulo 8',difficulty:'Avançada',text:'Um estudante de massa 60 kg está sobre uma balança dentro de um elevador que acelera verticalmente para cima a 2 m/s². Adote g = 10 m/s². Qual valor a balança indica?',options:['480 N','600 N','720 N','800 N'],answer:2,explanation:'Como o elevador acelera para cima, a normal é maior que o peso. Tomando o sentido para cima como positivo: N − mg = ma. Então N = m(g+a) = 60(10+2) = 720 N.'},
+ {topic:'newton',chapter:'Capítulo 8',difficulty:'Intermediária',text:'Um carrinho de 4 kg desce uma rampa sem atrito, inclinada de 30° em relação à horizontal. Adote g = 10 m/s² e sen30° = 0,5. Qual é o módulo da aceleração ao longo da rampa?',options:['2,5 m/s²','5,0 m/s²','8,7 m/s²','10 m/s²'],answer:1,explanation:'Sem atrito, a componente do peso paralela ao plano é mgsenθ. Aplicando ΣF = ma: mgsenθ = ma, portanto a = gsen30° = 10·0,5 = 5 m/s².'},
+ {topic:'newton',chapter:'Capítulo 8',difficulty:'Básica',text:'Ao empurrar uma parede, uma pessoa exerce uma força sobre ela. De acordo com a Terceira Lei de Newton, a força de reação:',options:['Atua na própria pessoa, no mesmo sentido da força que ela aplica.','Tem intensidade menor e atua na parede.','Tem mesma intensidade e sentido oposto, atuando sobre outro corpo.','Só aparece se a parede começar a se mover.'],answer:2,explanation:'Ação e reação formam um par: têm mesma intensidade, mesma direção e sentidos opostos, mas atuam em corpos diferentes. Por isso, não se anulam entre si no diagrama de um único corpo.'},
+ {topic:'newton',chapter:'Capítulo 8',difficulty:'Avançada',text:'Um bloco de 20 kg é puxado horizontalmente sobre uma superfície com coeficiente de atrito cinético 0,25. A aceleração é 2 m/s². Adote g = 10 m/s². Qual força horizontal de tração é necessária?',options:['40 N','50 N','70 N','90 N'],answer:3,explanation:'Na vertical, N = mg = 20·10 = 200 N. O atrito vale Fₐₜ = μN = 0,25·200 = 50 N. Na horizontal, F − 50 = ma = 20·2 = 40. Logo, F = 90 N.'},
+ {topic:'work',chapter:'Capítulo 11',difficulty:'Básica',text:'Uma força constante de 100 N atua na mesma direção e no mesmo sentido do deslocamento de um objeto por 5 m. Qual é o trabalho realizado por essa força?',options:['100 J','250 J','500 J','1.000 J'],answer:2,explanation:'W = Fdcosθ. Como força e deslocamento têm a mesma direção e sentido, θ = 0° e cos0° = 1. Portanto, W = 100·5 = 500 J.'},
+ {topic:'work',chapter:'Capítulo 11',difficulty:'Intermediária',text:'Uma força de 50 N forma ângulo de 60° com o deslocamento de 4 m de um corpo. Considerando cos60° = 0,5, qual é o trabalho realizado pela força?',options:['0 J','50 J','100 J','200 J'],answer:2,explanation:'Use W = Fdcosθ. W = 50·4·0,5 = 100 J. Apenas a componente da força na direção do deslocamento realiza trabalho.'},
+ {topic:'work',chapter:'Capítulo 11',difficulty:'Básica',text:'Uma máquina realiza 600 J de trabalho em 20 s. Qual é sua potência média nesse intervalo?',options:['20 W','30 W','60 W','120 W'],answer:1,explanation:'A potência média é P = W/Δt. Substituindo: P = 600/20 = 30 J/s = 30 W.'},
+ {topic:'work',chapter:'Capítulo 11',difficulty:'Básica',text:'Um objeto desloca-se horizontalmente enquanto uma força vertical atua sobre ele. Qual é o trabalho realizado por essa força vertical?',options:['Negativo.','Nulo.','Positivo e igual a Fd.','Não é possível determinar sem conhecer a massa.'],answer:1,explanation:'A força vertical forma 90° com o deslocamento horizontal. Como cos90° = 0, o trabalho é W = Fd·0 = 0 J.'},
+ {topic:'momentum',chapter:'Capítulo 13',difficulty:'Básica',text:'Uma bola de massa 0,5 kg movimenta-se com velocidade de 8 m/s. Qual é o módulo de sua quantidade de movimento?',options:['2 kg·m/s','4 kg·m/s','8 kg·m/s','16 kg·m/s'],answer:1,explanation:'A quantidade de movimento é p = mv. Então p = 0,5·8 = 4 kg·m/s.'},
+ {topic:'momentum',chapter:'Capítulo 13',difficulty:'Básica',text:'Uma força média constante de 30 N atua sobre um corpo durante 0,2 s. Qual é o módulo do impulso recebido?',options:['3 N·s','6 N·s','15 N·s','60 N·s'],answer:1,explanation:'Para força constante, I = FΔt. Logo, I = 30·0,2 = 6 N·s.'},
+ {topic:'momentum',chapter:'Capítulo 13',difficulty:'Intermediária',text:'Um carrinho de 2 kg aumenta sua velocidade de 3 m/s para 7 m/s no mesmo sentido. Qual é a variação de sua quantidade de movimento?',options:['4 kg·m/s','6 kg·m/s','8 kg·m/s','20 kg·m/s'],answer:2,explanation:'Δp = m(vf − vi). Assim, Δp = 2(7 − 3) = 2·4 = 8 kg·m/s.'},
+ {topic:'momentum',chapter:'Capítulo 13',difficulty:'Avançada',text:'Um carrinho de 2 kg move-se a 4 m/s e colide com outro carrinho de 2 kg inicialmente em repouso. Após a colisão, eles permanecem unidos. Qual é a velocidade do conjunto?',options:['1 m/s','2 m/s','3 m/s','4 m/s'],answer:1,explanation:'Como o sistema é isolado, a quantidade de movimento se conserva: 2·4 + 2·0 = (2+2)v. Assim, 8 = 4v e v = 2 m/s, no sentido inicial do primeiro carrinho.'},
+ {topic:'momentum',chapter:'Capítulo 13',difficulty:'Básica',text:'Por que a zona deformável de um automóvel pode reduzir a força média exercida sobre os ocupantes durante uma colisão?',options:['Porque aumenta a variação da quantidade de movimento.','Porque elimina a quantidade de movimento do automóvel antes do choque.','Porque aumenta o tempo de colisão para uma mesma variação da quantidade de movimento.','Porque transforma toda a energia cinética em energia potencial gravitacional.'],answer:2,explanation:'O impulso é igual à variação da quantidade de movimento: I = Fmédia·Δt = Δp. Para uma mesma Δp, aumentar Δt reduz a força média. A deformação controlada prolonga o intervalo de colisão.'},
+ {topic:'equilibrium',chapter:'Capítulo 15',difficulty:'Básica',text:'Para que um ponto material esteja em equilíbrio translacional no plano, é necessário que:',options:['A soma das forças em cada eixo seja nula.','A velocidade seja sempre diferente de zero.','O peso do corpo seja nulo.','Atue somente uma força sobre o corpo.'],answer:0,explanation:'Equilíbrio translacional exige resultante nula. Em duas dimensões, isso corresponde a ΣFx = 0 e ΣFy = 0.'},
+ {topic:'equilibrium',chapter:'Capítulo 15',difficulty:'Intermediária',text:'Uma barra está apoiada em um pivô. Uma força de 10 N atua perpendicularmente a 2 m à esquerda do pivô. Qual força perpendicular, aplicada a 4 m à direita, equilibra a rotação?',options:['2 N','5 N','10 N','20 N'],answer:1,explanation:'No equilíbrio rotacional, os momentos horários e anti-horários se igualam. 10·2 = F·4. Portanto, F = 20/4 = 5 N.'},
+ {topic:'equilibrium',chapter:'Capítulo 15',difficulty:'Básica',text:'Uma placa de peso 120 N está suspensa por duas cordas verticais idênticas. A placa permanece em repouso e as cordas compartilham igualmente a sustentação. Qual é a tensão em cada corda?',options:['30 N','60 N','90 N','120 N'],answer:1,explanation:'Como o sistema está em equilíbrio vertical, a soma das duas tensões deve igualar o peso: T + T = 120. Logo, 2T = 120 e T = 60 N.'},
+ {topic:'equilibrium',chapter:'Capítulo 15',difficulty:'Intermediária',text:'Uma força de 20 N atua perpendicularmente a uma chave, a 0,5 m do eixo do parafuso. Qual é o módulo do momento dessa força?',options:['5 N·m','10 N·m','20 N·m','40 N·m'],answer:1,explanation:'O momento é τ = F·d⊥. Como a força é perpendicular, d⊥ = 0,5 m. Então τ = 20·0,5 = 10 N·m.'},
+ {topic:'thermo',chapter:'Capítulo 18',difficulty:'Básica',text:'Uma garrafa gelada é segurada com as mãos. Após algum tempo, as mãos ficam mais frias e a garrafa fica menos fria. O que ocorre?',options:['O calor é transferido das mãos, inicialmente mais quentes, para a garrafa.','O frio da garrafa é transferido para as mãos.','A garrafa produz frio e o envia para as mãos.','Não existe transferência de energia porque os corpos estão em contato.'],answer:0,explanation:'Calor é energia em trânsito devido à diferença de temperatura. Espontaneamente, a energia térmica passa das mãos, mais quentes, para a garrafa, mais fria, até se aproximarem do equilíbrio térmico.'},
+ {topic:'thermo',chapter:'Capítulo 18',difficulty:'Intermediária',text:'Uma temperatura de 25 °C corresponde a qual valor na escala Fahrenheit?',options:['55 °F','68 °F','77 °F','86 °F'],answer:2,explanation:'Use F = (9/5)C + 32. F = (9/5)·25 + 32 = 45 + 32 = 77 °F.'},
+ {topic:'thermo',chapter:'Capítulo 18',difficulty:'Básica',text:'Adotando a relação K = C + 273, qual temperatura em kelvin corresponde a 27 °C?',options:['273 K','290 K','300 K','310 K'],answer:2,explanation:'K = C + 273. Portanto, K = 27 + 273 = 300 K.'},
+ {topic:'thermo',chapter:'Capítulo 18',difficulty:'Básica',text:'Ao aquecer água em uma panela, formam-se correntes no líquido porque porções aquecidas se movimentam e transportam energia. Qual modo de transmissão de calor predomina nesse processo?',options:['Condução.','Convecção.','Radiação.','Reflexão.'],answer:1,explanation:'Convecção é a transferência de energia térmica associada ao movimento de porções de um fluido. Em líquidos e gases, diferenças de densidade podem produzir correntes de convecção.'},
+ {topic:'dilation',chapter:'Capítulo 19',difficulty:'Intermediária',text:'Uma barra metálica de 2 m possui coeficiente de dilatação linear 1,0×10⁻⁵ °C⁻¹. Ao ser aquecida em 50 °C, qual é sua variação de comprimento?',options:['0,0001 m','0,001 m','0,01 m','0,1 m'],answer:1,explanation:'Use ΔL = L₀αΔT. ΔL = 2·(1,0×10⁻⁵)·50 = 100×10⁻⁵ m = 0,001 m.'},
+ {topic:'dilation',chapter:'Capítulo 19',difficulty:'Avançada',text:'Uma placa de 1,5 m² é aquecida em 50 °C. Seu coeficiente linear é α = 2,0×10⁻⁵ °C⁻¹. Para sólido isotrópico, use β ≈ 2α. Qual é a variação aproximada da área?',options:['0,0015 m²','0,003 m²','0,03 m²','0,3 m²'],answer:1,explanation:'Primeiro, β ≈ 2α = 4,0×10⁻⁵ °C⁻¹. Depois, ΔA = A₀βΔT = 1,5·4,0×10⁻⁵·50 = 0,003 m².'},
+ {topic:'dilation',chapter:'Capítulo 19',difficulty:'Intermediária',text:'Um líquido ocupa inicialmente 1,0 L e possui coeficiente de dilatação volumétrica 1,2×10⁻³ °C⁻¹. Se aquecido em 50 °C, qual é sua dilatação real, desprezando a expansão do recipiente?',options:['6 mL','30 mL','60 mL','120 mL'],answer:2,explanation:'Use ΔV = V₀γΔT. ΔV = 1,0·1,2×10⁻³·50 = 0,06 L. Como 1 L = 1.000 mL, 0,06 L = 60 mL.'},
+ {topic:'calorimetry',chapter:'Capítulo 20',difficulty:'Básica',text:'Uma amostra de água de 200 g é aquecida de 20 °C para 50 °C. Sabendo que c = 1,0 cal/g°C, qual quantidade de calor sensível ela recebe?',options:['3.000 cal','6.000 cal','8.000 cal','12.000 cal'],answer:1,explanation:'Q = mcΔT. A variação de temperatura é 50 − 20 = 30 °C. Logo, Q = 200·1,0·30 = 6.000 cal.'},
+ {topic:'calorimetry',chapter:'Capítulo 20',difficulty:'Básica',text:'Uma substância de massa 100 g passa por uma mudança de estado e possui calor latente específico de 80 cal/g. Qual quantidade de calor é necessária para a transformação?',options:['800 cal','4.000 cal','8.000 cal','10.000 cal'],answer:2,explanation:'Durante a mudança de estado, use Q = mL. Q = 100·80 = 8.000 cal. A temperatura permanece constante durante a transformação da substância pura, sob pressão constante.'},
+ {topic:'calorimetry',chapter:'Capítulo 20',difficulty:'Avançada',text:'Em um calorímetro ideal, 180 g de água a 25 °C recebem uma peça de alumínio de 100 g a 75 °C. Considere cágua = 1,0 cal/g°C e cAl = 0,20 cal/g°C. Qual é a temperatura final de equilíbrio?',options:['30 °C','40 °C','50 °C','60 °C'],answer:0,explanation:'O alumínio quente cede calor e a água recebe. 100·0,20·(T−75) + 180·1,0·(T−25) = 0. Assim, 20T−1500 + 180T−4500 = 0; 200T = 6000; T = 30 °C. A temperatura final fica entre as temperaturas iniciais, como esperado.'},
+ {topic:'calorimetry',chapter:'Capítulo 20',difficulty:'Intermediária',text:'Um corpo de massa 200 g possui calor específico 0,5 cal/g°C. Qual é sua capacidade térmica?',options:['50 cal/°C','100 cal/°C','200 cal/°C','400 cal/°C'],answer:1,explanation:'A capacidade térmica é C = mc. Então C = 200·0,5 = 100 cal/°C. Isso significa que são necessárias 100 cal para variar a temperatura do corpo em 1 °C.'},
+ {topic:'firstlaw',chapter:'Capítulo 23',difficulty:'Intermediária',text:'Um gás recebe 500 J de calor e realiza 200 J de trabalho sobre o ambiente. Pela Primeira Lei, qual é a variação de sua energia interna?',options:['100 J','300 J','500 J','700 J'],answer:1,explanation:'Com a convenção W positivo quando o gás realiza trabalho, ΔU = Q − W. Assim, ΔU = 500 − 200 = 300 J. A energia interna aumenta 300 J.'},
+ {topic:'firstlaw',chapter:'Capítulo 23',difficulty:'Avançada',text:'Uma máquina térmica recebe 1.200 J de calor de uma fonte quente e rejeita 700 J para uma fonte fria durante um ciclo completo. Qual trabalho líquido ela realiza?',options:['300 J','500 J','700 J','1.900 J'],answer:1,explanation:'Em um ciclo completo, o sistema retorna ao estado inicial, então ΔU = 0. Pela Primeira Lei, o trabalho líquido é igual ao calor líquido recebido: W = Qrecebido − Qrejeitado = 1.200 − 700 = 500 J.'}
+];
+const letters=['A','B','C','D'];
+const $=id=>document.getElementById(id);
+let answers=Array(questions.length).fill(null), completed=false;
+const fmt=(n,d=2)=>Number(n).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function countAnswered(){return answers.filter(v=>v!==null).length;}
+function updateProgress(){
+ const n=countAnswered(),p=Math.round(n/questions.length*100);
+ $('answeredCounter').textContent=`${n} de ${questions.length} respondidas`;
+ $('progressPct').textContent=`${p}%`;$('progressFill').style.width=`${p}%`;
+ $('progressTrack').setAttribute('aria-valuenow',String(n));
+}
+function renderQuiz(){
+ $('quizList').innerHTML=questions.map((q,i)=>`<article class="quiz-card" id="question-${i+1}">
+  <div class="question-meta"><span class="question-number">${String(i+1).padStart(2,'0')}</span><span class="question-topic">${esc(topicInfo[q.topic].name.split(' • ')[0])}</span></div>
+  <h3>${esc(q.text)}</h3>
+  <div class="quiz-options">${q.options.map((op,j)=>`<label class="quiz-option"><input type="radio" name="q${i}" value="${j}" ${answers[i]===j?'checked':''} ${completed?'disabled':''}><span class="option-letter">${letters[j]}</span><span>${esc(op)}</span></label>`).join('')}</div>
+ </article>`).join('');
+ updateProgress();
+}
+$('quizList').addEventListener('change',e=>{
+ if(completed||!e.target.matches('input[type=radio]'))return;
+ const i=Number(e.target.name.slice(1));answers[i]=Number(e.target.value);updateProgress();
+});
+function collectTopicStats(){
+ const stats={};Object.keys(topicInfo).forEach(k=>stats[k]={...topicInfo[k],total:0,correct:0,wrong:0,blank:0});
+ questions.forEach((q,i)=>{const s=stats[q.topic];s.total++;if(answers[i]===null)s.blank++;else if(answers[i]===q.answer)s.correct++;else s.wrong++;});
+ Object.values(stats).forEach(s=>s.percent=s.total?Math.round(s.correct/s.total*100):0);
+ return stats;
+}
+function renderTopicResults(){
+ const stats=collectTopicStats();
+ $('topicResults').innerHTML=Object.values(stats).map(s=>{
+  const status=s.percent>=80?'Bom domínio':s.percent>=60?'Em desenvolvimento':'Prioridade de revisão';
+  const cls=s.percent>=80?'good':s.percent>=60?'mid':'low';
+  return `<div class="topic-result"><div class="topic-result-head"><strong>${esc(s.name)}</strong><span class="status ${cls}">${status}</span></div><div class="topic-result-meta">${s.correct}/${s.total} acertos · ${s.wrong} erros · ${s.blank} em branco</div><div class="bar-track" role="progressbar" aria-label="${esc(s.name)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${s.percent}"><span style="width:${s.percent}%"></span></div><em>${s.percent}%</em></div>`;
+ }).join('');
+}
+function renderRecommendations(){
+ const stats=Object.values(collectTopicStats()).sort((a,b)=>a.percent-b.percent||b.blank-a.blank);
+ const needs=stats.filter(s=>s.percent<80||s.blank>0);
+ if(!needs.length){$('recommendations').innerHTML='<div class="note"><b>Bom domínio nos dez conteúdos.</b> Para avançar, pratique problemas integrados que combinem duas ou mais relações físicas e justifique cada etapa da resolução.</div>';return;}
+ $('recommendations').innerHTML=needs.map((s,i)=>{
+  const level=s.percent<60?'Prioridade alta':s.percent<80?'Em desenvolvimento':'Consolidar';
+  const cls=s.percent<60?'low':s.percent<80?'mid':'good';
+  const blankNote=s.blank?` Além disso, ${s.blank} questão(ões) ficaram em branco; retome os enunciados antes de uma nova tentativa.`:'';
+  return `<article class="recommendation"><h4>${i+1}. ${esc(s.name)} — ${s.percent}% <span class="status ${cls}">${level}</span></h4><p><b>O que retomar:</b> ${esc(s.review)}</p><p><b>Parte da revisão:</b> ${esc(s.section.replace('ch','Capítulo '))}. ${blankNote}</p><p><b>Prática indicada:</b> ${esc(s.practice)}</p><p class="goal"><b>Meta de aprendizagem:</b> ${esc(s.goal)}</p></article>`;
+ }).join('');
+}
+function renderAnswerKey(){
+ $('answerKey').innerHTML=questions.map((q,i)=>{
+  const selected=answers[i]===null?'Em branco':`${letters[answers[i]]}) ${esc(q.options[answers[i]])}`;
+  const right=`${letters[q.answer]}) ${esc(q.options[q.answer])}`;
+  const status=answers[i]===null?'Não respondida':answers[i]===q.answer?'Acertou':'Errou';
+  const statusClass=answers[i]===null?'neutral':answers[i]===q.answer?'good':'low';
+  return `<details class="answer-item"><summary>Questão ${String(i+1).padStart(2,'0')} <span class="status ${statusClass}">${status}</span></summary><div class="answer-body"><p><b>Sua resposta:</b> ${selected}</p><p class="correct-answer"><b>Resposta correta:</b> ${right}</p><p><b>Resolução comentada:</b> ${esc(q.explanation)}</p></div></details>`;
+ }).join('');
+}
+function finishAttempt(){
+ if(completed)return;completed=true;
+ const correct=questions.filter((q,i)=>answers[i]===q.answer).length;
+ const blank=answers.filter(a=>a===null).length;const wrong=questions.length-correct-blank;const pct=Math.round(correct/questions.length*100);
+ $('scorePercent').textContent=`${pct}%`;$('correctCount').textContent=correct;$('wrongCount').textContent=wrong;$('blankCount').textContent=blank;
+ $('correctLegend').textContent=`Corretas: ${correct}`;$('wrongLegend').textContent=`Incorretas: ${wrong}`;$('blankLegend').textContent=`Em branco: ${blank}`;
+ const a=correct/questions.length*100,b=wrong/questions.length*100;
+ $('resultPie').style.background=`conic-gradient(#21865a 0 ${a}%,#c84d43 ${a}% ${a+b}%,#a4abb1 ${a+b}% 100%)`;
+ $('resultPie').setAttribute('aria-label',`${correct} corretas, ${wrong} incorretas e ${blank} em branco`);
+ renderTopicResults();renderRecommendations();renderAnswerKey();
+ $('finishedNotice').classList.remove('hidden');
+ $('finishBtn').disabled=true;$('finishBtn').textContent='Avaliação concluída';$('finishBtn').style.opacity='.65';
+ $('quizList').querySelectorAll('input').forEach(el=>el.disabled=true);
+ $('resultados').classList.remove('hidden');$('gabarito').classList.remove('hidden');
+ $('resultados').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('finishBtn').addEventListener('click',()=>{
+ if(completed)return;
+ const blank=answers.filter(a=>a===null).length;
+ if(blank && !window.confirm(`Você deixou ${blank} questão(ões) em branco. Elas serão mostradas separadamente dos erros. Deseja finalizar?`))return;
+ finishAttempt();
+});
+function restartAttempt(){
+ if(!window.confirm('Deseja reiniciar? Todas as respostas, o resultado e o gabarito desta tentativa serão apagados.'))return;
+ answers=Array(questions.length).fill(null);completed=false;
+ $('resultados').classList.add('hidden');$('gabarito').classList.add('hidden');$('finishedNotice').classList.add('hidden');
+ $('finishBtn').disabled=false;$('finishBtn').textContent='Finalizar e corrigir';$('finishBtn').style.opacity='1';
+ renderQuiz();$('questionario').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('restartBtn').addEventListener('click',restartAttempt);$('restartAfterResults').addEventListener('click',restartAttempt);
+renderQuiz();
+
+// LABORATÓRIO 01 — lançamento horizontal e oblíquo com animação temporal.
+const launchType=$('launchType'),v0Range=$('v0Range'),heightRange=$('heightRange'),angleRange=$('angleRange');
+let launchModel=null,launchRAF=null,launchStart=null,launchPausedAt=0,launchPlaying=false,launchElapsed=0;
+const svgNS='http://www.w3.org/2000/svg';
+function svgEl(name,attrs={}){const e=document.createElementNS(svgNS,name);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));return e;}
+function setLine(id,x1,y1,x2,y2){const e=$(id);e.setAttribute('d',`M${x1.toFixed(1)} ${y1.toFixed(1)} L${x2.toFixed(1)} ${y2.toFixed(1)}`);}
+function makeLaunchModel(){
+ const type=launchType.value,v0=Number(v0Range.value),h=Number(heightRange.value),theta=Number(angleRange.value)*Math.PI/180,g=10;
+ const vx=type==='horizontal'?v0:v0*Math.cos(theta),vy0=type==='horizontal'?0:v0*Math.sin(theta),y0=type==='horizontal'?h:0;
+ const T=type==='horizontal'?Math.sqrt(2*h/g):2*vy0/g;
+ const R=vx*T,H=type==='horizontal'?h:vy0*vy0/(2*g);
+ return {type,v0,h,theta,g,vx,vy0,y0,T,R,H};
+}
+function pointAt(t){const m=launchModel;return {x:m.vx*t,y:Math.max(0,m.y0+m.vy0*t-.5*m.g*t*t),vx:m.vx,vy:m.vy0-m.g*t};}
+function mapLaunch(x,y){const m=launchModel;return {x:78+x*(680/Math.max(m.R*1.12,1)),y:350-y*(285/Math.max((m.type==='horizontal'?m.h:m.H)*1.22,1))};}
+function drawGrid(){
+ const g=$('launchGrid');g.innerHTML='';const m=launchModel;const xMax=m.R*1.12||1,yMax=(m.type==='horizontal'?m.h:m.H)*1.22||1;
+ for(let i=0;i<=5;i++){
+  const x=78+i*680/5,y=350-i*285/5;
+  g.appendChild(svgEl('line',{x1:x,y1:65,x2:x,y2:350,stroke:'#e6ebef','stroke-width':'1'}));
+  g.appendChild(svgEl('line',{x1:78,y1:y,x2:758,y2:y,stroke:'#e6ebef','stroke-width':'1'}));
+  const tx=svgEl('text',{x,y:369,fill:'#72808d','font-size':'11','text-anchor':'middle'});tx.textContent=fmt(xMax*i/5,0);g.appendChild(tx);
+  const ty=svgEl('text',{x:64,y:y+4,fill:'#72808d','font-size':'11','text-anchor':'end'});ty.textContent=fmt(yMax*i/5,0);g.appendChild(ty);
+ }
+}
+function updateLaunchGraphic(t=0){
+ const m=launchModel,steps=90,pts=[];
+ for(let i=0;i<=steps;i++){const q=pointAt(m.T*i/steps),p=mapLaunch(q.x,q.y);pts.push(`${i?'L':'M'}${p.x.toFixed(2)} ${p.y.toFixed(2)}`);}
+ $('launchTrajectory').setAttribute('d',pts.join(' '));
+ const q=pointAt(t),p=mapLaunch(q.x,q.y);$('launchBall').setAttribute('cx',p.x);$('launchBall').setAttribute('cy',p.y);
+ const trace=[];for(let i=0;i<=60;i++){const ti=Math.min(t,m.T)*i/60,qi=pointAt(ti),pi=mapLaunch(qi.x,qi.y);trace.push(`${i?'L':'M'}${pi.x.toFixed(2)} ${pi.y.toFixed(2)}`);} $('launchTrail').setAttribute('d',trace.join(' '));
+ $('launchVxPanelValue').textContent=`${fmt(q.vx)} m/s`;
+ if(q.vy>0.15){$('launchVyDirection').textContent='↑';$('launchVyPanelValue').textContent=`${fmt(q.vy)} m/s`;}
+ else if(q.vy< -0.15){$('launchVyDirection').textContent='↓';$('launchVyPanelValue').textContent=`${fmt(Math.abs(q.vy))} m/s`;}
+ else{$('launchVyDirection').textContent='—';$('launchVyPanelValue').textContent='0 m/s';}
+ $('launchStartLabel').setAttribute('x',mapLaunch(0,m.y0).x+10);$('launchStartLabel').setAttribute('y',mapLaunch(0,m.y0).y-18);
+ $('launchEndLabel').setAttribute('x',mapLaunch(m.R,0).x-8);$('launchEndLabel').setAttribute('y','337');
+ $('liveT').textContent=`${fmt(t)} s`;$('liveX').textContent=`${fmt(q.x)} m`;$('liveY').textContent=`${fmt(q.y)} m`;$('liveVx').textContent=`${fmt(q.vx)} m/s`;$('liveVy').textContent=`${fmt(q.vy)} m/s`;$('liveG').textContent='−10,00 m/s²';
+ renderLaunchVectors(p,q);
+}
+function renderLaunchVectors(p,q){
+ const group=$('launchVectors');group.innerHTML='';
+ const addLine=(x1,y1,x2,y2,color,width=4)=>group.appendChild(svgEl('line',{x1,y1,x2,y2,stroke:color,'stroke-width':width,'stroke-linecap':'round','marker-end':color==='#e58a24'?'url(#launchArrowX)':color==='#2878c8'?'url(#launchArrowY)':'url(#launchArrowG)'}));
+ const addText=(x,y,label,color,anchor='start')=>{const el=svgEl('text',{x,y,fill:color,'font-size':14,'font-weight':700,'font-family':'Arial','text-anchor':anchor,'paint-order':'stroke','stroke':'#fff','stroke-width':3,'stroke-linejoin':'round'});el.textContent=label;group.appendChild(el);};
+ const vxLen=Math.max(34,Math.min(74,32+Math.abs(q.vx)*1.4));
+ // v_x: horizontal arrow placed above/right of the ball, detached from the trajectory trace.
+ const hx=Math.max(95,Math.min(680,p.x+16)), hy=Math.max(58,Math.min(326,p.y-25));
+ addLine(hx,hy,hx+vxLen,hy,'#e58a24',4);addText(hx+vxLen/2,hy-9,'vₓ constante','#a76518','middle');
+ // v_y: independent vertical component. At the apex, show zero rather than a misleading arrow.
+ const vyx=Math.max(94,Math.min(735,p.x-22));
+ if(Math.abs(q.vy)<0.18){
+  addLine(vyx-10,Math.max(55,p.y-44),vyx+10,Math.max(55,p.y-44),'#2878c8',4);
+  addText(vyx,Math.max(48,p.y-53),'vᵧ = 0','#245f9d','middle');
+ }else{
+  const len=Math.max(28,Math.min(62,Math.abs(q.vy)*2.1));
+  if(q.vy>0){const y2=Math.max(48,p.y-18-len);addLine(vyx,p.y-12,vyx,y2,'#2878c8',4);addText(vyx-7,y2-8,'vᵧ ↑','#245f9d','end');}
+  else{const y1=p.y+9,y2=Math.min(344,y1+len);addLine(vyx,y1,vyx,y2,'#2878c8',4);addText(vyx-8,Math.min(350,y2+16),'vᵧ ↓','#245f9d','end');}
+ }
+ // g is always downward. Near the floor, draw it immediately above the ball so it remains inside the plot.
+ const gx=Math.max(104,Math.min(742,p.x+24));
+ if(p.y>305){addLine(gx,p.y-45,gx,p.y-10,'#d95f4c',4);addText(gx+8,p.y-12,'g ↓','#b64e3f');}
+ else{const gy1=Math.min(340,p.y+10),gy2=Math.min(348,gy1+40);addLine(gx,gy1,gx,gy2,'#d95f4c',4);addText(gx+8,gy2+4,'g ↓','#b64e3f');}
+}
+function resetLaunchAnimation(){if(launchRAF)cancelAnimationFrame(launchRAF);launchRAF=null;launchStart=null;launchPausedAt=0;launchPlaying=false;launchElapsed=0;$('launchPlay').textContent='▶ Iniciar animação';if(launchModel)updateLaunchGraphic(0);}
+function configureLaunch(){
+ resetLaunchAnimation();launchModel=makeLaunchModel();
+ $('v0Value').textContent=`${launchModel.v0} m/s`;$('heightValue').textContent=`${launchModel.h} m`;$('angleValue').textContent=`${angleRange.value}°`;
+ $('heightControl').classList.toggle('hidden',launchModel.type!=='horizontal');$('angleControl').classList.toggle('hidden',launchModel.type!=='oblique');
+ $('flightTime').textContent=`${fmt(launchModel.T)} s`;$('rangeOut').textContent=`${fmt(launchModel.R,1)} m`;$('maxHeight').textContent=`${fmt(launchModel.H,1)} m`;
+ drawGrid();updateLaunchGraphic(0);
+ $('launchStatus').textContent=launchModel.type==='horizontal'?'O projétil parte horizontalmente de uma plataforma. Na vertical, v₀ᵧ = 0 e a queda é acelerada pela gravidade.':'O projétil parte com componentes horizontal e vertical. No ponto mais alto, vᵧ = 0, mas a gravidade continua para baixo.';
+}
+function launchFrame(now){
+ if(!launchPlaying)return;
+ if(launchStart===null)launchStart=now;
+ const duration=4400,elapsed=launchPausedAt+(now-launchStart),t=Math.min(launchModel.T,elapsed/duration*launchModel.T);
+ launchElapsed=t;updateLaunchGraphic(t);
+ if(t>=launchModel.T){launchPlaying=false;launchRAF=null;$('launchPlay').textContent='↺ Repetir animação';$('launchStatus').textContent=`O projétil concluiu o voo em ${fmt(launchModel.T)} s e percorreu ${fmt(launchModel.R,1)} m na horizontal. Compare as componentes da velocidade no início, no topo e no final.`;return;}
+ launchRAF=requestAnimationFrame(launchFrame);
+}
+$('launchPlay').addEventListener('click',()=>{
+ if(launchPlaying){launchPausedAt=launchElapsed/launchModel.T*4400;launchPlaying=false;if(launchRAF)cancelAnimationFrame(launchRAF);launchRAF=null;$('launchPlay').textContent='▶ Continuar';$('launchStatus').textContent='Animação pausada. Continue para observar a sequência até o impacto.';return;}
+ if(launchElapsed>=launchModel.T)resetLaunchAnimation();launchPlaying=true;launchStart=null;$('launchPlay').textContent='Ⅱ Pausar';$('launchStatus').textContent='Observe o movimento do projétil. A posição e as componentes da velocidade são atualizadas durante o voo.';launchRAF=requestAnimationFrame(launchFrame);
+});
+$('launchReset').addEventListener('click',()=>{resetLaunchAnimation();$('launchStatus').textContent='Animação reiniciada. Pressione iniciar para acompanhar o voo desde o lançamento.';});
+[launchType,v0Range,heightRange,angleRange].forEach(el=>el.addEventListener('input',configureLaunch));window.addEventListener('resize',()=>{if(launchModel){drawGrid();updateLaunchGraphic(launchElapsed);}});configureLaunch();
+
+// LABORATÓRIO 02 — dois torques manipuláveis e resposta angular qualitativa.
+const torqueInputs=['force1Range','arm1Range','force2Range','arm2Range'].map(id=>$(id));
+let torqueAnimFrame=null, torqueAngle=0;
+function animateTorqueTo(target){
+ if(torqueAnimFrame)cancelAnimationFrame(torqueAnimFrame);
+ const from=torqueAngle, start=performance.now(), duration=480;
+ function frame(now){const p=Math.min(1,(now-start)/duration), eased=1-Math.pow(1-p,3);torqueAngle=from+(target-from)*eased;$('torqueBeam').setAttribute('transform',`rotate(${torqueAngle.toFixed(2)} 400 190)`);if(p<1)torqueAnimFrame=requestAnimationFrame(frame);else{torqueAngle=target;torqueAnimFrame=null;}}
+ torqueAnimFrame=requestAnimationFrame(frame);
+}
+function torqueValues(){const F1=Number($('force1Range').value),d1=Number($('arm1Range').value),F2=Number($('force2Range').value),d2=Number($('arm2Range').value);return {F1,d1,F2,d2,t1:F1*d1,t2:F2*d2,net:F1*d1-F2*d2};}
+function updateTorque(){
+ const x=torqueValues();
+ $('force1Value').textContent=`${fmt(x.F1,0)} N`;$('arm1Value').textContent=`${fmt(x.d1,1)} m`;$('force2Value').textContent=`${fmt(x.F2,0)} N`;$('arm2Value').textContent=`${fmt(x.d2,1)} m`;
+ $('moment1Out').textContent=`${fmt(x.t1,1)} N·m`;$('moment2Out').textContent=`${fmt(x.t2,1)} N·m`;$('momentNetOut').textContent=`${x.net>0?'+':''}${fmt(x.net,1)} N·m`;
+ $('mobileForce1').textContent=`F₁ = ${fmt(x.F1,0)} N ↓`;$('mobileForce2').textContent=`F₂ = ${fmt(x.F2,0)} N ↓`;
+ $('mobileArm1').textContent=`d₁ = ${fmt(x.d1,1)} m`;$('mobileArm2').textContent=`d₂ = ${fmt(x.d2,1)} m`;
+ $('mobileTorqueResult').textContent=`${x.net>0?'+':''}${fmt(x.net,1)} N·m`;
+ const leftX=400-x.d1*78,rightX=400+x.d2*78;const rot=-Math.max(-17,Math.min(17,x.net*.065));
+ animateTorqueTo(rot);
+ const h1=Math.min(92,34+x.F1*.52),h2=Math.min(92,34+x.F2*.52);$('force1Vector').setAttribute('d',`M${leftX} ${174-h1}V174`);$('force2Vector').setAttribute('d',`M${rightX} ${174-h2}V174`);
+ $('force1Label').setAttribute('x',leftX-14);$('force2Label').setAttribute('x',rightX+14);$('force1Label').setAttribute('y',Math.max(48,160-h1));$('force2Label').setAttribute('y',Math.max(48,160-h2));$('distance1Label').setAttribute('x',(leftX+400)/2);$('distance2Label').setAttribute('x',(rightX+400)/2);
+ $('distance1Label').textContent=`d₁ = ${fmt(x.d1,1)} m`;$('distance2Label').textContent=`d₂ = ${fmt(x.d2,1)} m`;
+ $('dim1').setAttribute('d',`M${leftX} 320V338 M400 320V338 M${leftX} 330H400`);$('dim2').setAttribute('d',`M400 320V338 M${rightX} 320V338 M400 330H${rightX}`);
+ $('force1Label').textContent=`F₁ = ${fmt(x.F1,0)} N ↓`;$('force2Label').textContent=`F₂ = ${fmt(x.F2,0)} N ↓`;
+ $('torqueEquation').textContent=`τ resultante = τ₁ − τ₂ = ${fmt(x.t1,1)} − ${fmt(x.t2,1)} = ${x.net>0?'+':''}${fmt(x.net,1)} N·m`;
+ const v=$('torqueVerdict');v.classList.remove('balanced','ccw','cw');
+ if(Math.abs(x.net)<0.5){v.classList.add('balanced');$('torqueVerdictTitle').textContent='Equilíbrio rotacional';$('torqueVerdictText').textContent='Os momentos têm módulos iguais e sentidos opostos. A barra permanece horizontal.';}
+ else if(x.net>0){v.classList.add('ccw');$('torqueVerdictTitle').textContent='Tendência de rotação anti-horária';$('torqueVerdictText').textContent='O momento de F₁ é maior. O lado esquerdo tende a descer e o lado direito tende a subir.';}
+ else{v.classList.add('cw');$('torqueVerdictTitle').textContent='Tendência de rotação horária';$('torqueVerdictText').textContent='O momento de F₂ é maior. O lado direito tende a descer e o lado esquerdo tende a subir.';}
+}
+torqueInputs.forEach(el=>el.addEventListener('input',updateTorque));
+$('balanceTorque').addEventListener('click',()=>{const x=torqueValues();let f2=x.t1/x.d2;f2=Math.max(5,Math.min(100,Math.round(f2/5)*5));$('force2Range').value=String(f2);$('force1Range').value=String(x.F1);updateTorque();if(Math.abs(torqueValues().net)>=0.5){const f1=Math.max(5,Math.min(100,Math.round((Number($('force2Range').value*x.d2/x.d1)/5))*5));$('force1Range').value=String(f1);updateTorque();}});
+$('resetTorque').addEventListener('click',()=>{$('force1Range').value='30';$('arm1Range').value='2';$('force2Range').value='20';$('arm2Range').value='3';updateTorque();});
+updateTorque();
+
+console.assert(questions.length===40,'A avaliação precisa conter 40 questões.');
+console.assert(questions.every(q=>q.options.length===4&&q.answer>=0&&q.answer<4),'Cada item precisa ter quatro alternativas e uma resposta correta.');
+</script>
+</body>
+</html>
